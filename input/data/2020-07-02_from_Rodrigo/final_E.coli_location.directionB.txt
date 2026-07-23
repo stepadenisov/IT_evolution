@@ -1,0 +1,654 @@
+index		sequence	start	end	length	name	strand	upstream	downstream	U	T	D	overlap	term.overlap	adjacent	term.adjacent	inside.gene	inside.gene.name	nc_RNA	contain.repeat	near.repeat	structure	free.energy	strength.Ecoli.av	sd.Ecoli	strength.Sent.av	sd.Sent	obs											
+1		AAAAAGCCCGCACCTGACAGTGCGGGCTTTTTTTTTCGACCA	275	316	42	Cha1	+	thrL	thrA	>	>	>										(((((((((((((......)))))))))))))..........	-21																
+2		AGGCCGGGTTTGCTTTTATGCAGCCCGGCTTTTTTATGAAGAA	5042	5084	43	Cha2	+	thrC	yaaX	>	>	>										.(((((((((.((......))))))))))).............	-19,5																
+3		AGATCCCCCCGCTCGGGGGGATTTTTTTATTCGCTA	9884	9919	36	Cha3	-	mog	satP 	>	<	<										.(((((((((....))))))))).............	-17,4					invades 10bp at 3'of mog gene											
+4		AAAAAGCCCGCGCAAGCGGGTTTTTTTATGCCTGCT	20755	20790	36	Cha4	-	insA-1 	rpsT 	<	<	<										(((((((((((....)))))))))))..........	-15,4																
+5		AAAATGCCGGTCTTGTTACCGGCATTTTTTATGGAGAA	27252	27289	38	Cha5	+	ispH	rihC	>	>	>										(((((((((((......)))))))))))..........	-14,7																
+6		AATACGGTTCTCTGATGAGGACCGTTTTTTTTTGCCCA	34088	34125	38	Cha6	+	carB	caiF	>	>	>										...(((((((((....))))))))).............	-13,9																
+7		ATAAATCCCCGAGTCCGGGGATTTTTTGTTTCTGCC	59604	59639	36	Cha7	-	yabQ	rluA 	>	<	<										..(((((((((....)))))))))............	-13,5																
+8		AAACCAGGCTATACTCAAGCCTGGTTTTTTGATGGATTT	65786	65824	39	Cha8	-	polB 	araD 	<	<	<										((((((((((.......))))))))))............	-14,4																
+9		ACCCGCCAGCAGATTATACCTGCTGGTTTTTTTTATTCTCG	77560	77600	41	Cha9	+	sgrS	setA	>	>	>					yes	sgrS	yes			....((((((((.......))))))))..............	-13,2																
+10		AAAAACCCGCGCCATTGCGCGGGTTTTTTTATGCCCGA	83565	83602	38	Cha10	-	leuA 	leuL 	<	<	<										((((((((((((....))))))))))))..........	-18,8																
+11		TGATTGCAGAATAGGTCAGACATGAATGTCTGGTTTATTCTGCATTTTTTATTGAATG	85314	85371	58	Cha11	+	leuO	yabR	>	>	>										....((((((((((((((((((....))))))))))))))))))..............	-22,4																
+12		TACAGCCCAACATGTCACGTTGGGCTTTTTTTGCGAAAT	87870	87908	39	Cha12	+	ilvH	cra	>	>	>										...((((((((.......)))))))).............	-12,9																
+13		AAATTCGACTGGCAAATCTGGCACTCTCTCCGGCCAGGTGAACCAGTCGTTTTTTTTTGAATTT	107496	107559	64	Cha13	+	lpxC	secM	>	>	>										(((..(((((((...(((((((..........)))))))...)))))))..)))..........	-22,9																
+14		TAAAAGGCGCAGGATTCTGCGCCTTTTTTATAGGTTTA	111001	111038	38	Cha14	+	secA	mutT	>	>	>										.(((((((((((....)))))))))))...........	-17,4																
+15		AAAGAGCCGGCCCAACGGCCGGCTTTTTTCTGGTAATC	127591	127628	38	Cha15	+	aceF	lpd	>	>	>										((((((((((((....))))))))))))..........	-20																
+16		AAAAAGCGGCGTGGTTAGCCGCTTTTTTAATTGCCGG	129357	129393	37	Cha16	-	lpd 	yacH 	>	<	<	yes	Cha17							yes	((((((((((.......))))))))))..........	-14,1					"overlaps with Cha17; invades REPv9 repeat region"											
+17		AAAAAGCGGCTAACCACGCCGCTTTTTTTACGTCTGC	129367	129403	37	Cha17	+	lpd 	yacH 	>	>	<	yes	Cha16							yes	((((((((((.......))))))))))..........	-13,2																
+18		CAATGCCCGGTGAATGAGATTCCCGGGCATTTTTTTATTTCTAA	134245	134288	44	Cha18	+	acnB 	yacL 	>	>	>										.(((((((((.((((...))))))))))))).............	-17,9																
+19		CCACAGGCGGGAAATGCTCCCGCCTTATTTTTTGTTCAA	160087	160125	39	Cha19	-	gluQ	dksA 	>	<	<					yes	gluQ				....((((((((.....))))))))..............	-15,1					** Cha19 terminator inside gluQ gene											
+20		TTCATGTGCCGGATAAACTATCCGGCACATCTTCTCTCTTCAA	176962	177004	43	Cha20	+	erpA 	yadS	>	> 	<								yes		...((((((((((((...)))))))))))).............	-18,9					"contain REPt14 repeat region;  invades 4bp at 3' of  yadS gene"											
+21		CTCAACCCCTTCCTGAAAACGGGAAGGGGTTCTCCTTACAATCT	182314	182357	44	Cha21	+	degP 	cdaR 	>	>	>										...((((((((((((....)))))))))))).............	-20,8																
+22		GCACACGGGCAGCACGACGCTGCCCGATTTTTTTGCAGGGAT	185075	185116	42	Cha22	-	yaeI 	dapD 	<	<	<										.....((((((((.....))))))))................	-16,9																
+23		ATGAAGCCGGCGAATGCCGGCTTTTTTAATGCGATA	188675	188710	36	Cha23	-	glnD 	map 	<	<	<										..(((((((((....)))))))))............	-16																
+24		AAAGGAGCCGCCTGAGGGCGGCTTCTTTTTGTGCCCAT	191716	191753	38	Cha24	+	tsf 	pyrH 	>	>	>										((((((((((((....))))))))))))..........	-19,6																
+25		AAAAACGCCGCTCAGTAGATCCTTGCGGATCGGCTGGCGGCGTTTTGCTTTTTATTC	193443	193499	57	Cha25	+	frr 	dxr 	>	>	>										.((((((((((.((((.(((((....))))).))))))))))))))...........	-30,4																
+26		GATATGCCGTGGTTTTACACGGCTTTTTTTTGTATAGG	194817	194854	38	Cha26	+	dxr 	ispU 	>	>	>										.....((((((......))))))...............	-11,7																
+27		CTTTACGGCCTGTCTCATTCTTACGATTGCGGCAGGCCGTGTTATTATTGTCGT	202020	202073	54	Cha27	+	lpxD 	fabZ 	>	>	>										...(((((((((((.((.((....)).)).))))))))))).............	-23																
+28		AAAAAGGGTCACTTCGGTGGCCCTTTTTTATCGCCACG	209596	209633	38	Cha28	+	accA 	ldcC 	>	>	>										((((((((((((....))))))))))))..........	-16,5																
+29		AGAAAGGGTCCTGAATTTCAGGGCCCTTTTTTTACATGGAT	217012	217052	41	Cha29	-	yaeF 	proS 	<	<	<										.(((((((((((((...)))))))))))))...........	-20																
+30		TTCAGGACGGGCGCTTGCCCGTCTTGTCATTTTTACAA	220043	220080	38	Cha30	-	rcsF 	metQ 	<	<	<										..((((((((((....))))))))))............	-18,4																
+31		AAGAAGCCTCGAGTTAACGCTCGAGGTTTTTTTTCGTCTGTA	229011	229052	42	Cha31	+	aspU	dkgB	>	>	>										((((((((((((((....))))))))))))))..........	-18,1																
+32		AACCAGGCGGTCGTTGCAATCCAGTGCGGCGATCGCTTTTTTATCTTCGGCAT	229885	229937	53	Cha32	-	dkgB	yafC 	>	<	<					yes	dkgB				....((((((((((((((......))))))))))))))...............	-21,1					** Cha32 terminator inside dkgB gene											
+33		AAAAAGGCACCGATTCCCCCGGTGCCTTTTTTATTTATGCC	232543	232583	41	Cha33	-	yafE	mltD 	>	<	<	yes	Cha34								((((((((((((.......))))))))))))..........	-17,5					"overlaps with Cha34; invades 6bp at 3'of yafE gene"											
+34		AAAAAGGCACCGGGGGAATCGGTGCCTTTTTATTATCTGGT	232553	232593	41	Cha34	+	yafE 	mltD 	>	>	<	yes	Cha33								(((((((((((((.....)))))))))))))..........	-19,4																
+35		GAGAGCCGCAAGATTTTTAATTTTGCGGTTTTTTTGTATTTGA	237033	237075	43	Cha35	+	aspV	yafT	>	>	>										(((((((((((((((...)))))))))))))))..........	-16																
+36		AATAACGGAGCCGAAAGGCTCCGTTTCTTTATCCGCTA	240818	240855	38	Cha36	-	ivy 	fadE 	>	<	<	yes	Cha37								...(((((((((....))))))))).............	-16,7					overlaps with Cha37											
+37		AGAAACGGAGCCTTTCGGCTCCGTTATTCATTTACGCG	240828	240865	38	Cha37	+	ivy 	fadE	>	>	<	yes	Cha36								...(((((((((....))))))))).............	-16,3					"overlaps with Cha36; invades 7bp at 3' of fadE gene"											
+38		TGCTGCCGGATGGCGTTTAATCGCCTTCCGGCAGTTTCATCCTTCA	254203	254248	46	Cha38	-	prfH 	pepD 	>	<	<								yes		.(((((((((.((((......)))).)))))))))...........	-26					contain REPt20 repeat region											
+39		TTCAACGCCTGGCACTGCCGGGCGTTGTTCTTTTTAACT	256440	256478	39	Cha39	+	gpt 	frsA 	>	>	>										..(((((((((((...)))))))))))............	-19,8																
+40		GTAATGCGCCTGCTACTACCCGGCAGGCGCGTTATCTTTTTACGG	263223	263267	45	Cha40	-	ykfN 	ykfI 	<	<	<										((((((((((((((.......))))))))))))))..........	-22,5																
+41		CACCCCGACAGCTAGCAGGCTGCCGGGGTTTTCTTTTATCAG	265554	265595	42	Cha41	-	ykfF 	ykfB 	<	<	<										.((((((.(((((....))))).)))))).............	-18,7																
+42		TAAAACCGTCTGCGGAATATTTCCCGCAGACGGCTTTGTTGTTTTTGA	285182	285229	48	Cha42	+	yagF 	yagG 	>	>	>										((((.((((((((((........)))))))))).))))..........	-21,3																
+43		GTAATGGCCTTCTCAGTGAGAAGGCCTTATTTGTATTGTTT	292277	292317	41	Cha43	-	yagJ 	yagK 	>	<	<										((((.(((((((((...)))))))))))))...........	-16																
+44		AAAAATGGCGCAAATACAGCGCCATTTTTATAGGTTAAA	303619	303657	39	Cha44	+	yagU 	ykgJ 	>	>	<										(((((((((((.......)))))))))))..........	-15																
+45		CTGAAGGCAAACGGTTGATAGCGACCAGTTTGCCTTTATTCATTTCGAT	395073	395121	49	Cha45	-	iprA	ampH 	>	<	<					yes	iprA				.((((((((((((((((....))))).)))))))))))...........	-20,9					** Cha45 terminator inside iprA gene											
+46		AACGCCCGATAATATTCTTATTGGGCGTTTTCAGTTTCTTC	399782	399822	41	Cha46	-	yaiZ	ddlA 	>	<	<					yes	yaiZ				((((((((((((.....))))))))))))............	-15,7					** Cha46 terminator inside yaiZ gene											
+47		TAAAACCGCGCCCGGCAGTGAATTTTCGCTGCCGGGTGGTTTTTTTGCTGTTAG	403160	403213	54	Cha47	+	phoA	psiF 	>	>	<										.((((((..((((((((((((....))))))))))))))))))...........	-28,5					invades 3bp at 3' of phoA gene											
+48		CATAAGCCAGTCGATGCTGGCTTATTTTCTTTGCAG	419209	419244	36	Cha48	+	phoR 	brnQ	>	>	>										.((((((((((....))))))))))...........	-13,3																
+49		AACCACGGGGCTGCGATGCCCCGTGGTTTTTTATTGTGTT	420930	420969	40	Cha49	+	brnQ 	proY 	>	>	>										(((((((((((......)))))))))))............	-22,7																
+50		AAAATCCCGGTCAGAAGATCGGGATTTTTTTTGATGTA	430497	430534	38	Cha50	+	secF 	yajD 	>	>	>										((((((((((((....))))))))))))..........	-16																
+51		AAAATGCCGGGATTTATTCCCGGCATTTCTGATTGTTAA	431085	431123	39	Cha51	-	yajD 	tsx 	>	<	<									yes	.(((((((((((.....)))))))))))...........	-18,8					"near REPv37a repeat region; near REPv37b repeat region"											
+52		ATCCAGGCCGGTAGATTCACGGAAGACCGTTCCATGATCGCCGGCCTTTTCTTTTTTACCT	435558	435618	61	Cha52	+	nusB 	thiL 	>	>	>										....((((((((.(((.((.((((.....)))).)))))))))))))..............	-23																
+53		AAAAAGGTGCTACGGCACCTTTTTTCTTAGCATT	446766	446799	34	Cha53	-	yajR 	cyoE 	<	<	<										((((((((((....))))))))))..........	-13,5																
+54		AAAAACGGCCTGCGGGCCGTTTTGTTTTGTCTGG	454843	454876	34	Cha54	+	bolA 	tig	>	>	>										.(((((((((....)))))))))...........	-15,1																
+55		AAAGGCCCGTCACCGCCAGGTGGTGGGCTTTTTTTTGTCATG	456462	456503	42	Cha55	+	tig 	clpP 	>	>	>										((((((((((((((....))))))))))))))..........	-20																
+56		AAAAAGGGGGGATTTTATCTCCCCTTTAATTTTTCCTCT	458729	458767	39	Cha56	+	clpX 	lon 	>	>	>										..(((((((((((...)))))))))))............	-15,5																
+57		ACAGGGCTGGCAGGCTAATTCGGGCTTGCCAGCCTTTTTTTGTCTCGC	461271	461318	48	Cha57	+	lon	hupB	>	>	>										..((((((((((((((......))))))))))))))............	-25,9																
+58		CAAGGGCGCATCTACTGATGTGCCTTTTTTATTTGTAT	461755	461792	38	Cha58	+	hupB 	ppiD 	>	>	>										.(((((((((((....)))))))))))...........	-16,4																
+59		GAAAAGGTCGCTTTCGCGGCCTTTTCCATTTCTGAA	463830	463865	36	Cha59	+	ppiD 	ybaV 	>	>	>										(((((((((((....)))))))))))..........	-16,9																
+60		CAGCACCGGGCAATTGCCCGGTTTTTTTTGCGTTGA	468243	468278	36	Cha60	+	cof 	decR 	>	>	>										(((((((((((....))))))).........)))).	-14,8																
+61		AACGCACTGTGCACTGTCATAGTGCGTTTTCATTTTCAAA	472452	472491	40	Cha61	+	mdlB 	glnK 	>	>	>										(((((((((((......)))))))))))............	-14,5																
+62		AATAGCCGGAGGTGAAAACCGTCCGGCTGTTTTTTGCAGTG	474257	474297	41	Cha62	-	amtB 	tesB 	>	<	<	yes	Cha63						yes		(((((((((((((....))).))))))))))..........	-19,5					"overlaps with Cha63; contain REPt42 repeat region"											
+63		AAACAGCCGGACGGTTTTCACCTCCGGCTATTTTTTTAATTGT	474266	474308	43	Cha63	+	amtB 	tesB	>	>	<	yes	Cha62						yes		....(((((((.(((....))))))))))..............	-15,5					"overlaps with Cha62; contain REPt42 repeat region;  invades 8bp at 3' of tesB gene"											
+64		ACTAAGGCCGCGTAAGCGGCCTTTTTTATGCATAAC	481204	481239	36	Cha64	-	tomB	acrB 	<	<	<										...((((((((....)))))))).............	-15,5																
+65		AACGAGAGCAGGATCACCTGCTCTCGCTTGAAATTATT	495014	495051	38	Cha65	+	recR 	htpG 	>	>	>										..((((((((((....))))))))))............	-18,9																
+66		AATGCCGGATGACCTTCGTGTCATCCGGCATTTTTCTTTTCATC	496998	497041	44	Cha66	+	htpG 	adk 	>	>	>								yes		(((((((((((((......)))))))))))))............	-21,7					contain REPt44 repeat region											
+67		ATTGTGCCGGATGCAAACATCCGGCACTTTCGGATTACTG	506561	506600	40	Cha67	-	ushA	ybaK 	>	<	<								yes		...((((((((((....)))))))))).............	-19					"contain REPt47 repeat region; invades 5bp at 3' of ushA gene"											
+68		TAAGGGGCGTTCTGGTTGAATGGAACGCCTTGTTTAAATTAATT	522841	522884	44	Cha68	+	ybbP 	rhsD	>	>	>										...(((((((((((......))))))))))).............	-14,6																
+69		CGCATCCCGCTCTGCGGAGCGGGTTTTTTTGACAAAAT	533834	533871	38	Cha69	+	allR 	gcl 	>	>	>										.....(((((((....)))))))...............	-14,8																
+70		ATTTTGCCACGGTTTATACCGTGGCTTTTTTTGTAACATT	543184	543223	40	Cha70	-	glxK 	allE 	>	<	<									yes	.....((((((((....))))))))...............	-15,4					"near REPv50b repeat region; near REP50a repeat region"											
+71		AAAACCGCTCTCATCGAATGGATGAGAGCGGTTTCGGATGGTTGA	603366	603410	45	Cha71	-	pheP 	ybdG 	>	<	<	yes	Cha72								.((((((((((((((.....))))))))))))))...........	-24,6					overlaps with Cha72											
+72		AACCGCTCTCATCCATTCGATGAGAGCGGTTTTTTTAATTACT	603378	603420	43	Cha72	+	pheP 	ybdG	>	>	<	yes	Cha71								(((((((((((((.....)))))))))))))............	-21,8					"overlaps with Cha71; invades 5bp at 3' of ybdG gene"											
+73		ATAAACCCATAATTACAGAAAATAATTATGGGTTTTTTATTTGTTTG	618052	618098	47	Cha73	+	entF 	fepE 	>	>	>										..(((((((((((((.......)))))))))))))............	-13,4																
+74		TTAGCCGCCGGGGTCAAACCTGGCGGCTTTTTTATGGCATTA	641346	641387	42	Cha74	+	ahpF	uspG	>	>	>										..((((((((((......))))))))))..............	-21,8																
+75		ACGCCCGCCAGGTAAGCCCACCTGGCGGGCTTTTTTATGATTTA	645044	645087	44	Cha75	-	rna 	citT 	<	<	<										..(((((((((((......)))))))))))..............	-25,1																
+76		GTAATGCCGGAGGCAAGTTTCCTCCGGCTTTATCATGTCACCC	654537	654579	43	Cha76	-	dpiA	dcuC 	>	<	<	yes	Cha77						yes		((((.((((((((.......)))))))).))))..........	-17,1					"overlaps with Cha77; contain REPt56 repeat region; invades 6bp at 3' of dpiA gene"											
+77		ATAAAGCCGGAGGAAACTTGCCTCCGGCATTACTATTTACTTG	654547	654589	43	Cha77	+	dpiA 	dcuC	>	>	<	yes	Cha76						yes		.....((((((((.......))))))))...............	-17					"overlaps with Cha76 gene; contain REPt56 repeat region; invades 7bp at 3' of dcuC gene"											
+78		AAAAACCCGCTGATTAAGCGGGTTTTGAATTCTTGCT	657510	657546	37	Cha78	-	cspE 	crcB 	>	<	<	yes	Cha79								.((((((((((.....))))))))))...........	-15,8					overlaps with Cha79											
+79		CAAAACCCGCTTAATCAGCGGGTTTTTTTTGGTCTTT	657520	657556	37	Cha79	+	cspE 	crcB	>	>	<	yes	Cha78								.((((((((((.....))))))))))...........	-13,9					"overlaps with Cha78; invades 2bp at 3' of crcB gene"											
+80		AAAAACCCGCTTTTTGAAGCGGGTTTTTTGTATCGAAC	659182	659219	38	Cha80	-	tatE 	lipA 	>	<	<	yes	Cha81								((((((((((((....))))))))))))..........	-15,4					overlaps with Cha81											
+81		AAAAACCCGCTTCAAAAAGCGGGTTTTTTATCAGACAG	659192	659229	38	Cha81	+	tatE 	lipA 	>	>	<	yes	Cha80								((((((((((((....))))))))))))..........	-15,4					overlaps with Cha80											
+82		AAAACTCCCGCCTTCTGGCGGGAGTTGCTATTTAATTA	662661	662698	38	Cha82	-	ybeD 	dacA 	<	<	<										..((((((((((....))))))))))............	-20,4																
+83		AATATGGGCCGAATGAAATTCCCCGGCCCTTGTTTTTATCTCTA	675529	675572	44	Cha83	+	ybeL 	ybeQ	>	>	<										((((.((((((............)))))).))))..........	-12,6					invades 3bp at 3' of ybeQ gene											
+84		AAAAAGCTCGCTTCGGCGAGCTTTTTGCTTTTCTGC	696389	696424	36	Cha84	-	ubiF	glnX	>	<	<									yes	(((((((((((....)))))))))))((......))	-16					"near REP60b repeat region; near REPa repeat region; there are a series of tRNA genes downstream of Cha84 [glnX, glnV, metU, glnW, glnU, leuW, metT]"											
+85		AAACAGCCCCGGTGAAATCCGGGGCTGTTTCAGTTATTGA	697465	697504	40	Cha85	-	metT	asnB 	<	<	<										((((((((((((......))))))))))))..........	-23					there are a series of tRNA genes upstream of Cha85 [metT, leuW, glnU, glnW, metU, glnV, glnX]  											
+86		GACAAGCGGTGGAGATCTTCTCTGCCGCTTTTTTTTTCATCAA	705936	705978	43	Cha86	+	nagE 	glnS 	>	>	>									yes	...((((((((((((...)))))))))))).............	-17,5					near REP62 repeat region											
+87		GAAAAGCGAGAGTTACAGCTCTCACTTATTTGTTATTACT	710102	710141	40	Cha87	-	chiQ 	fur 	>	<	<	yes	Cha88	yes	Cha89, Cha90						...(((.((((((....)))))).))).............	-10					"overlaps with Cha88; adjacent to Cha89; adjacent to Cha90; invades 15bp at 3' of chiQ gene"											
+88		AATAAGTGAGAGCTGTAACTCTCGCTTTTCTTATTTCCCT	710112	710151	40	Cha88	+	chiQ	fur	>	>	<	yes	Cha87	yes	Cha89, Cha90						...(((((((((......))))))))).............	-11,6					"overlaps with Cha87; adjacent to Cha89; adjacent to Cha90; invades 5bp at 3' of chiQ gene"											
+89		GAAAAGCCAACCTGCGGGTTGGCTTTTTTATGCAAGGG	710148	710185	38	Cha89	-	chiQ 	fur 	>	<	<	yes	Cha90	yes	Cha87, Cha88						((((((((((((....))))))))))))..........	-18,1					"overlaps with Cha90; adjacent to Cha87; adjacent to Cha88"											
+90		AAAAAGCCAACCCGCAGGTTGGCTTTTCTCGTTCAGGC	710158	710195	38	Cha90	+	chiQ	fur	>	>	<	yes	Cha89	yes	Cha87, Cha88						.(((((((((((....)))))))))))...........	-15,6					"overlaps with Cha89; adjacent to Cha87; adjacent to Cha88"											
+91		GATGCGGCGTAGACTCATGTCTACGCCGTATTAATAGATAAT	710890	710931	42	Cha91	-	uof 	fldA 	<	<	<								yes		((((((((((((((....))))))))))))))..........	-24,3					contain REP64 repeat region											
+92		AAAAGGGCGGTCGCAAGATCGCCCTTTTTTACGTATGA	715213	715250	38	Cha92	+	pgm 	ybfP 	>	>	>									yes	((((((((((((....))))))))))))..........	-18,8					"near REPv65a repeat region; near REP65b repeat region"											
+93		AAAAGGGCGATTGAATGATCGCCCTTTCTGTTTGTTGG	716895	716932	38	Cha93	-	ybfI 	potE 	<	<	<										.(((((((((((....)))))))))))...........	-16																
+94		AAAGCCGTAATAATAAATACGGCTTTTTATCTTAAACA	720983	721020	38	Cha94	-	ybfK 	kdpE 	>	<	<										(((((((((........)))))))))............	-10,9																
+95		GAAAACCGCCAGCGGAAACGCTGGCGGTTTTTTGTATCAGGA	729362	729403	42	Cha95	+	ybfA 	rhsC 	>	>	>										((((((((((((((....))))))))))))))..........	-25,1																
+96		TTTAACCCGCCGTTCATATGGCGGGTTGATTTTTATATGC	753120	753159	40	Cha96	-	ybgD	gltA 	<	<	<										.((((((((((((....))))))))))))...........	-19,5																
+97		AAAAAAGCGCCCTAAAGGCGCTTTTTTGCTATCTGCG	781657	781693	37	Cha97	+	lysQ	nadA	>	>	>	yes	Cha358	yes	Cha358b						(((((((((((.....)))))))))))((.....)).	-15,9					"Cha97 sequence matches two different locations in the genome; there are a series of tRNA genes upstream of Cha97 [lysQ, lysZ, lysY, valZ, lysW, valT, lysT]"											
+97		AAAAAAGCGCCCTAAAGGCGCTTTTTTGCTATCTGCG	2521489	2521525	37	Cha97b	+	lysV	xapR	>	>	<	yes	Cha358d	yes	Cha357, Cha358c					yes	(((((((((((.....)))))))))))((.....)).	-15,9					"Cha97 sequence matches two different locations in the genome; adjacent to Cha357; there are a series of tRNA genes upstream of Cha97 [lysV, valY, valX, valU]; near REPv173 repeat region"											
+98		ATAATGGGAGAGCGGAGTCTCTCCCTTTTAATTTTTCACT	784881	784920	40	Cha98	-	zitB 	ybgS 	<	<	<										.....(((((((......)))))))...............	-11,9																
+99		AGAAAGCCGACTGCAAGTGAGTCGGCTTTTTTGTTGCTAAC	786783	786823	41	Cha99	-	aroG 	gpmA 	>	<	<									yes	.(((((((((((.......)))))))))))...........	-16,7					near REP70 repeat region											
+100		AATGCCCGCTTAGTCGGGCATTTTCTTTTTCTCA	794930	794963	34	Cha100	+	acrZ 	modA 	>	>	>										((((((((......))))))))............	-11,2																
+101		AAAAGCGGCTTCCTGACAGGAGGCCGTTTTGTTTTGCAGCC	848331	848371	41	Cha101	-	glnH	dps 	<	<	<										.(((((((((((((...)))))))))))))...........	-19,2																
+102		AAAAATCCGCCCCGAGAGGCGGATTTTTTATATCACCA	850972	851009	38	Cha102	-	ompX 	opgE 	>	<	<	yes	Cha103								(((((((((((......)))))))))))..........	-14,7					overlaps with Cha103											
+103		AAAAATCCGCCTCTCGGGGCGGATTTTTGTTTTTAAGG	850982	851019	38	Cha103	+	ompX 	opgE	>	>	<	yes	Cha102								((((((((((((....))))))))))))..........	-16,4					"overlaps with Cha102; invades 6bp at 3' of opgE gene"											
+104		AAAAGGCGGACTCATAATCCGCCTTTTTTATTTGCCA	854770	854806	37	Cha104	-	ybiR 	ldtB 	>	<	<	yes	Cha105								((((((((((.......))))))))))..........	-13,3					overlaps with Cha105											
+105		AAAAGGCGGATTATGAGTCCGCCTTTTGCTTTAAGTT	854780	854816	37	Cha105	+	ybiR 	ldtB 	>	>	<	yes	Cha104								((((((((((((...))))))))))))..........	-15,9					overlaps with Cha104											
+106		ACTAAGGGGGAGAAAGCGTCTCCCCCTTCATGTTTAAGTTTTTGTAAAAA	878634	878683	50	Cha106	+	bssR 	yliI 	>	>	>										...((((((((((.....))))))))))......................	-17,7																
+107		TATAACCGGATGACGTTTCGCGCCATCCGGTTATCAGAAGATTAA	881926	881970	45	Cha107	-	dacC	deoR 	>	<	<	yes	Cha108						yes		.(((((((((((.(((...))).)))))))))))...........	-18,6					"overlaps with Cha108; contain REPt81 repeat region; invades 4bp at 3' of dacC gene"											
+108		GATAACCGGATGGCGCGAAACGTCATCCGGTTATACGTCATTAAT	881936	881980	45	Cha108	+	dacC 	deoR	>	>	<	yes	Cha107						yes		.((((((((((((((.....))))))))))))))...........	-22,5					"overlaps with Cha107; invades 5bp at 3' of deoR gene"											
+109		GAATGCCTGATCGCACAAAGCAGTCAGGCATTTTTTTACCCTT	884898	884940	43	Cha109	-	mdfA	ybjH 	>	<	<										(((((((((((.((.....)).)))))))))))..........	-17,6					invades 8bp at 3' of mdfA gene											
+110		GACAAGCCCTCGCGTTGAGGGCTTTACTGATTTTTTC	890453	890489	37	Cha110	-	ybjM	grxA 	>	<	<										...((((((((.....)))))))).............	-13,4					invades 14bp at 3' of ybjM gene											
+111		CATAATGCCGCGCATGTCGCGGCATTGTTTTCATGGAAG	897957	897995	39	Cha111	+	potI 	ybjO	>	>	>										.(((((((((((.....)))))))))))...........	-16,3					invades 7bp at 5' of deoR											
+112		AGAAGGCCTGGCGTAATGTCAGGCCTTTTTTTAAGATGT	915306	915344	39	Cha112	-	lysO	aqpZ 	<	<	<										.(((((((((((.....)))))))))))...........	-18,5																
+113		AAAATGCCAGCCCGATCGGCTGGCATTTTTATCTCAAAA	922295	922333	39	Cha113	-	macB 	cspD 	>	<	<	yes	Cha114								((((((((((((.....))))))))))))..........	-18,5					overlaps with Cha114											
+114		AAAATGCCAGCCGATCGGGCTGGCATTTTGCCTTTAGGA	922305	922343	39	Cha114	+	macB 	cspD 	>	>	<	yes	Cha113								((((((((((((.....))))))))))))..........	-20,4					overlaps with Cha113											
+115		AAGTCCGTAATCTCGAAAGAGGTTACGGACTTTTTGTTTATGGG	925564	925607	44	Cha115	+	clpA 	serW	>	>	<			yes	Cha116						((((((((((((((....))))))))))))))............	-21,4					adjacent to Cha116											
+116		AAGAGCTCGTACGAAAGTGCGAGCTTTTTTTTCGCATT	925837	925874	38	Cha116	-	clpA	serW 	>	<	<			yes	Cha115						((((((((((((....))))))))))))..........	-17,2					adjacent to Cha115											
+117		TAAAAGGTCGGTTTAACCGGCCTTTTTATTTTGTGAT	926151	926187	37	Cha117	-	serW 	infA 	<	<	<										.(((((((((((...)))))))))))...........	-14,1																
+118		AGAAGGCGACACCATGCGACTATGGGTCGCCTTTATTTTTTCCCC	931015	931059	45	Cha118	-	cydD 	trxB 	<	<	<										.(((((((((.(((((....))))))))))))))...........	-20,1																
+119		AGCAACAGTACTGGGGTAACCTGGTACTGTTGTCCGTTTTAGCA	933144	933187	44	Cha119	+	lrp 	ftsK 	>	>	>										.((((((((((((((....))))))))))))))...........	-21,9																
+120		TAAAAAGCGCCTGCGGGCGCTTTTTTTGTCTCCCTT	940740	940775	36	Cha120	+	serS 	dmsA 	>	>	>										.((((((((((....))))))))))...........	-15,4																
+121		AACAACCGGGGTTTCGGCCCCGGTTCTCTTTTATTTCT	944901	944938	38	Cha121	+	dmsC 	ycaC	>	>	<										...(((((((((....))))))))).............	-15,9					invades 8bp at 3' of ycaC gene											
+122		TTCAAGCAGAGTGTGAACTTACTGTTTCACACTCTGCTTTTTTGTTTCTTCT	947025	947076	52	Cha122	+	ycaD 	ycaM 	>	>	>										...(((((((((((((((.....).)))))))))))))).............	-21,9																
+123		AAAGCGGCAACTTTATTGAGTTGCCGCTTTTTTATTCCGCGC	950289	950330	42	Cha123	-	ycaK 	pflA 	>	<	<	yes	Cha124								(((((((((((((....)))))))))))))............	-19,9					overlaps with Cha124											
+124		AAAGCGGCAACTCAATAAAGTTGCCGCTTTACGGGGAAAT	950301	950340	40	Cha124	+	ycaK 	pflA	>	>	<	yes	Cha123								((((((((((((......))))))))))))..........	-18,7					"overlaps with Cha123; invades 1bp at 3' of pflA gene"											
+125		TAAAGGCTCCACGAAAGTGGGGCCTTTTTTAGCGCGAG	951196	951233	38	Cha125	-	pflA 	pflB 	<	<	<										.(((((((((((....)))))))))))...........	-18,5																
+126		AATCCCCACAGCCAGCCTGTGGGGTTTTTATTTCTGTTG	958758	958796	39	Cha126	+	serC 	aroA 	>	>	>										...((((((((.....))))))))...............	-14,1																
+127		ATCAAAACGTCGGCACATTGTCGGCGTTTTTTTTCGGACCTTG	960132	960174	43	Cha127	+	aroA 	ycaL 	>	>	>										...((((((((((((...)))))))))))).............	-14																
+128		AGAAAAGCACCTGTCGGGTGCTTTTTTCATTTCTCTA	964137	964173	37	Cha128	+	ihfB 	ycaI 	>	>	>										.(((((((((((...)))))))))))...........	-13,5																
+129		ATTAAGGCGGCAGCAATGCCGCCTTTTCTTTTTCCGAA	980788	980825	38	Cha129	+	mukB 	ldtD	>	>	>										...(((((((((....))))))))).............	-16,5																
+130		AAAAAACAGGACTTTGGTCCTGTTTTTTTTATACCTTC	985831	985868	38	Cha130	-	aspC 	ompF 	<	<	<										((((((((((((....))))))))))))..........	-14,7																
+131		CAAGAGCCAGCGCCCGCTGGCTCTTTTTTTATCTTT	987538	987573	36	Cha131	-	ompF	asnS 	<	<	<										.((((((((((....))))))))))...........	-17,8																
+132		CATCAGGGAGCTAATCGGCTCCCTTTTTTTACCTTTAA	989113	989150	38	Cha132	-	asnS 	pncB 	<	<	<										....((((((((....))))))))..............	-13,5																
+133		ATTCCCCGAATGGCGGCGCTATTGCCGCCATTCGGTTATTTATCAAGCCA	993227	993276	50	Cha133	-	pepN	ssuB 	>	<	<										.....((((((((((((......))))))))))))...............	-25,1					invades 8bp at 3' of pepN gene											
+134		TAGTACCCCTCCAGTGTTCTGGAGGGGATATTCATATTTTTTA	998434	998476	43	Cha134	+	elfA 	elfD 	>	>	>										.(((((((((((((....))))))))).))))...........	-19,6																
+135		GATAATCAGGGCTTTATTTTCAGCCCTGGTTGTTTTATATTCAT	1005805	1005848	44	Cha135	+	pyrD 	zapC 	>	>	>										(((((((((((((........)))))))))))))..........	-18																
+136		TATAACCGTCTCCGGTATGTTGCCTGAGGCGGTTTTTTTGTCTCTAA	1015477	1015523	47	Cha136	+	pqiC 	rmf 	>	>	>										...(((((((((.((((...)))).))))))))).............	-17,7																
+137		CGAAACCTCCGCAATGCGGAGGTTTCTTTTTAAAGAG	1015889	1015925	37	Cha137	-	rmf 	fabA 	>	<	<	yes	Cha138								.(((((((((((...)))))))))))...........	-19,3					overlaps with Cha138											
+138		AGAAACCTCCGCATTGCGGAGGTTTCGCCTTTTGATA	1015899	1015935	37	Cha138	+	rmf 	fabA 	>	>	<	yes	Cha137								.(((((((((((...)))))))))))...........	-19,3					overlaps with Cha137											
+139		AAAAACCCCGCTGCTGCGGGGTTTTTTTTGCCTTTA	1018962	1018997	36	Cha139	-	matP 	ompA 	>	<	<	yes	Cha140								(((((((((((....)))))))))))..........	-17,6					overlaps with Cha140											
+140		AAAAAACCCCGCAGCAGCGGGGTTTTTCTACCAGACGA	1018971	1019008	38	Cha140	+	matP 	ompA 	>	>	<	yes	Cha139								.(((((((((((....)))))))))))...........	-17,6					overlaps with Cha139											
+141		AATCCCCGGAAGGTTTTTGCCTTCCGGGGATTTTTTATTTGGCC	1028350	1028393	44	Cha141	-	yccU	hspQ 	>	<	<	yes	Cha142						yes		((((((((((((((....))))))))))))))............	-26,1					"overlaps with Cha142; contain REPt88 repeat region; invades 10bp at 3' of hspQ gene"											
+142		AAAATCCCCGGAAGGCAAAAACCTTCCGGGGATTTGTTCAGGGATT	1028360	1028405	46	Cha142	+	yccU 	hspQ	>	>	<	yes	Cha141						yes		.((((((((((((((......))))))))))))))...........	-25,9					"overlaps with Cha141; contain REPt88 repeat region; invades 2bp at 3' of hspQ gene"											
+143		ATAGCCTCGCTTTATGCGGGGCTTTGTTTTTTGTTAC	1030702	1030738	37	Cha143	-	tusE 	yccA 	<	<	<										..((((((((.....))))))))..............	-14,6																
+144		GATAAGGGGTTAGCTAAATGCTAACCCCTTTTTCTTTTGCCTG	1031577	1031619	43	Cha144	-	yccA 	serT 	<	<	<										((.(((((((((((.....)))))))))))..)).........	-19,8																
+145		CAGAGCATTCAGGTAACTGAATGCTCTTTTTTATGCATTA	1041913	1041952	40	Cha145	-	appA	etk 	>	<	<									yes	.(((((((((((....))))))))))).............	-17,7					"invades 3bp at 3' of appA gene; near REP90 repeat regio"											
+146		AGCGACTCCCCCGCTTCTCGCGGGGGAGTTTTCTGTTATTTCA	1066819	1066861	43	Cha146	-	agp	yccJ 	>	<	<										...(((((((((((.....))))))))))).............	-22,8					invades 8bp at 3' of agp gene											
+147		GTGCAGAGCCCGGGCGAACCGGGCTTTGTTTTGGGTGTTTA	1086068	1086108	41	Cha147	+	phoH 	pgaD	>	>	<										..(((((((((((.....)))))))))))............	-21,1					invades 3bp at 3' of pgaD gene											
+148		AAGAGCTCGTACGAAAGTACGGGCTTTTTTTTCGTATA	1096975	1097012	38	Cha148	-	ycdU 	serX 	>	<	<			yes	Cha148b, Cha148c						((((((((((((....))))))))))))..........	-16,3					Cha148 sequence matches three locations in the genome. All adjacent											
+148		AAGAGCTCGTACGAAAGTACGGGCTTTTTTTTCGTATA	1097337	1097374	38	Cha148b	-	ycdU 	serX 	>	<	<			yes	Cha148, Cha148c						((((((((((((....))))))))))))..........	-16,3					Cha148 sequence matches three locations in the genome. All adjacent											
+148		AAGAGCTCGTACGAAAGTACGGGCTTTTTTTTCGTATA	1097518	1097555	38	Cha148c	-	ycdU 	serX 	>	<	<			yes	Cha148, Cha148b						((((((((((((....))))))))))))..........	-16,3					Cha148 sequence matches three locations in the genome. All adjacent											
+149		CGAAAGCGTGAGTGCCCCTCACGCTTTATTTTTGATTTC	1100767	1100805	39	Cha149	-	ycdZ 	csgG 	>	<	<			yes	Cha150, Cha151					yes	..((((((((((.....))))))))))............	-14,4					"adjacent to Cha150; adjacent to Cha151; invades 21bp at 3' of ycdZ gene; near REPt96 repeat region"											
+150		AAAAAGCCGGAATTATCATCCGGCATTTTACTGTTTAAG	1100806	1100844	39	Cha150	-	ycdZ 	csgG 	>	<	<	yes	Cha151	yes	Cha149				yes		((((.((((((.......)))))).))))..........	-10,8					"overlaps with Cha151; adjacent to Cha149; contain REPt96 repeat region"											
+151		AAAATGCCGGATGATAATTCCGGCTTTTTTATCTGTCAG	1100816	1100854	39	Cha151	+	ycdZ 	csgG	>	>	<	yes	Cha150	yes	Cha149				yes		((((.((((((.......)))))).))))..........	-11,5					"overlaps with Cha150; adjacent to Cha149; contain REPt96 repeat region; invades 4bp at 3' of csgG gene"											
+152		AGAAACAGGGCGCAAGCCCTGTTTTTTTTCGGGAGA	1104920	1104955	36	Cha152	+	csgA 	csgC 	>	>	>										.((((((((((....))))))))))...........	-16,4																
+153		ATAACCCGCTTCCAGAAACTGGTGGCGGGTTCTTTTTTGAGAA	1107691	1107733	43	Cha153	-	clsC	opgC 	>	<	<					yes	clsC				...(((((((.((((...)))).)))))))((((....)))).	-19,9					** Cha153 terminator inside clsC gene											
+154		ATCAAGCCCTGGTAACTGCCAGGGCTTTTTTATTTCATCT	1141126	1141165	40	Cha154	-	flgL 	rne 	>	<	<										...((((((((((....)))))))))).............	-17,8																
+155		GAACATCTCCAGGCGGTCGTTCGACCGCCTGAGTTTTATCTTTTTGTC	1151854	1151901	48	Cha155	+	acpP 	fabF 	>	>	>										.........(((((((((....))))))))).................	-18,6																
+156		ATAAAAGGTCCGCTTGCGGGCCTTTTTTCTTAGCTTTT	1153200	1153237	38	Cha156	+	fabF 	pabC 	>	>	>										..((((((((((....))))))))))............	-13,3																
+157		ACTAAGGCAGCCAGATGGCTGCCTTTTTTACAGGTGTT	1159322	1159359	38	Cha157	+	ptsG 	fhuE 	>	>	<										...(((((((((....))))))))).............	-16,5																
+158		ATTTGGCCCCTCATTCGCTCAGGCTGAGGGGCTTTTTTTGCGACTTA	1168156	1168202	47	Cha158	+	ycfJ 	comR	>	>	<										....(((((((((.((.....)).)))))))))..............	-18,2					invades 3bp at 3' of comR gene											
+159		TTTTCCCCGCGACATGCCGTGTCGCGGGGATTTTTTTATCCGG	1169366	1169408	43	Cha159	+	bhsA 	ldtC 	>	>	<										...((((((((((((...)))))))))))).............	-23																
+160		AAGCGGGCGGTGGTATTACCGCCCGTTTTTTAGTTAGCAA	1181737	1181776	40	Cha160	-	ymfA 	potD 	<	<	<										((((((((((((....))))))))))))............	-19,8																
+161		ATTAACGGGAGCGTAACGCTCCCGTTGTTTTTTGTTAGG	1196394	1196432	39	Cha161	+	icd 	ymfD	>	>	<			yes	Cha162						..(((((((((((...)))))))))))............	-18,1					"adjacent to Cha162; inside cryptic prophage e14"											
+162		GAAGGGGCCGCGCTCGCGGCCTTTTTTACATTCCGC	1196781	1196816	36	Cha162	-	icd	ymfD 	>	<	<			yes	Cha161						(((((((((((....)))))))))))..........	-16,7					"adjacent to Cha161; inside cryptic prophage e14"											
+163		ATGAACCTGCTTCGGCAGGTTTTTTTATACTTGA	1202216	1202249	34	Cha163	-	ymfJ 	ymfK 	<	<	<										..((((((((....))))))))............	-11,6																
+164		AACAACGGGCGTGTTATACGCCCGTTTCAATATTTAACA	1211588	1211626	39	Cha164	-	icdC 	iraM 	>	<	<	yes	Cha165								...((((((((((...)))))))))).............	-15,3					overlaps with Cha165											
+165		AAACGGGCGTATAACACGCCCGTTGTTTTATTTATGT	1211600	1211636	37	Cha165	+	icdC 	iraM 	>	>	<	yes	Cha164								.(((((((((.....))))))))).............	-15,3					overlaps with Cha164											
+166		ATGTACCGCGTCGATGAATACGACGCGGTTTTTTAGCTAACGG	1222254	1222296	43	Cha166	-	ycgH 	ymgD 	>	<	<										....(((((((((.......)))))))))..............	-15,8																
+167		TTCAAGGCAGAGTTATCTCTGCCTTGAGTTTTTCATCC	1224217	1224254	38	Cha167	-	ycgI	minE 	>	<	<										((((((((((((....))))))))))))..........	-19,6																
+168		AAAAAACCCCTCGTTTGAGGGGTTTGCTCTTTAAACGG	1235664	1235701	38	Cha168	-	fadR 	ycgB 	>	<	<	yes	Cha169								...(((((((((....))))))))).............	-14,9					overlaps with Cha169											
+169		AGCAAACCCCTCAAACGAGGGGTTTTTTGTTGTTTTTA	1235674	1235711	38	Cha169	+	fadR 	ycgB	>	>	<	yes	Cha168								((((((((((((....)))))))...))))).......	-14,6					"overlaps with Cha168; invades 3bp at 3' of ycgB gene"											
+170		AAGGCGGATAGCGATACAGATGCCGCTATCCGCTTT	1244992	1245027	36	Cha170	+	ymgE 	ycgY 	>	>	>										(((((((((((((..........)))))))))))))	-19,9																
+171		TAAAATCCACGCAATTGCGTGGATTTTTCATTTCACCG	1256628	1256665	38	Cha171	-	ycgV	ychF 	<	<	<										.(((((((((((....)))))))))))...........	-15,5																
+172		AAAGACCCGCTGCGGCGGGTTTTTTTGTCTGTAA	1260881	1260914	34	Cha172	-	dauA 	prs 	<	<	<										((((((((((....))))))))))..........	-15,1																
+173		AACCGGCCGCAGGGGTAACAGCCTGCGGCCTTTTTTGTATCCGG	1269079	1269122	44	Cha173	-	kdsA 	ldrA 	>	<	<										....(((((((((........)))))))))..............	-21,4																
+174		AACCGGCCGCAGGGGTAACAGCCTGCGGCCATTTTTGTCTTTAT	1269614	1269657	44	Cha174	-	rdlA 	ldrB 	>	<	<										....(((((((((........)))))))))..............	-21,5					Cha174 sequence is identical to Cha175											
+175		AACCGGCCGCAGGGGTAACAGCCTGCGGCCATTTTTGTCTTTAT	1270149	1270192	44	Cha175	-	rdlB 	ldrC 	>	<	<										....(((((((((........)))))))))..............	-21,5					Cha175 sequence is indentical to Cha174											
+176		ATAGACCCTGCTTCGGCGGGGTTTTTTTATGGGCAC	1286543	1286578	36	Cha176	+	narI 	ychS 	>	>	>									yes	..(((((((((....)))))))))............	-13,9					"near REPv108a repeat region; near REPv108b repeat region"											
+177		AAAAACGGCGTCGATTGCTCAACGCCGTTTCGTGGATAACAC	1292377	1292418	42	Cha177	-	galU 	hns 	>	<	<	yes	Cha178	yes	Cha179						..(((((((((.((....)).))))))))).(((.....)))	-15,2					"overlaps with Cha178; adjacent to Cha179"											
+178		AAACGGCGTTGAGCAATCGACGCCGTTTTTTTATAGCTTA	1292389	1292428	40	Cha178	+	galU 	hns 	>	>	<	yes	Cha177	yes	Cha179						((((((((((((....))))))))))))............	-18					overlaps with Cha177											
+179		TAAAATCCCGCCAGCGGCGGGATTTTTTATTGTCCGG	1292450	1292486	37	Cha179	-	galU 	hns 	>	<	<			yes	Cha177, Cha178						.(((((((((((...)))))))))))...........	-16,5					"adjacent to Cha177; adjacent to Cha178"											
+180		TATAACGGCTTCCACAACAGGGAGCCGTTTTCTTATGCCACT	1295315	1295356	42	Cha180	-	insZ	adhE 	<	<	<										...((((((((((......)))))))))).............	-16,5					inside mobile element											
+181		AAAAGGGCTGACAACTGTCAGCCCTTATTGTTTTTAAA	1306764	1306801	38	Cha181	-	oppF	yciU 	>	<	<	yes	Cha182								..((((((((((....))))))))))............	-18,2					"overlaps with Cha182; invades 5bp at 3' of oppF gene"											
+182		ATAAGGGCTGACAGTTGTCAGCCCTTTTTCACGCTAAA	1306774	1306811	38	Cha182	+	oppF 	yciU 	>	>	<	yes	Cha181								..((((((((((....))))))))))............	-17,7					overlaps with Cha181											
+183		CAAAAGCCTCCGGTCGGAGGCTTTTGACTTTCTGCT	1311808	1311843	36	Cha183	-	tonB	yciA 	>	<	<	yes	Cha184								(((((((((((....)))))))))))..........	-18,4					"overlaps with Cha184; invades 1bp at 3'of tonB gene"											
+184		CAAAAGCCTCCGACCGGAGGCTTTTGACTATTACTC	1311818	1311853	36	Cha184	+	tonB 	yciA	>	>	<	yes	Cha183								(((((((((((....)))))))))))..........	-18,4					"overlaps with Cha183; invades 6bp at 3' of yciA gene"											
+185		ATTGACCCCGTATATTACGGGGTCGTTTTTGTGCGGAAT	1314658	1314696	39	Cha185	-	ompW	yciE 	>	<	<										...(((((((((...)))))))))...............	-16					invades 1pb at 3'of ompW gene											
+186		ACAGCCGCCAGTTCCGCTGGCGGCATTTTAACTTTCTTT	1316373	1316411	39	Cha186	-	yicG	trpA 	<	<	<										...(((((((((...)))))))))...............	-18,1																
+187		CCCAGCCCGCCTAATGAGCGGGCTTTTTTTTGAACAA	1322962	1322998	37	Cha187	-	trpE 	trpL 	>	<	<										...((((((((....).))))))).............	-14																
+188		AAAACGCGAGGTCTTAGCCTCGCGTTTGTCTTTTACAT	1330376	1330413	38	Cha188	-	sohB	yciN 	>	<	<	yes	Cha189								.(((((((((((....)))))))))))...........	-17,7					"overlaps with Cha189; invades 6bp at 3' of sohB gene"											
+189		AAACGCGAGGCTAAGACCTCGCGTTTTGCTTTAATCAA	1330387	1330424	38	Cha189	+	sohB 	yciN	>	>	<	yes	Cha188								((((((((((......))))))))))............	-15,3					"overlaps with Cha188; invades 8bp at 3' of yciN gene"											
+190		ACAAAGGGTCGCGAAAGCGGCCCTTTTTTATTGCATAT	1333672	1333709	38	Cha190	+	topA 	cysB 	>	>	>										..((((((((((....))))))))))............	-17,1																
+191		AAAGCCACGGATATATCCGTGGCTTTTTATGTTAACCG	1342978	1343015	38	Cha191	-	yciH	osmB 	>	<	<	yes	Cha192								(((((((((((....)))))))))))............	-17,1					"overlaps with Cha192; invades 7bp at 3'of "											
+192		AAAAAGCCACGGATATATCCGTGGCTTTCGAATATTTTAC	1342988	1343027	40	Cha192	+	yciH 	osmB 	>	>	<	yes	Cha191								..(((((((((((....)))))))))))............	-17,7					overlaps with Cha191											
+193		ACGGCCCATTCCTCATGGATGGGCCGTTTATTTCCCCGC	1346930	1346968	39	Cha193	-	ymiB 	rnb 	>	<	<										(((((((((.((....)))))))))))............	-19,1																
+194		AAAGATGGGCGGCGTTCTGCCGCCCGTTATCTCTGTTATAC	1350197	1350237	41	Cha194	-	yciW 	fabI 	<	<	<										...((((((((((.....)))))))))).............	-19,5																
+195		CATGAGCGGCGCTTATGCGCCGTTTTTTTTTCTGTCAC	1370014	1370051	38	Cha195	+	pspE 	ycjM 	>	>	>										...(((((((((....))))))))).............	-15,8																
+196		ATATGCCTGATGGTGTTGCACCATCAGGCATATTCGCGCTTAC	1388258	1388300	43	Cha196	-	tyrR	tpx 	>	<	<	yes	Cha197						yes		(((((((((((((((...)))))))))))))))..........	-23,9					"overlaps with Cha197; contain REPt114 repeat region; invades 4bp at 3'of tyrR gene"											
+197		ATATGCCTGATGGTGCAACACCATCAGGCATATTAAATTATGC	1388268	1388310	43	Cha197	+	tyrR 	tpx	>	>	<	yes	Cha196						yes		(((((((((((((((...)))))))))))))))..........	-23,9					"overlaps with Cha196; contain REPt114 repeat region; invades 6bp at 3' of tpx gene"											
+198		ACAAGGCCCGAGTTATCGGGCCTATTTTTTACTTAC	1397619	1397654	36	Cha198	-	ynaJ	uspE 	>	<	<										...((((((((....)))))))).............	-16,3					invades 4bp at 3' of ynaJ gene											
+199		ACAGCCCGCCGGTTCAGGCGGGCTTTTTTGTGGGGTGA	1429009	1429046	38	Cha199	+	lomR (frag2)	stfR	>	>	>										..((((((((......))))))))..............	-18,2																
+200		TAACGCCCGCACATTGCTGCGGGCTTTTTGATTCATTT	1435144	1435181	38	Cha200	-	ttcC 	uspF 	<	<	<										....(((((((......)))))))..............	-14,1																
+201		AAAAGCCCGGACGACTGTTCGGGCTTGTCTTTTTATAT	1437189	1437226	38	Cha201	-	micC	ydbK 	>	<	<					yes	micC	yes			..((((((((((....))))))))))............	-16,9					** Cha201 terminator inside micC (ncRNA) gene											
+202		AAAAAACGGCACCAGGTGCCGTTTTTTACTTATGAGC	1449027	1449063	37	Cha202	-	feaB 	tynA 	>	<	<	yes	Cha203								((((((((((((...))))))))))))..........	-14,9					overlaps with Cha203											
+203		AAAAAACGGCACCTGGTGCCGTTTTTTTGTCTGAAAC	1449037	1449073	37	Cha203	+	feaB 	tynA 	>	>	<	yes	Cha202								((((((((((((...))))))))))))..........	-14,3					overlaps with Cha202											
+204		ATGAAGGGCAACGGCGAATAGTTGCCCTTTTATTTCACTAAG	1451548	1451589	42	Cha204	-	tynA 	paaZ 	<	<	<										..((((((((((........))))))))))............	-16,3																
+205		ATAAAGCAGAGCTTAAACATAACTCTGCTTTATAATTAAAGGG	1465082	1465124	43	Cha205	-	paaY 	ynbG 	>	<	<	yes	Cha206								(((((((((((.(((....))))))))))))))..........	-13,9					overlaps with Cha206											
+206		ATAAAGCAGAGTTATGTTTAAGCTCTGCTTTATTTATTTGAGT	1465092	1465134	43	Cha206	+	paaY 	ynbG 	>	>	<	yes	Cha205								(((((((((((((.......)))))))))))))..........	-15,6					overlaps with Cha205											
+207		ACAAAAGGGAAAGATGCATTTCCCTTTTTTTCTTTTTTAA	1475089	1475128	40	Cha207	+	pdxI 	ydbD 	>	>	>										..((((((((((......))))))))))............	-11,5																
+208		AAAAACCCGGTAAGCATTTAGCGCCGGGTTTTTTATTAATTCT	1486987	1487029	43	Cha208	+	hrpA 	ydcF 	>	>	>										(((((((((((..((.....)))))))))))))..........	-16,1																
+209		GCACAGGCGGAGGAAAAAACCTCCGCCTCTTTCACTCATTAA	1489668	1489709	42	Cha209	-	aldA	gapC 	>	<	<								yes		....(((((((((......)))))))))..............	-18,1					"contain REPt116 repeat region; invades 4bp at 3' of aldA gene"											
+210		TAAGCCGCCAGCCAGGCGGCTTTTTTAACAACTGC	1498883	1498917	35	Cha210	+	ydcH 	rimL 	>	>	>										.((((((((.....)))))))).............	-14,6																
+211		AGACGCGCCATCGTTAGATGGCGCTTTTTATCCGGTGC	1503130	1503167	38	Cha211	+	ydcL 	yncK 	>	>	<										....((((((((....))))))))..............	-16,2					invades 7bp at 5' of a mobile element containing ynck and insQ genes											
+212		AATTTGCCCGGCACGTAGCCGGGCAATTTTGCAATTAAC	1524447	1524485	39	Cha212	+	yncE 	ansP	>	>	<										...(((((((((.....))))))))).............	-18,2					invades 5bp at 3' of ansP gene											
+213		GAAAATGGCGCTGTAAAAGGCGCCATTTTCATATTGTAGA	1552012	1552051	40	Cha213	+	fdnI 	yddM	>	>	<									yes	((((((((((((......))))))))))))..........	-20,1					"near REP120a repeat region; near REPv120b repeat region; near REP121a repeat region; near REPv121b repeat region"											
+214		AAACACCATTGCCTGCGCAATGGTGTTTTTGTTTTTATCT	1555757	1555796	40	Cha214	-	maeA 	sra 	<	<	<										((((((((((((....))))))))))))............	-16,3																
+215		AACAAGCCGGTGCTTTACCCACCGGCTTGTTACCCTCTTAA	1567444	1567484	41	Cha215	-	yddY 	yddW 	<	<	<										((((((((((((.......))))))))))))..........	-19,8																
+216		ACAAGGGAGCGATAATTCATCGCTCCCTTTTTCGTGCTTGC	1568892	1568932	41	Cha216	-	yddW 	gadC 	<	<	<										..(((((((((((.....)))))))))))............	-18,1																
+217		ACAGCCCCGTCAACACATCGTTGGCGGGGATTTTAGCAATATT	1572362	1572404	43	Cha217	-	gadB	pqqL 	<	<	<										....((((((((((.....))))))))))..............	-18,6																
+218		ATAAGCCGCATGTCGAGATGGCATGCGGCTTAATATTGCCGAC	1592617	1592659	43	Cha218	-	hipB 	yneO 	<	<	<								yes		.(((((((((((((.....)))))))))))))...........	-22,2					contain REPt123 repeat region											
+219		ATTGACAGCCACATCATGATGACCGTGGCTGTTAGTTTTTGAGTATA	1598566	1598612	47	Cha219	-	yneO	lsrK 	<	<	<										((((((((((((.(((...)))..))))))))))))...........	-16,9																
+220		GAACCCGGTTTCGACCGGGTTTCTTATTTCACCA	1609179	1609212	34	Cha220	-	yneE 	uxaB 	<	<	<										(((((((((....)))))))))............	-13,1																
+221		AAAGGCCCATTCGGGCCTTTTTTAATGGTACG	1618222	1618253	32	Cha221	+	ydeA 	marC	>	>	<										((((((((....))))))))............	-12,7					invades 11bp at 3' of marC gene											
+222		TAACCGGCCCCTTGTTACAGTTGTGTACAAGGGGCCTGATTTTTATGACGG	1622764	1622814	51	Cha222	+	mgtS	mgrR	>	>	<										.....((((((((((.(((....)))))))))))))...............	-22,6																
+223		TAAACCGGGGAGTAGCTGATACTCCCCGGTCATTTCACATATC	1666442	1666484	43	Cha223	-	clcB	ynfK 	>	<	<					yes	clcB				...(((((((((((.....))))))))))).............	-21,5					** Cha223 terminator inside clcB gene											
+224		AAGACGCTGCCCGCGCTGTCGGGCAGCGTTTGAACATTATTT	1672776	1672817	42	Cha224	-	ydgD	mdtI 	>	<	<	yes	Cha225								.((((((((((((......))))))))))))...........	-22,2					"overlaps with Cha225; invades 6bp at 3' of ydgD gene"											
+225		CAAACGCTGCCCGACAGCGCGGGCAGCGTCTTCATCAGGCAA	1672786	1672827	42	Cha225	+	ydgD 	mdtI	>	>	<	yes	Cha224								...((((((((((......)))))))))).............	-20,7					"overlaps with Cha224; invades 8bp at 3' of mdtI gene"											
+226		TATAAGGCGGCTTGATGCCGCCTTTCGCATTTTTAGTCACAA	1679387	1679428	42	Cha226	+	ydgH 	ydgI 	>	>	>										...((((((((.....))))))))..................	-15,2																
+227		ACAGAGCCGCCCTTCGGGGCGGTTTTTTTACATGGCAC	1686693	1686730	38	Cha227	-	fumC 	fumA 	<	<	<										..((((((((((....))))))))))............	-17,1																
+228		AAAACGCCGGAGAATTTTCACTCCGGCGTTTTCATCTGAAAA	1691370	1691411	42	Cha228	+	ydgA 	uidC 	>	>	<			yes	Cha229					yes	((((((((((((........))))))))))))..........	-19,4					"near REPv126a repeat region; near REP126b repeat region"											
+229		ATAACGCCGGAGAGAAAAATCTCCGGCGTTTCAGATTGTTGA	1691541	1691582	42	Cha229	-	ydgA 	uidC 	>	<	<			yes	Cha228					yes	..(((((((((((......)))))))))))............	-20,6					"adjacent to Cha228; near REP126b repeat region; near REPv126a repeat region"											
+230		AAAAATGGATGGTGCATTTGCACCATCCATTTTGTTACTTCGCG	1703225	1703268	44	Cha230	-	add	ydgJ	>	<	<	yes	Cha231								.((((((((((((((....))))))))))))))...........	-22,3					"overlaps with Cha231; invades 9bp at 3' of add gene; invades 1bp at 3'of ydgJ gene"											
+231		AAAATGGATGGTGCAAATGCACCATCCATTTTTCATGCAAGG	1703236	1703277	42	Cha231	+	add 	ydgJ	>	>	<	yes	Cha230								((((((((((((((....))))))))))))))..........	-21,3					"overlaps with Cha230; invades 10bp at 3' of ydgJ gene"											
+232		TACAAGCCGCTAACTTTTCGTTAGCGGCTTTTTTTTTGTTCAG	1714290	1714332	43	Cha232	+	dtpA 	gstA 	>	>	>										...(((((((((((.....))))))))))).............	-17,8																
+233		GGAAAGGGGGAGTGAGAAATCACTCCCCCTGGTTTTTATACAGG	1715894	1715937	44	Cha233	-	pdxY 	tyrS 	<	<	<										....(((((((((((....)))))))))))..............	-22,7																
+234		TACAGGCGCAACCCGTGAAGGTTGCGCCTTGTCTTTATTAGC	1744826	1744867	42	Cha234	-	mdtK	ydhQ 	>	<	<	yes	Cha235								.((((((((((((......))))))))).)))..........	-19,2					"overlaps with Cha235; invades 5bp at 3' of mdtK gene"											
+235		GACAAGGCGCAACCTTCACGGGTTGCGCCTGTATTTTTACGCAG	1744835	1744878	44	Cha235	+	mdtK 	ydhQ	>	>	<	yes	Cha234								....(((((((((((....)))))))))))(((....)))....	-20,9					"overlaps with Cha234; invades 8bp at 3' of ydhQ gene"											
+236		TCGAAGCGCCCTGATGGGCGCTTTTTTTATTTAATC	1757138	1757173	36	Cha236	+	pykF 	lpp 	>	>	>										..(((((((((....)))))))))............	-16,7																
+237		AAAATGGCGCACAATGTGCGCCATTTTTCACTTCACA	1757665	1757701	37	Cha237	-	lpp 	ldtE 	>	<	<	yes	Cha238								((((((((((((...))))))))))))..........	-16,9					overlaps with Cha238											
+238		AAAATGGCGCACATTGTGCGCCATTTTTTTTGTCTGC	1757675	1757711	37	Cha238	+	lpp 	ldtE	>	>	<	yes	Cha237								((((((((((((...))))))))))))..........	-16,9					overlaps with Cha237											
+239		GAAACCCTTAAGCCTGTGTCGCACAGACTTAAGGGTTTTCTTATTTCTG	1764665	1764713	49	Cha239	-	sufA	rydB	<	<	<										((((((((((((.(((((...))))).))))))))))))..........	-21,4					invades 1bp at 3' of rydB ncRNA											
+240		ATCTGGCGGCGCAGTTTGTTAAGAAGCTGCGCCGCCTGCAGATTATTTGTTCTGATA	1778333	1778389	57	Cha240	-	ydiO	ydiP 	>	<	<										....(((((((((((((......)))))))))))))..((((........))))...	-30,7					invades 15bp at 3'of gene ydiO											
+241		AAATCCCCGGCGGCGTTTAGTCGCCGGGGTTATGTGATCCCCG	1784688	1784730	43	Cha241	-	fadK 	ppsA 	>	<	<	yes	Cha242								....((((((((((.....))))))))))..............	-22,7					overlaps with Cha242											
+242		CATAACCCCGGCGACTAAACGCCGCCGGGGATTTATTTTATTTCTT	1784697	1784742	46	Cha242	+	fadK 	ppsA	>	>	<	yes	Cha241								.....((((((((.(.....).))))))))................	-17,7					"overlaps with Cha241; invades 9bp at 3' of ppsA gene"											
+243		AAAATGGACGGCGATGATACATCGCCGTCCATTTACTCCTGAATA	1792214	1792258	45	Cha243	-	ydiV 	nlpC 	<	<	<										.(((((((((((((((...)))))))))))))))...........	-25,1																
+244		TAAAAAGGCCGCTCTGCGGCCTTTTTTCTTTTCACTG	1795205	1795241	37	Cha244	-	btuC 	ihfA 	<	<	<										.(((((((((((...)))))))))))...........	-16,1																
+245		TGAAAGCCTCCCAGTGGAGGCTTTTTTTGTATGCGC	1799146	1799181	36	Cha245	-	pheS 	pheM 	<	<	<										.((((((((((....))))))))))...........	-14,9																
+246		AAAGAGGGAGCTAGTCTCCCTCTTTTCGTTTCAAC	1799350	1799384	35	Cha246	-	pheM 	rplT 	<	<	<										((((((((((.....))))))))))..........	-13,9																
+247		AATGACCAGGGGCAGTGATCTCGCTGCCCCTGGTTCTTTATCTGAAAT	1810047	1810094	48	Cha247	+	hxpB	ydjM 	>	>	>										...((((((((((((((....)))))))))))))).............	-28,3					invades 2bp at 3' of hxpB gene											
+248		GCTGGCAACGGTCCGTTTTGTATAGGGGCCGTTGCCTTACTTTTTAAAT	1812333	1812381	49	Cha248	+	tcyP 	ydjO	>	>	<					yes	ydjO				...(((((((((((.(.......).))))))))))).............	-22,4					**  Cha248 terminator inside gene ydjO											
+249		CAATACCGCAATATTTAAATTGCGGTTTTTAAGGGTATTT	1821219	1821258	40	Cha249	-	chbC 	chbB 	<	<	<										....((((((((......))))))))..............	-10,5																
+250		GGAAACCGGCCATTGCGCCGGTTTTTTTTGGCCTGA	1821853	1821888	36	Cha250	-	chbB 	osmE 	<	<	<										.(((((((((......)))))))))...........	-13,6																
+251		AAGACCGCCGGTCTTGTCCACTACCTTGCAGTAATGCGGTGGACAGGATCGGCGGTTTTCTTTTCTCTT	1825052	1825120	69	Cha251	-	ves 	spy 	<	<	<										((((((((((((((((((((((.....(((....)))))))))))))))))))))))))..........	-40,4																
+252		ACTTACCCGCAGAAATCATTCTGCGGGTATTAAGTTGCTTTCTTATAAAT	1825904	1825953	50	Cha252	-	spy	astE 	<	<	<										...(((((((((((....))))))))))).((((.......)))).....	-18,6																
+253		AAATATCCAGCGGATCAAGAAAATTCGTTGGATATTTTTTTTGCATG	1844915	1844961	47	Cha253	-	ynjI 	topB 	<	<	<										(((((((((((((((.......)))))))))))))))..........	-16,3																
+254		GAGTGGCCGACAGATCGTCGGCCACATTATTTTTTACGTCGA	1850704	1850745	42	Cha254	+	sppA 	ansA 	>	>	>										..(((((((((.....))))))))).................	-18,6																
+255		AAAAAGAGCGACTTCGGTCGCTCTTTTTTTTACCTGAT	1863788	1863825	38	Cha255	+	gapA 	yeaD 	>	>	>										((((((((((((....))))))))))))..........	-16,5																
+256		AAAAACAGGGCGTCACGCCCTGTTTTGCATTACGGTG	1865659	1865695	37	Cha256	-	yeaE 	mipA 	<	<	<										.(((((((((((...)))))))))))...........	-16,7																
+257		ACTATCAGCCAGGTCATTATCGCCTGGCTGATTTTTAGCTTACTG	1870240	1870284	45	Cha257	+	yeaH 	cdgI 	>	>	>										...(((((((((((.......))))))))))).............	-18,5																
+258		CAAAGGCTGCACACAGGCAGCCTTTGCTATTTTTTA	1878958	1878993	36	Cha258	-	yoaJ 	yeaQ 	>	<	<	yes	Cha259								((((((((((......))))))))))..........	-16,7					overlaps with Cha259											
+259		CAAAGGCTGCCTGTGTGCAGCCTTTGTGCAATTTAA	1878968	1879003	36	Cha259	+	yoaJ	yeaQ	>	>	<	yes	Cha258								((((((((((......))))))))))..........	-16,3					overlaps with Cha258											
+260		TTGAACCGCGTCACTGACGCGGTTTTTTTATTCGTTC	1883014	1883050	37	Cha260	+	dmlA 	yeaV 	>	>	>										..((((((((((...))))))))))............	-15,1																
+261		CAGACGCCGGTTAATCCGGCGTTTTTTTTGACGCC	1888010	1888044	35	Cha261	-	rnd 	fadD 	<	<	<										.(((((((((.....)))))))))...........	-14,9																
+262		GGTCAGGACGCTTTTAATCACATATAAAAAGCGTCCTTTTTCTCACAATCA	1894457	1894507	51	Cha262	+	yoaC 	yoaH 	>	>	<										....(((((((((((...........)))))))))))..............	-14,6																
+263		ACTACCGGGGCCTTTTGGCCCCGTTTTTTTATCTGGAG	1904758	1904795	38	Cha263	+	manZ 	yobD 	>	>	>										.....(((((((....)))))))...............	-16,5																
+264		ATAAAGCCTCGTCGAATGCGAGGCTTTTTACTATGCTTT	1907144	1907182	39	Cha264	-	rlmA 	cspC 	<	<	<										..((((((((((.....))))))))))............	-14,3																
+265		AAGAACCTGTCGGAATATCAAACAGACAGGTTCTTTATTTAGCAT	1909256	1909300	45	Cha265	-	yobH 	kdgR 	>	<	<	yes	Cha266								(((((((((((.............)))))))))))..........	-15,7					overlaps with Cha266											
+266		ATAAAGAACCTGTCTGTTTGATATTCCGACAGGTTCTTACTCTCATCAGAA	1909263	1909313	51	Cha266	+	yobH 	kdgR	>	>	<	yes	Cha265								...(((((((((((.(.........).))))))))))).............	-15,8					"overlaps with Cha265; invades 6bp at 3' of kdgR gene"											
+267		AAAAAGCGCGTCCTGATCGACGCGCTTTTTTTATGCCCTG	1911640	1911679	40	Cha267	-	yebQ	htpX 	>	<	<	yes	Cha268								((((((((((((......))))))))))))..........	-17,2					"overlaps with Cha268; invades 10bp at 3' of yebQ gene"											
+268		AAAAAGCGCGTCGATCAGGACGCGCTTTTTAGTATTTACT	1911650	1911689	40	Cha268	+	yebQ 	htpX 	>	>	<	yes	Cha267								((((((((((((......))))))))))))..........	-19,1					overlaps with Cha267											
+269		ATCAATCAGGCACAAGAAATTGTGCCTGATTTTTTAACAGCGAC	1912723	1912766	44	Cha269	-	htpX 	prc 	<	<	<										...((((((((((((....)))))))))))).............	-18,3																
+270		CTGGACCGAATACAGGAATCGTGTTCGGTCTCTTTTTATCTGTTA	1923096	1923140	45	Cha270	-	ryeA, sdsR	ryeA, sdsR	>,<	<	>,<			yes	Cha271	yes	ryeA,sdsR	yes			..(((((((((((.......)))))))))))..............	-15,8					"inside ryeA ncRNA; inside sdsR ncRNA; adjacent to Cha271; ryeA ncRNA and sdsR ncRNA overlaps in different locations"											
+271		AAAAAAACCGCCTCAGTTCTTTCACCAGAACGGGCGGTTTTTAACATTTCAGCTGATG	1923278	1923335	58	Cha271	-	ryeA	yebY 	>	<	<			yes	Cha270	yes	ryeA	yes			..(((((((((((..(((((......))))))))))))))))..((((......))))	-20,3					"inside ryeA ncRNA; adjacent to Cha270; ryeA ncRNA and sdsR ncRNA overlaps in different locations"											
+272		AAAATGCCCGATCGAGGATCGGGCATTTTTGTAGCGTTT	1932071	1932109	39	Cha272	-	purT 	eda 	>	<	<	yes	Cha273						yes		(((((((((((((...)))))))))))))..........	-18,4					"overlaps with Cha273; contains REPt136 repeat region"											
+273		AAAAATGCCCGATCCTCGATCGGGCATTTTGACTTTTACAG	1932080	1932120	41	Cha273	+	purT 	eda	>	>	<	yes	Cha272						yes		.(((((((((((((...)))))))))))))...........	-19,4					"overlaps with Cha272; contain REPt136 repeat region; invades 6bp at 3' of eda gene"											
+274		AGGCCTCGTGCGGATTCACCCACGAGGCTTTTTTTATTACAC	1934720	1934761	42	Cha274	-	edd 	zwf 	<	<	<										.(((((((((.((.....))))))))))).............	-18,4																
+275		GCAGCCGGTACGCAGTCAGTACCGGCTTTTTTTATTTGGTG	1940259	1940299	41	Cha275	-	lpxM 	mepM 	<	<	<										..(((((((((.......)))))))))..............	-16,6																
+276		ACCAGGCCCCTGCAATTTCAACAGGGGCCTTTTTTTATCCCTG	1958434	1958476	43	Cha276	-	torY	micL	<	<	<					yes	micL	yes			...(((((((((.........))))))))).............	-17,7																
+277		AAGCCTGATCAGGGTTAGCCGATCAGGCTTTTTTATTGCCAT	1961815	1961856	42	Cha277	+	argS 	yecT 	>	>	>										((((((((((.((.....))))))))))))............	-17,8																
+278		ATGAACCCGATGATCTGCGCATCGGGTTTTTTATTTCAATT	1972772	1972812	41	Cha278	-	tar 	cheW 	<	<	<										..((((((((((.......))))))))))............	-14,3																
+279		CAGCAGCGGTAACGACGTACCGCTGCTTTTTTTTGCCCCA	1977202	1977241	40	Cha279	-	motA 	flhC 	<	<	<										.((((((((((......)))))))))).............	-17,3																
+280		CATAGCCAACCGCCATAACGGTTGGCTGTTCTTCGTTGCA	1982478	1982517	40	Cha280	-	otsB 	araH 	<	<	<										.(((((((((((......)))))))))))...........	-17,9																
+281		AAAACCGCTGCTTCAAACAGATGAGGCAGCGGTTTCTCAAAACCTT	1987460	1987505	46	Cha281	-	ftnB 	yecJ 	>	<	<	yes	Cha282								.((((((((((((((......))))))))))))))...........	-23					overlaps with Cha282											
+282		AGAAACCGCTGCCTCATCTGTTTGAAGCAGCGGTTTTTTTAATGGGAT	1987469	1987516	48	Cha282	+	ftnB 	yecJ	>	>	<	yes	Cha281								.(((((((((((.(((......))).)))))))))))...........	-21,3					"overlaps with Cha281; invades 10bp at 3' of yecJ gene"											
+283		AAAAAACCTGCTCCGGCAGGTTTTTTTGTGTCCTGA	1987836	1987871	36	Cha283	-	yecJ 	azuC 	<	<	<										(((((((((((....)))))))))))..........	-14,5																
+284		AAACCACCTTCGGGTGGTTTTTTTGTGCCTGC	1991740	1991771	32	Cha284	-	yecA 	leuZ 	<	<	<										((((((((....))))))))............	-10,8					there are a series of tRNA genes upstream of Cha284 [leuZ, cysT, glyW]											
+285		AAAAACCGGCTGAAAGGCACGCTATCAGCCGGTTTTATATTACTGAC	1996035	1996081	47	Cha285	-	yecU 	sdiA 	>	<	<	yes	Cha286								.((((((((((((.((.....)).))))))))))))...........	-21,1					"overlaps with Cha286; invades 8bp at 3' of yecU gene"											
+286		TAAAACCGGCTGATAGCGTGCCTTTCAGCCGGTTTTTGCATCTGGCA	1996045	1996091	47	Cha286	+	yecF 	sdiA 	>	>	<	yes	Cha285								.((((((((((((.((.....)).))))))))))))(((.....)))	-20,4					overlaps with Cha285											
+287		AAAAGGGCGCTTTCACTAGCGCCTTTTTTATTTACGCG	1999532	1999569	38	Cha287	-	dcyD 	tcyJ 	<	<	<										(((((((((((......)))))))))))..........	-15,1																
+288		AACATCAGGCCGGATCACATCCGGCCTGGTGTGCTAATGCCTG	2028133	2028175	43	Cha288	-	dgcQ 	yodC 	<	<	<										.((((((((((((((...))))))))))))))((....))...	-26																
+289		ACTAGCCTGAGTTCGTCCCTCATCGAACTCAGGCTTTTTTATTGGCAT	2035283	2035330	48	Cha289	+	yedS 	hchA	>	>	>										...((((((((((((........)))))))))))).............	-21,5																
+290		TCAATCGCGGCCGCGTTAGTACTCACGACGTGGCTGCGTTTTTTCACGGTTAA	2036717	2036769	53	Cha290	+	hchA 	hprS 	>	>	<										.....((((((((((((.((....))))))))))))))...............	-21																
+291		AGCTACAGACACGCTCATCACTATGACGTGTCTGTATATTAATAAGCTA	2042113	2042161	49	Cha291	+	zinT 	yodB 	>	>	>										(((((((((((((.((((....))))))))))))).........)))).	-18,1																
+292		AAGCGCCCTCGACCTTTATGGTTGAGGGCGTTTTGCTATGAAC	2044711	2044753	43	Cha292	+	asnT 	yeeJ 	>	>	>										((((((((((((((.....))))))))))))))..........	-25,1																
+293		AAAGAGTGTTCCATTCGGGGCACTCTTTTTTACATTCCCT	2052034	2052073	40	Cha293	+	yeeJ 	yeeL 	>	>	<										((((((((((((....))))))))))))............	-16																
+294		AGAAATCTGTCTTTACGGCAGATTTCTTTAATCTCAT	2057586	2057622	37	Cha294	+	yeeN 	asnW	>	>	<			yes	Cha295						(((((((((((.....)))))))))))..........	-13,3					adjacent to Cha295											
+295		TTTACCCGGTTACCTTGTAAAAAAGTGACCGGGTTTTTTGATTTCTG	2057922	2057968	47	Cha295	-	yeeN	asnW	>	<	<			yes	Cha294						...((((((((((.((.....)).)))))))))).............	-16,7					adjacent to Cha294											
+296		AAAAGCCCGCTTTTATAGCGGGATTTTTGCTATATCT	2059935	2059971	37	Cha296	+	asnU	cbl	>	>	<										(((((((((((.....)))))).))))).........	-11,9					invades 8bp at 3' of cbl gene											
+297		AAAAAGCCTGCTAGAAAGCAGGCTTTTTTGAATTTGGC	2062332	2062369	38	Cha297	-	asnV	ldtA 	>	<	<	yes	Cha298								((((((((((((....))))))))))))..........	-16,6																
+298		AAAAAGCCTGCTTTCTAGCAGGCTTTTTGCTTTCTAAT	2062342	2062379	38	Cha298	+	asnV	ldtA	>	>	<	yes	Cha297								((((((((((((....))))))))))))..........	-17,6																
+299		AACCGGAGTCGAATGAACATTTGGCTCCGGTTTTTTTATTCTTT	2085642	2085685	44	Cha299	-	yeeE 	plaP 	<	<	<										((((((((((((((....))))))))))))))............	-19,6																
+300		AAAAACCGACGTTTCATCAGCGTCGGTTATTTTTTGCTTCA	2087205	2087245	41	Cha300	-	yoeI	yeeY 	<	<	<										...((((((((((.....)))))))))).............	-13,8																
+301		AAGCCCCCGGAAGATCACCTTCCGGGGGCTTTTTTATTGCGCG	2090109	2090151	43	Cha301	+	hisL 	hisG 	>	>	>										(((((((((((((.....)))))))))))))............	-26,1																
+302		AAAAGGGCAGGGTGGTGACACCTTGCCCGTTTTTTTGCCGGA	2097261	2097302	42	Cha302	-	hisI 	wzzB 	>	<	<		Cha303						yes		....((((((((((....))))))))))..............	-20,7					"overlaps with Cha303; near REPt143 repeat region"											
+303		AAAACGGGCAAGGTGTCACCACCCTGCCCTTTTTCTTTAAAACC	2097270	2097313	44	Cha303	+	hisI 	wzzB 	>	>	<		Cha302						yes		.....(((((.((((....)))).)))))...............	-15,3					"overlaps with Cha302; near REPt143 repeat region"											
+304		AGGCCCGGCGTATATTGCACCGGGCTTTTTTTTGCCAAA	2099798	2099836	39	Cha304	-	ugd 	gnd 	<	<	<										.(((((((.(((...))).))))))).............	-16																
+305		TATAACGGCAGTGAAAATTCGCAGCAAAAGTAATTTGTTGCGAATCTTCCTGCCGTTGTTTTATATAAAC	2113327	2113396	70	Cha305	-	rfbB	galF 	<	<	<										.((((((((((.(((.((((((((((((.....)))))))))))).)))))))))))))...........	-33,6																
+306		AGGAAGCCCCTCAGTCGAGGGGCTTTTTTGTCGATGTG	2167256	2167293	38	Cha306	-	cyaR 	ogrK 	>	<	<	yes	Cha307								.(((((((((((....)))))))))))...........	-18,7					"inside cryptic prophage PR-X; overlaps to Cha307"											
+307		AAAAAGCCCCTCGACTGAGGGGCTTCCTGTTTCTAATT	2167266	2167303	38	Cha307	+	cyaR 	ogrK	>	>	<	yes	Cha306								...(((((((((....))))))))).............	-16,9					"inside cryptic prophage PR-X; invades 2bp at 3' of orgK gene"											
+308		ACATGGCCGCTATCCCATGGCGGCCTTTTAATTTAAGAG	2191609	2191647	39	Cha308	-	yehC	yehD 	<	<	<					yes	yehC				....(((((((((...)))))))))..............	-15,3																
+309		AGAAAGCCGAAATCATTTATATAAATGATTTCGGCTTTTTTATTGATATC	2192438	2192487	50	Cha309	-	yehD 	yehE 	<	<	<										.(((((((((((((((((....)))))))))))))))))...........	-21,9																
+310		CAAGGCGCTGCATCGACAGCGCCTTTTCTTTATAAATT	2196342	2196379	38	Cha310	+	metG	yehF 	>	>	>										.(((((((((......))))))))).............	-15,5																
+311		AAAAATTGGCGGTCATGTTTAGAGCATGACCGCCAACCGATTATTTCACTTCTTT	2211672	2211726	55	Cha311	-	yehR	yehS	>	<	<	yes	Cha312								.....((((((((((((((...))))))))))))))...................	-22,6					"overlaps with Cha312; invades 14bp at 3' of yehR gene; invades 1bp at 3' of yehS gene"											
+312		CGGTTGGCGGTCATGCTCTAAACATGACCGCCAATTTTTTAGCCTTT	2211688	2211734	47	Cha312	+	yehR 	yehS	>	>	<	yes	Cha311								.((((((((((((((.......))))))))))))))...........	-22,4					"overlaps with Cha312; invades 9bp at 3' of yehS gene"											
+313		GAATTCGGATGGCGATACTCTGCCATCCGTAATTTTTACTCCAC	2223892	2223935	44	Cha313	-	did	pbpG 	>	<	<								yes		((((((((((((((......))))))))).))))).........	-16,9																
+314		GATTGGGCGCAGTCTATTACTGCGCCCTTATTGTATGGCCA	2239305	2239345	41	Cha314	-	mglA 	mglB 	<	<	<										....(((((((((.....)))))))))..............	-17,7																
+315		AAGCCCTCTCAACCGAGAGGGCTTTTTCAATTCCAT	2247008	2247043	36	Cha315	-	cirA 	lysP 	<	<	<										((((((((((....))))))))))............	-17,5																
+316		GAAAAGGGATAGCTCAGGCTGTCCCTTTTTTAATTTATTA	2266038	2266077	40	Cha316	+	yeiP 	yeiQ 	>	>	>										(((((((((((((....)))))))))))))..........	-18,9																
+317		TTAAAGCGGATGAAGCTCACCTTCGTCCGCTCTCCCCTTCTCTTTTCTG	2267724	2267772	49	Cha317	+	yeiQ 	yeiR 	>	>	>										....(((((((((((.....)))))))))))..................	-17																
+318		AAAGCACTGCTTAGGCAGTGCTTTTTTGTTTTCATT	2270592	2270627	36	Cha318	+	mepS 	pdeN 	>	>	>										((((((((((....))))))))))............	-15,3																
+319		AAAAACCCCGCCGGAGCGGGGTTTTTTACAACTTAT	2282809	2282844	36	Cha319	-	rplY 	yejK 	>	<	<	yes	Cha320						yes		(((((((((((....)))))))))))..........	-16,5					"overlaps with Cha320; near REP159 repeat region"											
+320		AAAAAACCCCGCTCCGGCGGGGTTTTTTGTATCTGCAG	2282818	2282855	38	Cha320	+	rplY 	yejK 	>	>	<	yes	Cha319						yes		((((((((((((....))))))))))))..........	-19,9					"overlaps with Cha319; near REP159 repeat region"											
+321		AAAAAACCAACCCTTACGGTTGGTTTTTTTATATCTGCA	2286299	2286337	39	Cha321	+	proL 	yejO (frag 2)	>	>	<			yes	Cha322						((((((((((((.....))))))))))))..........	-13,5					adjacent to Cha322											
+322		ATAAACAGACCGTGACACATCACAGCCTGTTTATTTTCTGTTAT	2286347	2286390	44	Cha322	+	proL 	yejO (frag 2)	>	>	<			yes	Cha321						((((((((.(.((((....)))).).))))))))..........	-10,4					"adjacent to Cha321; invades 1bp at 3' of yejO gene"											
+323		GATACGCCACATCCGGCATGGTATGCCGGATGTGGCGTATGCTGATAAGAC	2305056	2305106	51	Cha323	-	eco	mqo 	>	<	<								yes	yes	.((((((((((((((((((...))))))))))))))))))...........	-34					adjacent to 12 REP elements											
+324		AACAAAGGGCCTGCGGGCCCTTTTTTCATTGTTTTC	2311595	2311630	36	Cha324	-	ftp 	ompC 	<	<	<										...((((((((....)))))))).............	-14,5																
+325		AAAACACCCGATAACTTTCGCTATCGGGTGTTTTTATTGATTAA	2327290	2327333	44	Cha325	-	atoB	yfaP 	>	<	<	yes	Cha326								(((((((((((((........)))))))))))))..........	-17,6																
+326		AAACACCCGATAGCGAAAGTTATCGGGTGTTTTCTTGAACAT	2327301	2327342	42	Cha326	+	atoB 	yfaP 	>	>	<	yes	Cha325								((((((((((((((....))))))))))))))..........	-21,5																
+327		GAAAAGTCCAGGCTGCAAAGTCTGGGCTTTTGTCGTATTAGG	2336705	2336746	42	Cha327	-	yfaA 	gyrA 	<	<	<										.(((((((((((((....)))))))))))))...........	-19																
+328		CTGCAGGATGGCGTTCATGCGCCATCCTGTCTCATATCAAAT	2349888	2349929	42	Cha328	-	yfaH	glpQ 	>	<	<										..((((((((((((....))))))))))))............	-22,5																
+329		CTGATGCCCGGTAAGCATGTGGTTACCGGGCATTTTTGCGTACACG	2356720	2356765	46	Cha329	+	glpC 	rpnE 	>	>	>										..((((((((((((.(....).))))))))))))............	-21,9																
+330		ATGTTCGACCAGTCAGCATATTTGCTGACTGGTCGAATTAATTAACAATG	2383928	2383977	50	Cha330	-	elaD 	yfbK 	>	<	<	yes	Cha331								..((((((((((((((((....))))))))))))))))............	-29,1					overlaps with Cha331											
+331		AATTAATTCGACCAGTCAGCAAATATGCTGACTGGTCGAACATAGTTTGCTAAACAG	2383935	2383991	57	Cha331	+	elaD 	yfbK 	>	>	<	yes	Cha330								......(((((((((((((((....))))))))))))))).................	-26,9					overlaps with Cha330											
+332		AGAAAGCCGCCGACATGCTCGGCGGTTTTTCTGAAAAAGAA	2389989	2390029	41	Cha332	-	yfbP 	nuoN 	>	<	<	yes	Cha333								.((((((((((((.....))))))))))))...........	-18,1					overlaps with Cha333											
+333		AAAAACCGCCGAGCATGTCGGCGGCTTTCTGACTTACAA	2390000	2390038	39	Cha333	+	yfbP 	nuoN 	>	>	<	yes	Cha332								.....(((((((.....)))))))...............	-13,7					overlaps with Cha332											
+334		AACGAGCCGCTGGGGGTGTTTTAAACCCCAGCGGCTTTTTTTTAGTAAAA	2405613	2405662	50	Cha334	-	nuoA	lrhA 	<	<	<										...((((((((((((..........)))))))))))).............	-26,1																
+335		ATTTAGCCCCGTCTCGTCGGGGCTTTTTTATGGCAGAA	2411387	2411424	38	Cha335	-	yfbS 	hxpA 	<	<	<										....(((((((......)))))))..............	-14																
+336		TAAAAGAAGGCATACTCAGCCTTCTTTTTTTTCACCGTA	2412618	2412656	39	Cha336	-	yfbU 	yfbV 	<	<	<										.((((((((((.......))))))))))...........	-12,4																
+337		TCACACCGCCAGCTCAGCTGGCGGTGCTGTTTTGTAACC	2414675	2414713	39	Cha337	+	ackA 	pta 	>	>	>										.((((((((((((...)))))))))).))..........	-20,1																
+338		GAACCGGAAATAATCACTATTTCCGGTTTTTTATTCTCTTA	2416929	2416969	41	Cha338	+	pta 	yfcC 	>	>	>										((((((((((((.....))))))))))))............	-14,4																
+339		AAAAAGAGCCGCAATTGCGGCTCTTAACATTTTTAGTGGTAG	2418592	2418633	42	Cha339	-	yfcC	yfcD 	>	<	<	yes	Cha340								...(((((((((....))))))))).................	-16,4																
+340		TAAGAGCCGCAATTGCGGCTCTTTTTTCATTCTGCC	2418608	2418643	36	Cha340	+	yfcC 	yfcD	>	>	<	yes	Cha339								.(((((((((....))))))))).............	-15,9					invades 10bp at 3' of yfcD gene											
+341		GATAAGGGCAGGGCCACTGGCTCTGCCCTTTTGCTATTCTCAC	2432964	2433006	43	Cha341	-	folC 	accD 	<	<	<										...((((((((((((...)))))))))))).............	-22,1																
+342		CAAAAGGGAACCTGATGGTTCCCTTTTTCACATCATTG	2440273	2440310	38	Cha342	-	yfcJ 	fabB 	<	<	<									yes	.(((((((((((....)))))))))))...........	-16,8					near REP170 repeat region											
+343		ATACCCCCATAGCGACACTGCTATGGGGTATTTAAATGGATT	2455038	2455079	42	Cha343	-	yfcU 	yfcV 	<	<	<										....((((((((((....))))))))))..............	-17,2																
+344		ATTATGCCCAATGAGGTAGATTCATTGGGCATAATTGCTCATCAG	2456272	2456316	45	Cha344	-	yfcV	sixA 	<	<	<										(((((((((((((((.....)))))))))))))))..........	-20,6																
+345		ACGCCCCTGTCAGTTGCTGGCAGGGGCGTTTTCTTTTCTCT	2460593	2460633	41	Cha345	-	fadI 	yfcZ 	<	<	<										(((((((((((((...)))))))))))))............	-24,5																
+346		AAAGTCACCTGCATAGCAGGTGACTTT	2462665	2462691	27	Cha346	+	fadL 	yfdF	>	>	>										((((((((((((...))))))))))))	-17,8																
+347		AAAAAGGTGAGTCGCAAAACTCACCTTTTTTGTTGTTATC	2464202	2464241	40	Cha347	-	yfdF 	mlaA 	>	<	<										((((((((((((......))))))))))))..........	-14,4																
+348		AAATAGCTCCCACATTTGAACATTGTGGGAGCCGCTATTTAGTCATTTTT	2487956	2488005	50	Cha348	-	evgS	yfdE 	>	<	<										.....(((((((((.........)))))))))..................	-16,7																
+349		TAAATGCCGAAGTGTCTTTTCACCTTCGGCTTTTTTCAAGGCATA	2489174	2489218	45	Cha349	-	yfdE 	yfdV 	<	<	<										.....(((((((((......)).)))))))...............	-12,4																
+350		ATCGGCCATAATAACCTCATGGTTTTTATGGCTTTTTTCTTAAGGT	2496595	2496640	46	Cha350	+	lpxP 	ypdK	>	>	>										...((((((((.((((....)))).)))))))).............	-15,7																
+351		CAAACAGGAGCCTGATGGCTCCTGTTTTTCATTGCACA	2497001	2497038	38	Cha351	-	ypdK 	alaC 	>	<	<	yes	Cha352								.(((((((((((....)))))))))))...........	-19,3					overlaps with Cha352											
+352		AAAACAGGAGCCATCAGGCTCCTGTTTGCATTTCTGAC	2497011	2497048	38	Cha352	+	ypdK 	alaC 	>	>	<	yes	Cha351								.(((((((((((....)))))))))))...........	-19,2					overlaps with Cha351											
+353		TTATATCGGGAGGTAACTCTCCCGATAATCTTTTAAATCA	2508411	2508450	40	Cha353	-	fryB 	glk 	<	<	<										...((((((((((....)))))))))).............	-14,8																
+354		AACCCTCGCTGCAAAGCGGGGGTTTTTTGTCTCTGC	2517998	2518033	36	Cha354	-	pdeA 	alaX 	<	<	<										((((((((((....))))))))))............	-16,7					there are a series of tRNA genes upstream of Cha354 [alaX, alaW]											
+355		ATAAACGGCAGGAGATAATATCCTGCCGTTTTTTATTTATGCT	2519199	2519241	43	Cha355	-	yfeD	gltX 	>	<	<	yes	Cha356								..(((((((((((.......)))))))))))............	-18,2																
+356		AAAAAACGGCAGGATATTATCTCCTGCCGTTTATCTTTTTACACG	2519208	2519252	45	Cha356	+	yfeD 	gltX 	>	>	<	yes	Cha355								...(((((((((((.......))))))))))).............	-17,8																
+357		AAAAAAGCGCCCTAAAGGCGCTTTTTTACTATCTGCG	2521333	2521369	37	Cha357	+	lysV 	xapR 	>	>	<	yes	Cha358c	yes	Cha97b, Cha358d					yes	(((((((((((.....)))))))))))..........	-14,6					"adjacent to Cha97; there are a series of tRNA genes upstream of Cha357 [lysV, valY, valX, valU]; near REPv173 repeat region"											
+358		AAAAAAGCGCCTTTAGGGCGCTTTTTTACATTGGTGG	781647	781683	37	Cha358	-	lysV	xapR	>	<	>	yes	Cha97	yes	Cha358b						((((((((((((...))))))))))))..........	-15,5					"Cha358 sequence matches four locations in the genome - two pairs of two adjacent locations. Pair 1: overlaps with Cha97 (location 1) and Cha357; "											
+358		AAAAAAGCGCCTTTAGGGCGCTTTTTTACATTGGTGG	781803	781839	37	Cha358b	-	lysV	xapR	>	<	>			yes	Cha97, Cha358						((((((((((((...))))))))))))..........	-15,5					"Cha358 sequence matches four locations in the genome - two pairs of two adjacent locations. Pair 1: overlaps with Cha97 (location 1) and Cha357; "											
+358		AAAAAAGCGCCTTTAGGGCGCTTTTTTACATTGGTGG	2521323	2521359	37	Cha358c	-	lysQ	nadA	>	<	<	yes	Cha357	yes	Cha97b, Cha358d					yes	((((((((((((...))))))))))))..........	-15,5					Cha358 sequence matches four locations in the genome - two pairs of two adjacent locations. Pair 2: overlaps with Cha97 (location 2)											
+358		AAAAAAGCGCCTTTAGGGCGCTTTTTTACATTGGTGG	2521479	2521515	37	Cha358d	-	lysQ	nadA	>	<	<	yes	Cha97b	yes	Cha357, Cha358c					yes	((((((((((((...))))))))))))..........	-15,5					Cha358 sequence matches four locations in the genome - two pairs of two adjacent locations. Pair 2: overlaps with Cha97 (location 2)											
+359		AAACAGGGGTGGCTTATGCCGCCCCTTATTCCATCTTGCA	2532259	2532298	40	Cha359	+	cysZ 	cysK 	>	>	>										....(((((((((....)))))))))..............	-19,2																
+360		AAAAAGCACCTTTTTAGGTGCTTTTTTGTGGCCTGC	2533404	2533439	36	Cha360	+	cysK 	ptsK	>	>	>										(((((((((((....)))))))))))..........	-13,7																
+361		AAAAATGGCGCCGATGGGCGCCATTTTTCACTGCGGCA	2536348	2536385	38	Cha361	-	crr 	pdxK 	>	<	<	yes	Cha362								((((((((((((....))))))))))))..........	-19					overlaps with Cha362											
+362		AAAAATGGCGCCCATCGGCGCCATTTTTTTATGCTTCC	2536358	2536395	38	Cha362	+	crr 	cdxK	>	>	<	yes	Cha361								((((((((((((....))))))))))))..........	-17,7					"overlaps with Cha361; invades 10bp at 3' of cdxK gene"											
+363		AAACGCCCGGAGGCGCTTCCCGCGATCCGGGCTTTTTAATGGCAAG	2539654	2539699	46	Cha363	-	cysM 	cysA 	<	<	<									yes	....(((((((..(((.....))).)))))))..............	-19,1					near REP175 repeat region											
+364		AACAATGCCACGGATTGCGTGGCATTATTATTTTCAGGA	2550552	2550590	39	Cha364	-	yfeX 	yfeY 	<	<	<										...(((((((((.....))))))))).............	-14,3																
+365		ATCAGGCGGGCAATGTTCCCGCCTTTTCTTTGCCTTA	2560903	2560939	37	Cha365	+	yffL 	yffM	>	>	>										...(((((((.......))))))).............	-12,4					inside cryptic prophage CPZ-55											
+366		ATACACCCGGCCCCTCGCCGGGTTTTTTGTGATCTGC	2564400	2564436	37	Cha366	+	yffR 	yffS 	>	>	>										....(((((((.....)))))))..............	-13,4																
+367		AAAAAGGCGACACATTGGCATGTCGCCTTTTTTATTGCTTAT	2590705	2590746	42	Cha367	-	acrD	ypfM 	>	<	<	yes	Cha368	yes	Cha369						((((((((((((........))))))))))))..........	-15,7																
+368		AAAAGGCGACATGCCAATGTGTCGCCTTTTTCAACTTTCC	2590716	2590755	40	Cha368	+	acrD 	ypfM 	>	>	<	yes	Cha367	yes	Cha369						((((((((((((......))))))))))))..........	-16,5					adjacent to Cha369											
+369		ATTAAGAACCTGCTCAGCGGGTTCTTGCTGTTTGTACTTTGT	2590757	2590798	42	Cha369	+	acrD 	ypfM 	>	>	>			yes	Cha367,Cha368						..(((((((((((...)))))))))))...............	-14,5					adjacent to Cha368											
+370		ATACAGGGCTGGAATCATCCGGCCCTTTTTTCTGATATGA	2597789	2597828	40	Cha370	-	purC 	bamC 	<	<	<									yes	....(((((((((....)))))))))..............	-16,1					"near REP181a; near REP181b repeat regio"											
+371		AAAAATCAGCCCGGCGAAACAGTTCGTCGGGCTGAAGATTATTCTTGCGCGAT	2614782	2614834	53	Cha371	+	focB	yfgO	>	>	<										......((((((((((((....))))))))))))((((....)))).......	-24,2					"invades 1bp at 3' of focB gene; invades 15bp at 3' of yfgO gene"											
+372		AAAGCCGACTTTAAGAGTCGGCTTTTTTTTGAGTAAA	2620194	2620230	37	Cha372	-	uraA 	upp 	<	<	<										(((((((((((...)))))))))))............	-14,7																
+373		TAAAGCGCCAGCTCTGCCGCTGGCGTTTTTCAATTCACCT	2622885	2622924	40	Cha373	+	purN 	ppk 	>	>	>										.(((((((((((......)))))))))))...........	-17,6																
+374		CTTTGCGGGCCGACGAGAAATGTCGGCCCGCATTATTCAGGCACT	2626659	2626703	45	Cha374	+	ppx 	pdeF	>	>	<										...(((((((((((.......))))))))))).............	-24					invades 9bp at 3' of pdeF gene											
+375		CAAAACCCTCTGTTACTACAGAGGGTTTTTTATCTTCAAG	2630895	2630934	40	Cha375	-	yfgI 	guaA 	>	<	<	yes	Cha376								.((((((((((((....))))))))))))...........	-17,8					overlaps with Cha376											
+376		AAAAACCCTCTGTAGTAACAGAGGGTTTTGTTCATTCATA	2630905	2630944	40	Cha376	+	yfgI 	guaA 	>	>	<	yes	Cha375								.((((((((((((....))))))))))))...........	-17,9					overlaps with Cha375											
+377		AAAACGGCTCCTGGACAGGGGCCGTTTTCCTGTTTTTA	2637415	2637452	38	Cha377	-	der 	bamB 	<	<	<										((((((((((((....))))))))))))..........	-17,3																
+378		ATAGCCATTACGCCACGGTTACTTTATGTACCGTGGCGTAATGTTTTATGAATGAAGT	2643072	2643129	58	Cha378	-	rodZ 	rlmN	<	<	<										.....((((((((((((((.((.....))))))))))))))))...............	-26					invades 1bp at 3' of rlmN gene											
+379		AAAAAACCGCCGAATTTGGCGGTTTTTTATTGCTAGTC	2653356	2653393	38	Cha379	+	sseA 	ryfA	>	>	>										((((((((((((....))))))))))))..........	-15,6																
+380		ATAACCCCACCGTGGTCGCCTGCGCGTGGGGTTTGTTTTACCTGA	2659507	2659551	45	Cha380	-	hscB 	iscA 	<	<	<										..(((((((((((((....))))).))))))))............	-18,9																
+381		AAAGATGCCGGATGCGGCGTGAACGCCTTATCCGGCATTTAATAAATTACAG	2673770	2673821	52	Cha381	+	yphA 	yphB	>	>	<								yes		..((((((((((((.((((....)))).))))))))))))............	-26,1					contain REP185 repeat region											
+382		CATAAGCTCCCAACTCCGGGAGCTTTTTTGTGTCTGTA	2691563	2691600	38	Cha382	-	glmY 	purL 	<	<	<										...((((((((......)))))))).............	-13,6																
+383		CTTAAGGTGCGTCCGGTGAACCAGTCGGACGCACCTTTAATAACTATAAA	2700053	2700102	50	Cha383	-	yfhL 	shoB 	>	<	<										...(((((((((((((........))))))))))))).............	-22,8																
+384		AAAAAGTAAAACCCCCGAACTGGTAAGGAACGGGGGTTTTACTTTTTAACTTTAATT	2700542	2700598	57	Cha384	-	ohsC	acpS 	>	<	<					yes	ohsC	yes			(((((((((((((((((..((....))...)))))))))))))))))..........	-26,5																
+385		TCGTTCACGTTGTCGCCGTTATGGCGACAACGTGAATTATTTATGAGAT	2704277	2704325	49	Cha385	-	rnc 	lepB 	<	<	<										..(((((((((((((((.....)))))))))))))))............	-26,2																
+386		ACTAAGCGGAAGAGGGCGACCTCTTCCGCTTTTTTTCGTTAATA	2716005	2716048	44	Cha386	-	eamB	grcA 	>	<	<	yes	Cha387								...((((((((((((....)))))))))))).............	-22,2																
+387		AAAAAGCGGAAGAGGTCGCCCTCTTCCGCTTAGTAACTTGCTAC	2716015	2716058	44	Cha387	+	eamB 	grcA 	>	>	<	yes	Cha386								...((((((((((((....)))))))))))).............	-21,2																
+388		GAAAGGCCATCCTGACGGATGGCCTTTTTGCATTGGCG	2726021	2726058	38	Cha388	-	kgtP	rrfG	<	<	<										((((((((((((....)))))))))))).((....)).	-20,2																
+389		TAAAACGAGCCCTTCGGGGCTCGTTTTTGTCTATAAGT	2731558	2731595	38	Cha389	-	rrsG	clpB 	<	<	<										.(((((((((((....)))))))))))...........	-18,1																
+390		ACAAAACGGCAGCCCTTGAGCTGCCGTTTTTTTATTCTGTCA	2736898	2736939	42	Cha390	+	bamD 	raiA 	>	>	>										..(((((((((((......)))))))))))............	-17,3																
+391		GCCAACGCGCCTTCGGGCGCGTTTTTTGTTGACAGC	2737516	2737551	36	Cha391	+	raiA 	pheL 	>	>	>										...((((((((....)))))))).............	-14,4																
+392		ATAAGGCCTCCCAAATCGGGGGGCCTTTTTTATTGATAA	2737691	2737729	39	Cha392	+	pheL 	pheA 	>	>	>										..((((((((((.....))))))))))............	-19																
+393		CCAGTGCCGGATGATTCACATCATCCGGCACCTTTTCATCAGGT	2738900	2738943	44	Cha393	-	pheA	tyrA 	>	<	<								yes		...((((((((((((....)))))))))))).............	-21,3																
+394		AAGAAGGGCTGGCCAATTGGCTGGCCCTTTTTTATCTGTTTG	2744116	2744157	42	Cha394	-	yfiB 	rplS 	>	<	<										((((((((((((((....))))))))))))))..........	-21,9																
+395		TTCACGGCCCTGCATGCGAATGCCGGGCCGTTTTCGTTACTCCG	2750053	2750096	44	Cha395	-	yfjD	grpE 	>	<	<										...(((((((.((((....)))).))))))).............	-20																
+396		AAAAAGGTGCTCATTGAGCACCTTTTTTAACGTCTTT	2753963	2753999	37	Cha396	-	bamE 	yfjF 	>	<	<	yes	Cha397								((((((((((((...))))))))))))..........	-15,4					overlaps with Cha397											
+397		AAAAAGGTGCTCAATGAGCACCTTTTTTCTGTCTGTT	2753973	2754009	37	Cha397	+	bamE 	yfjF	>	>	<	yes	Cha396								((((((((((((...))))))))))))..........	-15,4					"overlaps with Cha396; invades 2bp at 3' of yfjF gene"											
+398		AAGAGCCCGCACGGCGCAAGCCCTGCGGGCTTTTTTGTGCCCTC	2755999	2756042	44	Cha398	+	ssrA 	intA 	>	>	>										(((((((((((.(((....))).)))))))))))..........	-24,6					inside cryptic prophage CP4-57											
+399		ATTTATCAGCCCAGCTCTCTGGGCTGATATTTCTAAAAGATC	2757404	2757445	42	Cha399	+	intA 	yfjH 	>	>	<										...(((((((((((....))))))))))).............	-18,4					inside cryptic prophage CP4-57											
+400		ACAATGGCCTTTCTTATGGCTGGAAAGGCCTGATTTGTTTGTATT	2761187	2761231	45	Cha400	+	yfjJ 	abpB 	>	>	<										.....(((((((((.......)))))))))...............	-14,5					inside cryptic prophage CP4-57											
+401		GAGCCCTGTCGCAAGTGCGGCAGGGCTTTCTTTATTTGTT	2768601	2768640	40	Cha401	+	yfjP 	yfjQ 	>	>	>										((((((((((((....))))))))))))............	-22,9					inside cryptic prophage CP4-57											
+402		CATACGCCAGCCATCGCCGCTGGCGTTTTTTATTCACGG	2775870	2775908	39	Cha402	+	ypjI 	yfjX 	>	>	>										...((((((((.......)))))))).............	-14					inside cryptic prophage CP4-57											
+403		AAAAAGCCCACATCTGTGGGCTTTCATGTTACCAGG	2778101	2778136	36	Cha403	-	psaA 	ypjA 	>	<	<										..(((((((((....)))))))))............	-14,3																
+404		TTATATCTGCCCCGATAAAACGGGGCAGATAATATGTTTAGTTT	2788657	2788700	44	Cha404	+	ygaQ 	csiD	>	>	>										...(((((((((((......))))))))))).............	-20,7																
+405		TTGACCCCGAAGCCTGTCTTCGGGGTTTCTTTTTGCCTG	2800503	2800541	39	Cha405	+	ygaM 	nrdH 	>	>	>										..((((((((((.....))))))))))............	-16																
+406		GACTGGCCAGCATCGCAACATGCTGGCCTTTTTGGCAAGCAG	2811344	2811385	42	Cha406	+	mprA 	emrA 	>	>	>										....(((((((((......)))))))))..............	-16,7																
+407		AAAAGCCAGTTCAAATGAACTGGCTTAGTTGTACTTAG	2814151	2814188	38	Cha407	-	emrB	luxS 	>	<	<	yes	Cha408								..((((((((((....))))))))))............	-15,8																
+408		ACTAAGCCAGTTCATTTGAACTGGCTTTTTTCAATTAATT	2814160	2814199	40	Cha408	+	emrB 	luxS 	>	>	<	yes	Cha407								...((((((((((....)))))))))).............	-15,3																
+409		CACAAGGGTCGCATCTGCGGCCCTTTTGCTTTTTTAAG	2822655	2822692	38	Cha409	-	recX 	recA 	<	<	<										((.(((((((((....))))))))).))..........	-15,9																
+410		AAAAGGTCCGATGCCCATCGGACCTTTTTATTAAGGTC	2866464	2866501	38	Cha410	-	ygbN 	rpoS 	>	<	<	yes	Cha411	yes	Cha412, Cha413				yes		((((((((((((....))))))))))))..........	-16,2					"overlaps with Cha411; adjacent to Cha413; adjacent to Cha412; contains REPt199 repeat region; invades 1bp at 3' of ygbN gene"											
+411		AAAAAGGTCCGATGGGCATCGGACCTTTTATTGTGCACAG	2866473	2866512	40	Cha411	+	ygbN 	rpoS 	>	>	<	yes	Cha410	yes	Cha412, Cha413				yes		.((((((((((((....))))))))))))...........	-17,1					"overlaps with Cha410; overlaps with Cha412; adjacent to Cha413; contains REPt199 repeat region"											
+412		GAAAGGCCAGTCTCAAGCGAGGCTGGCCTTTTCTGTGCACAA	2866503	2866544	42	Cha412	-	ygbN 	rpoS 	>	<	<	yes	Cha413, 411	yes	Cha410					yes	((((((((((((((....))))))))))))))..........	-23,4					"overlaps with Cha413; overlaps with Cha411; adjacent to Cha410; near REPt199 repeat region"											
+413		AAAAGGCCAGCCTCGCTTGAGACTGGCCTTTCTGACAGATGC	2866513	2866554	42	Cha413	+	ygbN 	rpoS 	>	>	<	yes	Cha412	yes	Cha410, Cha411					yes	.(((((((((.(((....))).)))))))))...........	-18,2					"overlaps with Cha412; adjacent to Cha410; adjacent to Cha411; near REPt199 repeat region"											
+414		TAAACGCCTCTGTCAGAAATGATGGGGGCGTTTTTATTTTGCGA	2887518	2887561	44	Cha414	-	sokX 	cysH 	>	<	<										.((((((((((((((....))))))))))))))...........	-20																
+415		AAAATGCCAGCCTCCGGGCTGGCATTTTTTATGGTTGA	2906585	2906622	38	Cha415	-	ygcG 	eno 	>	<	<	yes	Cha416								((((((((((((....))))))))))))..........	-20,4					overlaps with Cha416											
+416		AAAATGCCAGCCCGGAGGCTGGCATTTTTAAATCAGAT	2906595	2906632	38	Cha416	+	ygcG 	eno 	>	>	<	yes	Cha415								((((((((((((....))))))))))))..........	-18,5					overlaps with Cha415											
+417		GGCAACGCGTACCCTGGGTACGCGTTGTTTGTCTGGAGT	2907974	2908012	39	Cha417	-	eno 	pyrG 	<	<	<										.((((((((((((...))))))))))))...........	-19,7																
+418		AAACCGGCTCTATCTGGAGCCGGTTT	2918007	2918032	26	Cha418	-	barA 	gudD 	<	<	<									yes	(((((((((((....)))))))))))	-17,2					"near REP202a repeat region; near REPv202b repeat region"											
+419		AATCAGGTCGGATGAGACGCGAACGTCTTATCCGACCCGGTTCTGTGCTTAA	2944982	2945033	52	Cha419	-	csdE	tcdA 	>	<	<								yes		((((.((((((((((((((....)))))))))))))).))))..........	-26,9					"invades 4bp at 3' of csdE gene; contain REP205 repeat region"											
+420		GAACACCCTAACGGGTGTTTTTTTGTTTCTGG	2947690	2947721	32	Cha420	+	metV 	amiC 	>	>	<			yes	Cha421						((((((((....))))))))............	-10,7					there are a series of tRNA genes upstream of Cha420 [metV, metW, metZ]											
+421		AAAAAGGCGCTGAATGGCGCTTTTTTATGGGAGA	2947722	2947755	34	Cha421	-	metV	amiC 	>	<	<			yes	Cha420						(((((((((((....)))))))))))........	-12,5					"adjacent to Cha420;  there are a series of tRNA genes upstream of Cha420 [metV, metW, metZ]"											
+422		AGAGCCGACGCCAGTGTGCGTCGGTTTTTTTACCCTCCGT	2964304	2964343	40	Cha422	-	ppdA 	thyA 	<	<	<										.((((((((((......)))))))))).............	-16,1																
+423		CACGGGCCGGATGTGCTGTACATCCGGCCCTTTTTTCGTTAAT	2980718	2980760	43	Cha423	-	ygeA 	araE 	<	<	<								yes		...((((((((((((...)))))))))))).............	-23,3					contains REPt208 repeat region											
+424		TATGACCCTGCCGCATGGCAGGGTTTTTTATACCTGTA	2982442	2982479	38	Cha424	-	araE	kduD 	<	<	<										...(((((((((....))))))))).............	-16,9																
+425		TTATACGGGCATTTATTGAAATGTCCGTATTTTATAAATAGG	2988200	2988241	42	Cha425	+	yqeH 	yqeI	>	>	>										..((((((((((((....))))))))))))............	-14,2																
+426		CATAACGAGATACTTTTATAATAGTATCTCGTTCCTTTCATTCAAT	2993875	2993920	46	Cha426	+	ygeI 	pbl 	>	>	>										...(((((((((((........))))))))))).............	-14,5																
+427		GAATCCGGCCTGAATTCAGGCCGGATATCCTTTTACTTCGTT	3003959	3004000	42	Cha427	-	xdhC	ygeV 	>	<	<										..((((((((((....))))))))))................	-19,8					invades 10bp at 3' of xdhC gene											
+428		GATTCTCCGCGCCTTTCAGCGCGGAGATTTCTTTCAGAGA	3028491	3028530	40	Cha428	+	ghxQ 	ygfS	>	>	<										((.(((((((((......)))))))))..)).........	-18					invades 7bp at 3' of ygfS gene											
+429		CACAACCCCGGCAAATGTCGGGGTTTTTTTATTTAAGC	3033604	3033641	38	Cha429	-	idi	lysS 	>	<	<										...(((((((((....))))))))).............	-15,4					invades 10bp at 3' of idi gene											
+430		TTTCATCTCCCGGTTTTTTCGCCGGGAGATTTTCCTCATTTGAA	3051033	3051076	44	Cha430	-	yqfI	ubiI 	>	<	<										....((((((((((......))))))))))..............	-17,6					invades 9bp at 3' of yqfI gene											
+431		ATCAACGGGCAGGTCACTGACTTGCCCGTTTTTTTATCCCTTC	3057119	3057161	43	Cha431	-	sibC	serA 	>	<	<										...((((((((((((...)))))))))))).............	-19,6					sibC ncRNA and ibsC gene overlaps in different orientations											
+432		CTCAAGGCCCGCTCTGCGGGTCTTTTTTTCGCCAAAA	3070109	3070145	37	Cha432	-	mscS	fbaA 	<	<	<									yes	...(((((((((...))))))))).............	-14,1					"near REP213a repeat region; near REPv213b repeat region"											
+433		AAAAAGGTCGCTTCGGCGACCTTTTTTATTACCTTG	3079594	3079629	36	Cha433	-	cmtB	tktA 	<	<	<										(((((((((((....)))))))))))..........	-15,3																
+434		CAACCCTTCCTCGTCGGGCCTAACGACGCGGAAGGGTTTTTTTATAT	3083822	3083868	47	Cha434	-	speB 	speA 	<	<	<										.(((((((((.(((((.......))))).))))))))).........	-24,4																
+435		CAAAGGCCAGCCTCGCGCTGGCCTTTTTCTTTTGGAT	3087879	3087915	37	Cha435	+	metK 	galP	>	>	>									yes	.((((((((((.....))))))))))...........	-17					near REP215 repeat region											
+436		AAAAACGGGTCACCTTCTGGCGACCCGTTTTTCTTTGCGTAA	3106971	3107012	42	Cha436	-	nupG 	speC 	>	<	<	yes	Cha437								(((((((((((.((....)).)))))))))))..........	-19,2					overlaps with Cha437											
+437		GAAAAACGGGTCGCCAGAAGGTGACCCGTTTTTTTTATTCTTAC	3106980	3107023	44	Cha437	+	nupG 	speC	>	>	<	yes	Cha436								(((((((((((((((....)))))))))))))))..........	-23,4					"overlaps with Cha436; invades 4bp at 3' of speC gene"											
+438		AAGAACCCGCCCACAAGGCGGGTTTTTGCTTTTGGAT	3110451	3110487	37	Cha438	+	pheV 	yghD 	>	>	<										(((((((((((.....)))))))))))..........	-17,1																
+439		ATAAAGCCGGATGATCGTTAATATCATCCGGCTTCATTTACATTATT	3119546	3119592	47	Cha439	-	yghJ	glcA 	<	<	<								yes		...((((((((((((.......)))))))))))).............	-18,7					contain REPt220 repeat region											
+440		AAAATGCCCGGTCCTGGCGATCGGGCATTTCCATTTTTGAC	3134823	3134863	41	Cha440	-	yghT	pitB 	>	<	<										.((((((((((((.....))))))))))))...........	-18,3					invades 1bp at 3' of yghT gene											
+441		AAAATGCCCGGTTGTGAAAAGCAACCGGGCATCATTGTGAATTCA	3150548	3150592	45	Cha441	+	yghA 	exbD 	>	>	<									yes	...((((((((((((.....)))))))))))).............	-22					near REPt222a, REPv222b, REPv222c, REP222d, REPv222e											
+442		AAATATCCCCGGCAACTGACACGCTACCGGGGATTTTTTTATCATTCT	3158878	3158925	48	Cha442	-	yqhH	ygiQ 	>	<	<	yes	Cha443								....((((((((..............))))))))..............	-13,3					"overlaps with Cha443; invades 7bp at 3' of yqhH gene"											
+443		AAAAATCCCCGGTAGCGTGTCAGTTGCCGGGGATATTTTTTAACGTCC	3158888	3158935	48	Cha443	+	yqhH 	ygiQ	>	>	<	yes	Cha442								....((((((((((((......))))))))))))..............	-23,1					"overlaps with Cha442; invades 9bp at 3' of gene ygiQ"											
+444		GAAAAGCGGGGGCAACTCGCTTTTTTCTTTACCGG	3167810	3167844	35	Cha444	-	ygiS 	mqsA 	<	<	<										((((((((((.....))))))))))..........	-11,9																
+445		CGATACCGGATGGCACTCGCCATCCGGTAATTGTTAGCCTAT	3181586	3181627	42	Cha445	+	ygiC 	ygiD	>	>	<								yes		((((((((((((((....)))))))))).)))).........	-21,3					"contain REPt224 repeat region; invades 9bp at 3' of ygiD gene"											
+446		AAGAAACCGAAGTTGTAGCAGGCTTCGGTTTTTATTTTTCCCTG	3183740	3183783	44	Cha446	-	yqiD 	ribB 	<	<	<										.(((((((((((((......)))))))))))))...........	-16																
+447		ATATAACGGGCCTGATGGCCCGTTTTAGTGTTTGTATT	3191702	3191739	38	Cha447	-	yqiI 	glgS	>	<	<										.((.((((((((....)))))))).))...........	-15,4					invades 1bp at 3' of glgS gene											
+448		ATAATCCCTGGCCCAAAAAGCCGGGGATTTTTTATATCTGC	3194540	3194580	41	Cha448	+	yqiK 	sibD	>	>	<										..((((((((((.......))))))))))............	-16,2					sibD ncRNA and ibsD gene overlaps in different orientations											
+449		CATATCCCTGGCCCAAAAAGCCGGGGATTTTTTATATCTGC	3194917	3194957	41	Cha449	+	ibsD	sibE	>	>	<										...(((((((((.......))))))))).............	-15,3					"sibD ncRNA and ibsD gene overlaps in different orientations; sibE ncRNA and ibsE gene overlaps in different orientations"											
+450		GTAAGGCCGTGCTTCCGAAAGGAATGCGCGGCTTATTTTCGTTTATG	3211039	3211085	47	Cha450	+	rpsU 	dnaG 	>	>	>										...(((((((((((((....)))).))))))))).............	-21,2																
+451		AAAACGCCACCGAAAAGGTGGCGTTTGTGCAGAGGGC	3214930	3214966	37	Cha451	-	rpoD 	mug 	>	<	<	yes	Cha452							yes	.((((((((((.....))))))))))...........	-17,9					"overlaps with Cha452; near REP227 repeat region"											
+452		ACAAACGCCACCTTTTCGGTGGCGTTTTTTATCGCCCAC	3214939	3214977	39	Cha452	+	rpoD 	mugC	>	>	<	yes	Cha451							yes	..((((((((((.....))))))))))............	-16,5					"overlaps with Cha451; invades 11bp at 3' of mugC gene; near REP227 repeat region"											
+453		AAAAGGCTGACGATTTCTCGTCAGCCTTTGCTATATCTGG	3215671	3215710	40	Cha453	-	ileX	nfeF 	>	<	<	yes	Cha454								.((((((((((((....))))))))))))...........	-19,5					"overlaps with Cha454; invades 3bp at 3'of ileX gene"											
+454		CAAAGGCTGACGAGAAATCGTCAGCCTTTTTCTTTTTATA	3215681	3215720	40	Cha454	+	ileX 	nfeF 	>	>	<	yes	Cha453								.((((((((((((....))))))))))))...........	-19,9					overlaps with Cha453											
+455		AAATCGGATGGCGATACGACGTCGCCATCCGATCTTTTTATACGA	3220878	3220922	45	Cha455	+	patA 	ygjH	>	>	<								yes		..(((((((((((((.....)))))))))))))............	-22,5					"contain REPt230 repeat region; invades 8bp at 3' of ygjH gene"											
+456		AACCCCTTTCGTCTACGGCGGAAGGGGTTTTCTCAACTTTA	3241195	3241235	41	Cha456	+	sstT 	ygjV	>	>	<					yes	ygjV				(((((((((((((...)))))))))))))............	-19,4					**  Cha456 terminator inside gene ygjV											
+457		AAAACGGCGTTTCATAATGTGAAGCGCCGTTTGCTTTTCCATA	3241762	3241804	43	Cha457	-	ygjV 	uxaA 	<	<	<										.((((((((((((((...))))))))))))))...........	-20,1																
+458		AAAGCCGCCTTCTCAGGCGGCTTTTTCATCACTGCG	3246551	3246586	36	Cha458	+	exuT 	exuR 	>	>	>										((((((((((....))))))))))............	-15,9																
+459		AAAAACGAGGAGGAAGCTCCTCGTTTTTGCTATTGGAG	3250977	3251014	38	Cha459	+	yqjF 	yqjG 	>	>	>										((((((((((((....))))))))))))..........	-17,3																
+460		GAATTGGGGCGATATTTCGCCCCTTTTTATTAACAATA	3253273	3253310	38	Cha460	+	yhaI 	yhaJ 	>	>	<										(((..(((((((....)))))))..)))..........	-16																
+461		CCTTGGGTGCACAAATGTGCACCTTTTTTTTGTGATCT	3258228	3258265	38	Cha461	-	cyuP 	tdcG 	<	<	<										....((((((((....))))))))..............	-13,3																
+462		AAAAACCCGCTTCGGCGGGTTTTTGCTTTTGGAG	3270060	3270093	34	Cha462	-	yahC	rnpB 	>	<	<			yes	Cha462b					yes	((((((((((....))))))))))..........	-14,7					"Cha462 sequence matches two adjacent locations in the genome; near REPv237a and REP237b"											
+462		AAAAACCCGCTTCGGCGGGTTTTTGCTTTTGGAG	3270173	3270206	34	Cha462b	-	yahC	rnpB 	>	<	<			yes	Cha462					yes	((((((((((....))))))))))..........	-14,7					"Cha462 sequence matches two adjacent locations in the genome; near REPv237a and REP237b"											
+463		CAAAACATGGCCTTAGTGCCATGTTTTTATTGTTTAAA	3276875	3276912	38	Cha463	+	garD 	prlF 	>	>	>										.((((((((((......))))))))))...........	-12,4																
+464		GTTAGGGCGTTATCTGACCTGTCAGATAACGCCCTTTTCCTTCCTCTT	3288014	3288061	48	Cha464	+	yraH 	yraI 	>	>	>										...((((((((((((((....)))))))))))))).............	-23,5																
+465		ATACAGCCCCGATTTTTACCATCGGGGCTTTTTTTCTGTCTTT	3305890	3305932	43	Cha465	-	mtr 	deaD 	<	<	<										....(((((((((.......)))))))))..............	-15,5																
+466		AAAAGGGGGCCTGAGTGGCCCCTTTTTTCAAGCTGAC	3311362	3311398	37	Cha466	-	sraG	rpsO 	>	<	<					yes	sraG	yes			(((((((((((.....)))))))))))..........	-18					** Cha466 terminator inside sraG (ncRNA) gene											
+467		AAAGAGACGCTGAAAAGCGTCTTTTTTCGTTTTGGT	3322027	3322062	36	Cha467	-	yhbX	leuU	<	<	<										(((((((((((....)))))))))))..........	-13,8																
+468		AAAAAGGCGGCGATTGTCGCCTTTTTTCTCAGCGAA	3322679	3322714	36	Cha468	-	secG 	glmM 	<	<	<										(((((((((((....)))))))))))..........	-14,3																
+469		GAAAACCCCGGGGCGTGCTCCGGGGTTTTTTCTTATCAAT	3324931	3324970	40	Cha469	-	folP 	ftsH 	<	<	<										(((((((((((((....)))))))))))))..........	-20,5																
+470		AAAAGGCCGCTATGCGGCCTTTTATCAACGAAC	3328162	3328194	33	Cha470	-	yhbY 	greA 	>	<	<	yes	Cha471								((((((((((...))))))))))..........	-15,4					overlaps with Cha471											
+471		ATAAAAGGCCGCATAGCGGCCTTTTTCCTTTCTTTAC	3328170	3328206	37	Cha471	+	yhbY 	greA 	>	>	<	yes	Cha470								..((((((((((...))))))))))............	-15,2					overlaps with Cha470											
+472		AAAGCCCCGCAACACGTTGCGGGGCTTTTTACATTCGATA	3332797	3332836	40	Cha472	-	yhbE 	rpmA 	<	<	<										((((((((((((....))))))))))))............	-20,1																
+473		CAAAACAGGCCCAGGCGGCCTGTTTTGTCTTTTTAAT	3376240	3376276	37	Cha473	-	dcuD 	sspB 	>	<	<	yes	Cha474								(((((((((((.....)))))))))))..........	-17,2					overlaps with Cha474											
+474		CAAAACAGGCCGCCTGGGCCTGTTTTGTATTACTTCA	3376250	3376286	37	Cha474	+	dcuD 	sspB	>	>	<	yes	Cha473								(((((((((((.....)))))))))))..........	-18,5					"overlaps with Cha473; invades 8bp at 3' of sspB gene"											
+475		AAAAAACCCGCTTCGGCGGGTTTTTTTATAGCTAAA	3377747	3377782	36	Cha475	-	sspA	rpsI 	<	<	<										(((((((((((....)))))))))))..........	-15																
+476		AAAAACCGGAGCACAGACTCCGGTTTTTTGTTTTGAGC	3383275	3383312	38	Cha476	-	degS 	mdh 	>	<	<	yes	Cha477								(((((((((((......)))))))))))..........	-14,6					overlaps wih Cha477											
+477		AAAAACCGGAGTCTGTGCTCCGGTTTTTTATTATCCGC	3383285	3383322	38	Cha477	+	degS 	mdh 	>	>	<	yes	Cha476								((((((((((((....))))))))))))..........	-15,8					overlaps with Cha476											
+478		ATATTGCCCCCGGTTCGGGGGCTTTTTTTTGCGCTAA	3385824	3385860	37	Cha478	+	yhcN 	yhcO	>	>	<										.....(((((((...)))))))...............	-14,8					invades 4bp at 3' of yhcO gene											
+479		CAAAACCGACGCCAAAAGCGTCGGTTTTTTCATGGCTAT	3386180	3386218	39	Cha479	-	yhcO 	aaeB 	<	<	<										.(((((((((((.....)))))))))))...........	-16,4																
+480		CAAAAGGCCGGATTTTCCGGCCTTTTTTATTACTGGG	3407281	3407317	37	Cha480	+	accC 	yhdT 	>	>	>										.(((((((((((...)))))))))))...........	-17,1																
+481		AAGGCACGTAAATTTGCCGATTATTTACGCAAATTTGCGTGCCAAAATTTTCATTCATA	3410003	3410061	59	Cha481	+	prmA 	dusB 	>	>	>										..(((((((((((((((...........)))))))))))))))................	-23,1																
+482		AAAAGGCGCTACTCGGCATGGGGAAGCGCCTTTTTTATAGGTGT	3411593	3411636	44	Cha482	+	fis 	yhdJ 	>	>	>										((((((((((.(((......))).))))))))))..........	-18,4																
+483		ATAAAGGCGCTTTCGGGTGCCTTTATTATTTCCAGT	3418147	3418182	36	Cha483	+	acrF 	yhdV 	>	>	>										(((((((((((....)))))))))))..........	-13,2																
+484		AACAGGGCGCGGAGTTCCGCGCTCTTTTTAACGATACA	3418615	3418652	38	Cha484	+	yhdV 	yhdW	>	>	>										...(((((((((....))))))))).............	-16,6																
+485		AAAAGGCCATCCTTTCGGATGGCCTTTCGCTTGATTTG	3423217	3423254	38	Cha485	+	yhdZ 	rrfF 	>	>	<			yes	Cha486						.(((((((((((....)))))))))))...........	-18,8					there are a series of RNA genes downstream of Cha485											
+486		CAAAAGGCTCAGTCGGAAGACTGGGCCTTTTGTTTTATCTGT	3423372	3423413	42	Cha486	-	yhdZ 	rrfF	>	<	<			yes	Cha485						((((((((((((((....))))))))))))))..........	-23,3					adjacent to Cha485											
+487		AATAAGGCGTCTAATGACGCCTTATTATTTCCCTTT	3437897	3437932	36	Cha487	+	trkA 	mscL 	>	>	>										(((((((((((....)))))))))))..........	-16,7																
+488		AAAAAACCCGCCCCGGCGGGTTTTTTTATACCCGTA	3439566	3439601	36	Cha488	-	yhdN 	rplQ 	<	<	<										(((((((((((....)))))))))))..........	-14,1																
+489		GTTGAGCTGGCTAGATTAGCCAGCCAATCTTTTGTATGTCTG	3442546	3442587	42	Cha489	-	rpsM 	rpmJ 	<	<	<										((((.((((((((...))))))))))))..............	-15,3																
+490		ATAAACGGCTCAGAAATGAGCCGTTTATTTTTTCTACC	3448253	3448290	38	Cha490	-	rplN 	rpsQ 	<	<	<										((((((((((((....))))))))))))..........	-17,3																
+491		GTCAATGGGCTACTTTTGGTAGCCCATTATTTTTATTCATA	3467081	3467121	41	Cha491	-	bfd 	chiA 	<	<	<										...(((((((((((...))))))))))).............	-16,2																
+492		GAAAAGGGCGCTTCGGCGCCCTTTTTGCATTTGTTG	3470085	3470120	36	Cha492	-	chiA 	tufA 	<	<	<										(((((((((((....)))))))))))..........	-18,4																
+493		TTCGGCGTCCTCATATTGTGTGAGGACGTTTTATTACGTGTTT	3474585	3474627	43	Cha493	-	rpsL 	tusB 	<	<	<										...((((((((((((...)))))))))))).............	-16,5																
+494		AAGAACCGCCGCCTGACCAGGCGGCGGTTTTTTTATTACAGG	3476560	3476601	42	Cha494	-	yheO 	fkpA 	<	<	<										((((((((((((((....))))))))))))))..........	-23,8																
+495		AAAAAAGCGGGGAATCCCCGCTTTTTTTACGCCTCAA	3477855	3477891	37	Cha495	-	slyX	slyD 	>	<	<	yes	Cha496								((((((((((((...))))))))))))..........	-16,5					"overlaps with Cha496; invades 4bp at 3' of slyX gene"											
+496		AAAAAAGCGGGGATTCCCCGCTTTTTTGTCACTTTTT	3477865	3477901	37	Cha496	+	slyX 	slyD 	>	>	<	yes	Cha495								((((((((((((...))))))))))))..........	-17,1					overlaps with Cha495											
+497		GGAGTGGCGCGTTACCTGGTAGCGCGCCATTTTGTTTCCCCCG	3486760	3486802	43	Cha497	+	crp 	yhfK	>	>	>										(((((((((((((((...)))))))))))))))..........	-22,2					invades 12bp at 3' of yhfK gene											
+498		TAAGATGCGCCAGCATCGCATCCGGCGATGCTGGCGCGTTGAATTTTACATCC	3504796	3504848	53	Cha498	+	frlR 	yhfS 	>	>	<								yes		...((((((((((((((((.....)))))))))))))))).............	-31,3					contain REP249 repeat region											
+499		AAAAAGGCGCTTCGGCGCCTTTTCAGTTTGCTGA	3525426	3525459	34	Cha499	+	mrcA 	nudE 	>	>	<										.(((((((((....)))))))))(((....))).	-15					"near REP251a repeat region; near REPv251b repeat region"											
+500		ATAAACGGGAGGCGAAGGTGCCTCCCGTTTTGCTTTCTATAA	3534474	3534515	42	Cha500	-	pck 	envZ 	>	<	<	yes	Cha501								..(((((((((((......)))))))))))............	-20,3					overlaps with Cha501											
+501		CAAAACGGGAGGCACCTTCGCCTCCCGTTTATTTACCCTTCT	3534484	3534525	42	Cha501	+	pck 	envZ	>	>	<	yes	Cha500								..(((((((((((......)))))))))))............	-20,8					"overlaps with Cha500; invades 10bp at 3' of envZ gene"											
+502		AAAGTGCCGGAGAATATCTCCGGCATTTTTATTCCACAG	3539802	3539840	39	Cha502	+	yhgF 	feoA	>	>	>									yes	(((((((((((((...)))))))))))))..........	-18,9					near REP252 repeat region											
+503		GAAAGCCCGGTATGCGTCTGCATCCGGGCTTTTTTGCGTGCGG	3542987	3543029	43	Cha503	+	feoC 	rpnA 	>	>	>										((((((((((.((((....))))))))))))))..........	-21,6																
+504		TAGAACGGGGCCAAAGGGTCCCGTTTTTTTCCGCCATC	3564083	3564120	38	Cha504	-	yzgL 	glgP 	<	<	<										.(((((((((((....)))))))))))...........	-17,1																
+505		AAGAGGGCTATTTTGTCAGGGCAAGCCGAAGGTAGCCTTTTTTATTTCGTAA	3585007	3585058	52	Cha505	-	yrhB	ggt 	>	<	<										(((((((((((((..((.((.....)))))))))))))))))..........	-14,7					invades 37bp at 3' of yrhB gene											
+506		CACACCCCAGCGCAGCAACTCTGCTGCGCGCTGGGGTTTATTGACGGTAT	3587427	3587476	50	Cha506	+	yhhA 	ugpQ	>	>	<					yes	ugpQ				...((((((((((((((....))))))..)))))))).............	-25					**  Cha506 terminator inside gene ugpQ											
+507		AGAACCCTGGATGAGAGTCCGGGGTTTTTGTTTTTTGG	3599874	3599911	38	Cha507	-	livJ 	rpoH 	<	<	<										.(((((((((((....)))))))))))...........	-17,1																
+508		TGAGGCGGCCTCAGGGACGTGTTCCGGAGGCCGTTTTTTTAATCGCCA	3610525	3610572	48	Cha508	+	dcrB 	yhhS	>	>	<					yes	yhhS				.(((((((((((.((((....)))).)))))))))))...........	-21,9					**  Cha508 terminator inside gene yhhS											
+509		TAAAACCAGCGTTGACCATTTGCGTAACGCTGGTTTTTCTTAGGCATC	3635909	3635956	48	Cha509	+	yhiM 	yhiN	>	>	<										.(((((((((((((.((....).))))))))))))))...........	-16,4																
+510		CTGAACGCCCGCATATGCGGGCGTTTTGCTTTTTGGCG	3640567	3640604	38	Cha510	+	uspA 	dtpB	>	>	>										..((((((((((....)))))))))).(((....))).	-20,8																
+511		TAAAACAGGGTAGCGATAACGCTACCCTGCTTTCTGCAAGAATA	3642333	3642376	44	Cha511	-	dtpB 	rsmJ 	>	<	<	yes	Cha512								.....((((((((((....))))))))))...............	-18,8					overlaps with Cha512											
+512		AGCAGGGTAGCGTTATCGCTACCCTGTTTTAGTTTTAC	3642346	3642383	38	Cha512	+	dtpB 	rsmJ	>	>	<	yes	Cha511								.(((((((((((....)))))))))))...........	-20,9					"overlaps with Cha511; invades 4bp at 3' of rsmJ gene"											
+513		TTAAGGGCTAAGAGCACACTACTCTTAGCCCTTTAACATTTAACG	3647646	3647690	45	Cha513	-	gor	dinQ 	>	<	<	yes	Cha514								..((((((((((((.......))))))))))))............	-19																
+514		TTAAAGGGCTAAGAGTAGTGTGCTCTTAGCCCTTAATTACGTTTCCG	3647655	3647701	47	Cha514	+	gor 	dinQ 	>	>	<	yes	Cha513								...((((((((((((((...)))))))))))))).............	-22																
+515		AAAAAGGAGTAGCAAGTTGAGCCATCTTGCTGCTCCTTTTTGCATTTTTAT	3655903	3655953	51	Cha515	-	yhiD 	hdeB 	<	<	<										((((((((((((((((.((...)).))))))))))))))))..........	-23,7																
+516		AATGAGAGTAAGGTTGAACATGAAGGTTCAGCCTTACTCTTTCCTGCTAACCAT	3663534	3663587	54	Cha516	+	mdtF 	gadW	>	>	<										...((((((((((((((((......)))))))))))))))).............	-24,4																
+517		AAAAACCGAATGCCCAGCCTTTAAAAAAACAGCTGGGCATTCGGTTGCTTATTAATCGC	3666107	3666165	59	Cha517	-	gadX	gadA 	<	<	<										...(((((((((((((((.............))))))))))))))).............	-27,7																
+518		TTGATCGCCCGAACAGCAATGTTTGGGCGATTTTTATTACGATA	3667742	3667785	44	Cha518	-	gadA 	ccp 	<	<	<										..(((((((((((((....)))))))))))))............	-20,7																
+519		TATGCCCGCACTCCCTTCCCCGAGTGCGGGTGTTTGCGCATAAT	3682107	3682150	44	Cha519	-	yhjJ 	dctA 	<	<	<										.((((((((((((........))))))))))))...........	-20,4																
+520		ACCAGGCCGCAGGGGGGAAACTCTGCGGCCTTTTTCGTTCTTAC	3699890	3699933	44	Cha520	-	bcsG	ldrD 	>	<	<										...(((((((((((......))))))))))).............	-22,9					invades 4bp at 3'of bcsG gene											
+521		AAAAGCCTGCTCAACGAGCAGGCTTTTTTGCATCTGC	3708405	3708441	37	Cha521	-	dppA	proK 	<	<	<			yes	Cha521b					yes	((((((((((((...))))))))))))..........	-16,4					"Cha521 sequence matches two adjacent locations in the genome; near REP267a and REP267b"											
+521		AAAAGCCTGCTCAACGAGCAGGCTTTTTTGCATCTGC	3708573	3708609	37	Cha521b	-	dppA	proK 	<	<	<			yes	Cha521					yes	((((((((((((...))))))))))))..........	-16,4					"Cha521 sequence matches two adjacent locations in the genome; near REP267a and REP267b"											
+522		TCATGCCAGGTGATGCAGAAATCACCTGGCATTCTTCAGTTTTC	3717213	3717256	44	Cha522	+	yiaD 	ghrB 	>	>	>										..((((((((((((......))))))))))))............	-21,4																
+523		GTAAAGCCCGATAATCGCTCGGGCTTTTACTCTTTATTG	3718301	3718339	39	Cha523	+	ghrB 	yiaF	>	>	<										(((((((((((.......)))))).))))).........	-13,9					invades 6bp at 3' of yiaF gene											
+524		TAAGATCCCTGCCATTTGGCGGGGATTTTTTTATTTGTTT	3720285	3720324	40	Cha524	+	cspA 	hokA, mokA	>	>	<										.((((((((((((....))))))))))))...........	-19					hokA,mokA genes overlaps											
+525		AAATAGCCTGCCATCTGGCAGGCTTTTTTTATCGCTAA	3722277	3722314	38	Cha525	-	sokA 	glyS 	>	<	<										....((((((((....))))))))..............	-15,6																
+526		AAGCCCGGTCAGTCCAATGTGACCGGGCTTTTACTTAACTCA	3726875	3726916	42	Cha526	-	wecH 	yiaA 	>	<	<	yes	Cha527								(((((((((((........)))))))))))............	-20,6																
+527		AAAAGCCCGGTCACATTGGACTGACCGGGCTTACGTGAGTTATT	3726885	3726928	44	Cha527	+	wecH 	yiaA	>	>	<	yes	Cha526								..(((((((((((........)))))))))))............	-20,6					invades 5bp at 3' of yiaA gene											
+528		TTGAGCCTTATCCGACTTGTCAGTCGGATAAGGCTTTTTACTTTGTCT	3736295	3736342	48	Cha528	-	xylR 	bax 	>	<	<								yes	yes	..(((((((((((((((....)))))))))))))))............	-24,8					"cotain REP268d repeat region; near REP268a repeat region; near REP268b repeat region; near REP268c repeat region"											
+529		AAAAGCACATTGTTTAATGAATACAATGTGCTTTTTATTAGATTA	3757916	3757960	45	Cha529	-	yiaY 	selB 	<	<	<										(((((((((((((.........)))))))))))))..........	-15																
+530		AAGGGCAATTCTCTGATGAGGATTGCCCTTTTCTTTACCAGA	3777126	3777167	42	Cha530	+	yibL 	lldP 	>	>	>									yes	(((((((((((((....)))))))))))))............	-20,5					near REP272 repeat region											
+531		AACAAGGGCTGGTATTCCAGCCCTTTTATCTGAGGATA	3790278	3790315	38	Cha531	-	waaH 	tdh 	<	<	<										...(((((((((....))))))))).............	-16,6																
+532		GGAAAAATGATGCTTTGGCATCATTTTTTCTTTTTATATC	3792742	3792781	40	Cha532	-	kbl 	htrL 	<	<	<										(((((((((((((....)))))))))))))..........	-16,1																
+533		TTTAAGAAGTGAGTTAAAACTCACTTCTTATCTATACAACTT	3798219	3798260	42	Cha533	+	waaL 	waaU	>	>	<										..((((((((((((....))))))))))))............	-15,6					invades 22bp at 3' of waaU gene											
+534		AAAAACCTCGCTCCGGCGGGGTTTTTTGTTATCTGC	3811195	3811230	36	Cha534	-	mutM 	rpmG	<	<	<										(((((((((((....)))))))))))..........	-15,4																
+535		TAAGGCGACTGATGAGTCGCCTTTTTTTTGTCTGTA	3815794	3815829	36	Cha535	-	pyrE 	rph 	<	<	<										.(((((((((....))))))))).............	-14,7																
+536		CTTTTGCCCGGCATGACGCCGGGCTTTTTTTATTATTCC	3845724	3845762	39	Cha536	-	adeD	uhpT 	>	<	<										.....(((((((.....)))))))...............	-16,1					invades 7bp at 3' of adeD gene											
+537		ACATCGCGCTTATCGTTAAGGTAAGCGCGTATTTTTTTTACCC	3850741	3850783	43	Cha537	-	uhpA 	ilvN 	<	<	<										....((((((((((.....))))))))))..............	-16,1																
+538		AAAACCCCGCCGGCGCAAACCGGGCGGGGTTTTTCGTTTAAGC	3852824	3852866	43	Cha538	-	ilvB 	ivbL 	<	<	<										(((((((((((((......)).)))))))))))..........	-21,1																
+539		AAAGGGGAGCGGGAAACCGCTCCCCTTTTATATTTAGC	3853662	3853699	38	Cha539	+	tisB 	emrD 	>	>	>									yes	((((((((((((....))))))))))))..........	-23,9					near REP279 repeat region											
+540		AAAGCCGGTGCGGTCAGGCATCGGCTTTTTACTATCTTGC	3870347	3870386	40	Cha540	-	cbrA	dgoT 	>	<	<					yes	cbrA				(((((((((((......)))))))))))............	-18					** Cha540 terminator inside cbrA gene											
+541		ATAAGGGCGGTCAGTTGACCGCCTTTTTTCTTTTCGTA	3886743	3886780	38	Cha541	+	yidC 	mnmE 	>	>	>									yes	..((((((((((....))))))))))............	-16,5					near REPv281 repeat region											
+542		CGAAGCCGCATTCTGACTGTCAGATGCGGCTTCGCTTCATTGTT	3888202	3888245	44	Cha542	+	mnmE 	tnaC 	>	>	>										(((((((((((.((((...)))))))))))))))..........	-23,2																
+543		AAGAAGCCAGCCATTCGCTGGCTTCTTGCCTCTCAGG	3891491	3891527	37	Cha543	+	tnaB 	mdtL 	>	>	>										(((((((((((.....)))))))))))..........	-18,3																
+544		AAAAACCCGCCATGCATGATTGCTGGCGGGTTTTTTATTTAGATC	3895212	3895256	45	Cha544	-	yieF	adeP 	>	<	<	yes 	Cha545								((((((((((((.(((....)))))))))))))))..........	-22,6																
+545		AAAAACCCGCCAGCAATCATGCATGGCGGGTTTTTAACGCGCTAT	3895222	3895266	45	Cha545	+	yieF 	adeP 	>	>	<	yes	Cha544								(((((((((((((((....))).))))))))))))..........	-22,3																
+546		AATAAGGCCGGATGTGTGAATTACGCTCCGGCCTGTTCTCATTATTTA	3898615	3898662	48	Cha546	-	cbrC 	yieK 	>	<	<	yes	Cha547						yes		....((((((((.(((((...)))))))))))))..............	-20,3					"overlaps with Cha547; contain REPt282 repeat region"											
+547		GAACAGGCCGGAGCGTAATTCACACATCCGGCCTTATTTCTTAAGCTT	3898625	3898672	48	Cha547	+	cbrC 	yieK	>	>	<	yes	Cha546						yes		(((.(((((((((.((.....)).).))))))))...)))........	-16,5					"coverlaps with Cha546; ontain REPt282 repeat region; invades 2bp at 3' of yieK gene"											
+548		CAAAACCTGAAAAAAATTGCTTGATTCACGTCAGGCCGTTTTTTTCAGGTTTTTTTTTGGAGTT	3905625	3905688	64	Cha548	-	bglF 	bglG 	<	<	<										.((((((((((((((((.(((((((....))))))).))))))))))))))))...........	-27																
+549		CAAATCCCAATAACTTAATTATTGGGATTTGTTATATATAA	3906803	3906843	41	Cha549	-	bglG 	phoU 	<	<	<										(((((((((((((.....)))))))))))))..........	-15,3																
+550		GATGCCCTGCGTAAGCGGGGCATTTTTCTTCCTGTT	3911797	3911832	36	Cha550	-	pstS	glmS 	<	<	<										((((((((((....))))))))))............	-17,7																
+551		CAAAAGCCAGTCTGGAAACAGGCTGGCTTTTTTTTGCGCGTG	3915494	3915535	42	Cha551	-	glmU	atpC 	<	<	<										.(((((((((((((....)))))))))))))...........	-20,9																
+552		TTAACGCCACGTTCACTCTTTTGCATCAACAAGATAACGTGGCTTTTTTTGGTAAGCA	3922917	3922974	58	Cha552	-	atpI	rsmG 	<	<	<										.....((((((((...(((((((...))).)))).))))))))...............	-14,3																
+553		AGACGCCTCCTTTCTTCATAAGGGGGCGTTTTTGTTTTCATGG	3933189	3933231	43	Cha553	+	kup 	rbsD 	>	>	>										.(((((((((((.......))))))))))).............	-17,6																
+554		AAAAAAAGGGCATTTCGCCCTTTTTATTAATCGTCAG	3948414	3948450	37	Cha554	-	maoP	yifB	>	<	<	yes	Cha555								...(((((((((....))))))))).............	-13,4					"overlaps with Cha555; invades 10bp at 3'of maoP gene; invades 2bp at 3' of yifB gene"											
+555		AAAAAGGGCGAAATGCCCTTTTTTTATGTCAGT	3948426	3948458	33	Cha555	+	maoP 	yifB	>	>	<	yes	Cha554								..(((((((((.....)))))))))............	-12					"overlaps with Cha554; invades 10bp at 3' of yifB gene"											
+556		ATCATCCTTAGCGAAAGCTAAGGATTTTTTTTATCTGA	3947036	3947073	38	Cha556	+	trpT 	hdfR 	>	>	<										(((((((((.....)))))))))..........	-11,1					there are a series of tRNA genes upstream of Cha556 [trpT, aspT] and ribossomal genes											
+557		TAAGACCCCCGCACCGAAAGGTCCGGGGGTTTTTTTTGACCTTA	3950440	3950483	44	Cha557	+	ilvL 	ilvX 	>	>	>										.((((((((((.(((....))).))))))))))...........	-21,6																
+558		CAAGGCCTTCTCCAGGAGAAGGCCTTGAGTGTTTTCT	3959492	3959528	37	Cha558	-	ilvC 	ppiC 	>	<	<	yes	Cha559								((((((((((((...))))))))))))..........	-20,7					overlaps with Cha559											
+559		CAAGGCCTTCTCCTGGAGAAGGCCTTGCTATTAGTTG	3959502	3959538	37	Cha559	+	ilvC 	ppiC	>	>	<	yes	Cha558								((((((((((((...))))))))))))..........	-20					"overlaps with Cha558; invades 7bp at 3' of ppiC gene"											
+560		AAAACGCCACGTGTTTACGTGGCGTTTTGCTTTTATAT	3967692	3967729	38	Cha560	+	rho 	rfe 	>	>	>										((((((((((((....))))))))))))..........	-17,8																
+561		GTAAAGCGACGGAGTGGTCACTCCGTCGCCTGTCTGCTTTTTTA	3980710	3980753	44	Cha561	+	rffM 	yifK 	>	>	>										.....((((((((((....))))))))))...............	-18,5																
+562		GAACCCCGCTTCGGCGGGGTTTTTTGTTTTCTGT	3982817	3982850	34	Cha562	+	proM 	aslB 	>	>	>										(((((((((....)))))))))............	-16					there are a series of tRNA genes upstream of Cha562 [proM, leuT, hisR, argX]											
+563		AAAAACGCCTGCTCTTATTACGGAGCAGGCGTTAAAACAGGTCTGTATGACAA	3986584	3986636	53	Cha563	-	glmZ	hemY 	>	<	<										...((((((((((((......)))))))))))).......(((.....)))..	-24																
+564		GCAGGCGCTGAAAATAGCGCCTGTTTTTATTTCAGG	4005814	4005849	36	Cha564	+	pldA 	recQ 	>	>	>										((((((((((....))))))))))............	-16,1																
+565		AAAGACCGGGTGGTATTACCACCCGGTTTGGATTTTACCCC	4015308	4015348	41	Cha565	-	metE	ysgA 	>	<	<	yes	Cha566						yes		..((((((((((((...))))))))))))............	-20,9																
+566		AAACCGGGTGGTAATACCACCCGGTCTTTTCTCATTACA	4015320	4015358	39	Cha566	+	metE 	ysgA	>	>	<	yes	Cha565						yes		..((((((((((...))))))))))..............	-18,6					"contain REPt290 repeat region; invades 5bp at 3' of ysgA gene"											
+567		AAGGCCGACGCGTTCGGCCTTTTGTATTTTTGC	4017210	4017242	33	Cha567	+	udp 	rmuC 	>	>	>										((((((((.....))))))))............	-11,9																
+568		TAAAACGAAAGGCTCAGTCGGAAGACTGGGCCTTTCGTTTTATCTGTTGTTT	4040641	4040692	52	Cha568	+	rrfA 	mobB 	>	>	<			yes	Cha569					yes	(((((((((((((((((((....)))))))))))))))))))..........	-30,8					near REP292 repeat region											
+569		AAAAGGCCATCCGTCAGGATGGCCTTCTGCTTAATTTG	4040805	4040842	38	Cha569	-	rrfA 	mobB 	>	<	<			yes	Cha568					yes	..((((((((((....))))))))))............	-18,8					"Cha569 sequence matches two locations in the genome; adjacent to Cha568; near REP292 repeat region"											
+569		AAAAGGCCATCCGTCAGGATGGCCTTCTGCTTAATTTG	4171925	4171962	38	Cha569b	-	rrfB 	murB 	>	<	>			yes	Cha586						..((((((((((....))))))))))............	-18,8					"Cha569 sequence matches two locations in the genome; adjacent to Cha586"											
+570		ATAAAGCCCGTGAATATTCACGGGCTTTTTTTATTATTTA	4044060	4044099	40	Cha570	+	dsbA 	yihF 	>	>	>										..(((((((((((....)))))))))))............	-17,9																
+571		GCGCCGCATCAGGCATCATGCTCAGATGCCTGATGCGGCGT	4053550	4053590	41	Cha571	-	hemN 	yshB 	>	<	<								yes		(((((((((((((((((.......)))))))))))))))))	-34,5					"contain REP294a repeat region; contain REP294b repeat region"											
+572		AAAAACCTGCCAGCGATGGCAGGTTTTTTTTTGCCTGT	4060249	4060286	38	Cha572	+	bipA 	yihL 	>	>	>										((((((((((((....))))))))))))..........	-17,3																
+573		AATAAGTCCTGCGAAATATATTAAATTGCAGGACTTATTCATTTCGTGA	4086854	4086902	49	Cha573	+	fdhD 	yiiG 	>	>	>										((((((((((((((...........))))))))))))))..........	-17,8																
+574		AATGAACCATCGCCAACGGCGGTGGTTTTTTTGTGATCAAT	4101482	4101522	41	Cha574	+	sodA 	kdgT 	>	>	>										...(((((((((((...))))))))))).............	-15																
+575		ACAGCCGGATGAACTAACGTTCGTCCGGTTTGCTATTGAGTT	4102693	4102734	42	Cha575	+	kdgT 	yiiM 	>	>	>								yes		..((((((((((((....))))))))))))............	-18,7					contain REPt300 repeat region											
+576		AAACCCGGTGGTTTCTCGCGACCGGGTTTTTTATTTGTCAC	4109843	4109883	41	Cha576	+	sbp 	cdh 	>	>	>										(((((((((.((.....)).)))))))))............	-16,4																
+577		GACAGGTGCCGGATTTCATATCCGGCACTTACTTTCCTTAACT	4110693	4110735	43	Cha577	-	cdh 	tpiA 	>	<	<								yes		...(((((((((((.....))))))))))).............	-18,4					contain REPt303 repeat region											
+578		GAGCCTTCCAGTCCTTCGGGACTGGAATTTTTTTGTTCGGAG	4114512	4114553	42	Cha578	-	fpr 	glpX 	<	<	<										((((.(((((((((....))))))))).......))))....	-16,2																
+579		AGAAAGGCACCGCAAGGTGCCTTTTTTCTGCGTTAC	4118807	4118842	36	Cha579	-	zapB 	rraA 	>	<	<	yes	Cha580								.((((((((((....))))))))))...........	-16,4					overlaps with Cha580											
+580		AAAAAGGCACCTTGCGGTGCCTTTCTTATCATTCAA	4118817	4118852	36	Cha580	+	zapB 	rraA	>	>	<	yes	Cha579								..(((((((((....)))))))))............	-14,2					"overlaps with Cha579; invades 8bp at 3' of rraA gene"											
+581		AAAAAGCGCCGTGCGGCGCTTTTTTCGGAAATCC	4127230	4127263	34	Cha581	-	rpmE 	yiiX 	>	<	<	yes	Cha582								((((((((((....))))))))))..........	-13,7					overlaps with Cha582											
+582		AAAAAAGCGCCGCACGGCGCTTTTTTTGTGCCTGAA	4127239	4127274	36	Cha582	+	rpmE 	yiiX 	>	>	<	yes	Cha581								(((((((((((....)))))))))))..........	-14,6					overlaps with Cha581											
+583		GACCCCGTTCAGCGGCTGCTTGCTGGCAGTCGCTGAACGTTCTTTACCAGCGTA	4136019	4136072	54	Cha583	+	katG 	yijE 	>	>	>										.....(((((((((((((((....)))))))))))))))...............	-27,9																
+584		GCAAACCCTCGTGCTTTTGCGCGAGGGTTTTCTGAAATACTT	4150393	4150434	42	Cha584	-	eptC 	ppc 	<	<	<										..((((((((((((....))))))))))))............	-21,4																
+585		GAGCCTGGCTTATCGCCGGGCTTTTTTATGGCAAA	4158246	4158280	35	Cha585	+	argH 	oxyS 	>	>	<										(((((((((.....)))))))))............	-15,6																
+586		TAAAACGAAAGGCTCAGTCGAAAGACTGGGCCTTTCGTTTTATCTGTTGTTT	4171761	4171812	52	Cha586	+	rrfB 	murB 	>	>	>			yes	Cha569b						(((((((((((((((((((....)))))))))))))))))))..........	-30,8																
+587		TTGCAGGGGAGCGAATACTCCCCTTTCTTATTTTTCTG	4174037	4174074	38	Cha587	-	birA	coaA 	>	<	<										....(((((((......)))))))..............	-12,3																
+588		TAAAAGGGCATCATTTGATGCCCTTTTTGCACGCTTTC	4177158	4177195	38	Cha588	+	tufB 	secE 	>	>	>										.(((((((((((....)))))))))))...........	-16,3																
+589		CAAGGCGTGAGATTGGAATACAATTTCGCGCCTTTTGTTTTTATG	4178325	4178369	45	Cha589	+	nusG 	rplK 	>	>	>										.((((((((((((((.....))))))))))))))...........	-21,3																
+590		ATGGCTGGTGACTTTTTAGTCACCAGCCTTTTTGCGCTGTAA	4180963	4181004	42	Cha590	+	rplL 	rpoB 	>	>	>										..(((((((((((....)))))))))))..............	-21,7																
+591		TAAAAACCCGCTTCGGCGGGTTTTTTTATGGGGGGA	4189594	4189629	36	Cha591	+	rpoC 	yjaZ 	>	>	>										.((((((((((....))))))))))...........	-14,5																
+592		CAAAACCCACCTTAAGGTGGGTTTCGCCAGAGAATT	4190326	4190361	36	Cha592	+	yjaZ 	sroH	>	>	<					yes	sroH	yes			..(((((((((....)))))))))............	-13,8					** Cha592 terminator inside sroH gene (ncRNA)											
+593		AAAAACCCCGGTCCATAAGGCCGGGGTTTTTTGCATATCAA	4213168	4213208	41	Cha593	+	rrfE 	yjaA 	>	>	>										(((((((((((((.....)))))))))))))..........	-20,3																
+594		TCAGGCACCTTCGGGTGCCTTTTTTATTTCCGAA	4215252	4215285	34	Cha594	+	metA 	aceB 	>	>	>										..(((((((....)))))))..............	-12,8																
+595		AACAGGGCGCTCAATGAGTGCCCTGTCTCTTTATTAA	4227542	4227578	37	Cha595	+	metH 	yjbB 	>	>	>										.(((((((((((...)))))))))))...........	-19,6																
+596		ATTCGGCGCTCCACGGAGCGCCTTTTTTTCTTTCGT	4242524	4242559	36	Cha596	-	xylE	malG 	>	>	>										....(((((((....)))))))..............	-14,7																
+597		CAACTGGTGCGTCTCCTGGCGCACCTTTTTTTATGCTTCC	4250502	4250541	40	Cha597	+	malM 	yjbI 	>	>	>										.....((((((((....))))))))...............	-15,1																
+598		AAAAAGCCGGATGATCATCCGGCTTTCTTCTGGGTTGC	4253896	4253933	38	Cha598	+	ubiA 	plsB 	>	>	<								yes	yes	..((((((((((....))))))))))............	-14,7					"contain REPt317a repeat region; near REPv317b repeat region; near REP317c repeat region"											
+599		AAAAGGACCCAATATTTATTGGGTTCTTTTTTCTCTATCA	4261344	4261383	40	Cha599	+	yjbM 	dusA	>	>	>										(((((((((((((....)))))))))))))..........	-14,8																
+600		ACCACGCCCTGCGCACCGTCGCGGGGCGTTTTGCTGTTAAAT	4262733	4262774	42	Cha600	+	dusA 	pspG 	>	>	>										...((((((((((......)))))))))).............	-19,1																
+601		AAATAGGGCTTCCACCTGGGAAGCCCTTTCTTTTTATAGTT	4263204	4263244	41	Cha601	-	pspG 	qorA 	>	<	<										....(((((((((.....)))))))))..............	-16,5																
+602		AGCGGGAGAGCGTGATGCTCTCCCGAATGCTGTTTTTTTAATCA	4270131	4270174	44	Cha602	+	aphA 	yjbQ 	>	>	>										..(((((((((.....)))))))))...................	-18,5																
+603		TTAAGGCCGCTTTCTGAGCGGCCTTTTCCTTTCAGAG	4271009	4271045	37	Cha603	-	yjbR	uvrA 	>	<	<										..((((((((((...))))))))))............	-16,3					invades 6bp at 3' of yjbR gene											
+604		ACGTAGAAGCCTCCATAACGGAGGCTTCTTTTTTATGGCTGGC	4274716	4274758	43	Cha604	-	ssb 	yjcB 	>	<	<	yes	Cha605								....((((((((((.....))))))))))..............	-17,8					overlaps with Cha605											
+605		AAGAAGCCTCCGTTATGGAGGCTTCTACGTATCAGGT	4274729	4274765	37	Cha605	+	ssb 	yjcB	>	>	<	yes	Cha604								.((((((((((.....))))))))))...........	-18,3					"overlaps with Cha604; invades 6bp at 3'  of yjcB gene"											
+606		AAAACTAAAGCGCCACAAGGGCGCTTTAGTTTGTTTTCCGGTC	4277926	4277968	43	Cha606	+	soxR	ryjA	>	>	<					yes	ryjA	yes			.(((((((((((((.....)))))))))))))...........	-20,1					"** Cha606 terminator inside ryjA gene (ncRNA); invades 8bp at 3'of soxR gene"											
+607		GAAAACGGGTGGCAATGGCTGCCCGTTTTTATTTTCTCCG	4279845	4279884	40	Cha607	+	ghxP 	yjcE 	>	>	>										(((((((((((((....)))))))))))))..........	-18,9																
+608		AAAGGTGCAAAAGATTGCACCTTTTTCAGATTACCT	4281655	4281690	36	Cha608	-	yjcE 	yjcF 	>	<	<										((((((((((....))))))))))............	-12,2																
+609		CTACAGCCTCCTTTCGGAGGCTGTTTTTTTATCCAT	4297172	4297207	36	Cha609	-	yjcO 	fdhF 	<	<	<										..(((((((((....)))))))))............	-16,7																
+610		AAAAGCCAACCTTAAGAACTTAAGGTTGGCTTAATTTTGCTTTG	4335628	4335671	44	Cha610	-	eptA 	adiC 	<	<	<										..(((((((((((((....)))))))))))))............	-18,8																
+611		ACGATGAACGAAGCAGTCGCCTGACTGCTTCGTTCATTAAAGTGAAATTTATTTCTGTG	4353152	4353210	59	Cha611	+	ghoT 	lysU	>	>	<										..((((((((((((((((....)))))))))))))))).....................	-26,2					invades 11bp at 3'  of lysU gene											
+612		TACAAGGGAAGTGGCTTGCCACTTCCCTTTTTTGCTCATAAG	4356420	4356461	42	Cha612	-	dtpC 	cadA 	<	<	<										...(((((((((((....))))))))))).............	-18,2																
+613		ATAAACGGACCTCCACGGAGGTCCGTTTTTCGTTTCAGGA	4362504	4362543	40	Cha613	-	yjdQ 	pheU 	<	<	<										..(((((((((((....)))))))))))............	-18,4																
+614		AAAAAGGCACGTCAGATGACGTGCCTTTTTTCTTGTGAGC	4366830	4366869	40	Cha614	-	dcuA 	aspA 	<	<	<										(((((((((((((....)))))))))))))..........	-19,2																
+615		CGAAACGCCGGATTATGTGGTTATGCCATTTTCCGGCGTTTTTCGTTTTGGCA	4369144	4369196	53	Cha615	+	fxsA 	yjeH	>	>	<					yes	yjeH				.(((((((((((....(((((...)))))..)))))))))))...........	-22,6					** Cha615 terminator inside yjeH gene											
+616		ACAAACCCCCGGGCAGAAATGTCTGGGGGTTTTTCTTTTGGTCA	4372696	4372739	44	Cha616	+	groL 	yjeI 	>	>	>										..(((((((((((((....)))))))))))))............	-22,5																
+617		ATAACGGTACGACAGCTGTGTCGTGCCGTTTGTTTTTTCTGC	4376703	4376744	42	Cha617	+	ecnB 	gdx 	>	>	>										..((((((((((((....))))))))))))............	-19,1																
+618		TAAATCCGGCCCGCCTATGGCGGGCCGTTTTGTATGGAAAC	4378953	4378993	41	Cha618	-	ampC 	frdD 	<	<	<										......(((((((((...)))))))))..............	-20,4																
+619		AGCCACCGCATCCTCAGGGATGTCGGTGGTTTTCTTTTTCTAT	4404332	4404374	43	Cha619	+	hflC 	yjeT 	>	>	>										.((((((((((((....))))).))))))).............	-20,8																
+620		AAAAGCCATCCAGATTTGGATGGTTTTTTTTTGTCTAT	4410022	4410059	38	Cha620	+	rlmB 	yjfI 	>	>	>										((((((((((((....))))))))))))..........	-14,6																
+621		CTTTGCCCCCTTCGCAGGGGGCTTTTTTTTGAAAAA	4424444	4424479	36	Cha621	-	ulaF 	yjfY 	<	<	<										....(((((((....)))))))..............	-14,4																
+622		AAAACGCCGACCAATGGTCGGCGTTTTTACGTCTCGT	4426569	4426605	37	Cha622	-	rplI 	yjfZ 	>	<	<	yes	Cha623								((((((((((((...))))))))))))..........	-18,5					overlaps with Cha623											
+623		AAAACGCCGACCATTGGTCGGCGTTTTGCTTTCTATT	4426579	4426615	37	Cha623	+	rplI 	yjfZ 	>	>	<	yes	Cha622								((((((((((((...))))))))))))..........	-19,1					overlaps with Cha622											
+624		ATGCTGGATGGCGCAATGCCATCCAGCTTTTAGATCACTCA	4431287	4431327	41	Cha624	+	cycA 	ytfE	>	>	<								yes		..((((((((((.....))))))))))..............	-20,2					"contain REPt333 repeat region; invades 7bp at 3' of ytfE gene"											
+625		CAACGGCTCCTGAATCAGGAGCCGTCTTATTACTGCA	4439822	4439858	37	Cha625	-	ytfK 	ytfL 	>	<	<										..((((((((((...))))))))))............	-18,1																
+626		TGCGCCTCTCCACACGGAGAGGCGTTTTTATTGCTGCG	4454568	4454605	38	Cha626	-	yjfF	fbp 	>	<	<										.((((((((((....)))))))))).............	-19,8					invades 11bp at 3' of yjfF gene											
+627		AAAAGTCTGGCTCCCTATAATGAGCCAGACTTTTTACCGCTGTA	4470928	4470971	44	Cha627	-	ridA 	pyrI 	<	<	<										(((((((((((((........)))))))))))))..........	-19,7																
+628		ATAAAGATGCCGGGAAATACAAACCATCCCGGCATCACATTATTTTATGCAGTG	4477242	4477295	54	Cha628	-	yigL	argI 	>	<	<										.....((((((((((...........))))))))))..................	-18,9					invades 10bp at 3' of yigL											
+629		AAGGCCGGAGCATGCTCCGGCCTTTTTTATCTCTTA	4480924	4480959	36	Cha629	-	yigN	valS 	>	<	<	yes	Cha630						yes		((((((((((....))))))))))............	-18,3																
+630		AAAAGGCCGGAGCATGCTCCGGCCTTCGTTTTCATCAC	4480934	4480971	38	Cha630	+	yjgN 	valS 	>	>	<	yes	Cha629						yes		..((((((((((....))))))))))............	-18,9					contain REPt341 repeat region											
+631		ATAAAGGGAGCGAAAGCTCCCTTTATTATTGTTAGC	4488413	4488448	36	Cha631	+	lptG 	yjgR 	>	>	<									yes	(((((((((((....)))))))))))..........	-17,1					near REP343 repeat region											
+632		AAATAGACCTCAACTGAGGTCTTTTTTTATGCCTGA	4496499	4496534	36	Cha632	+	leuX 	intB 	>	>	>										....(((((((....)))))))..............	-10,4					near cryptic phage PR-Y											
+633		AAAAACTATACGCCTCTTGATTTAATTCAGGAGGCCTTTTATGTATGATCA	4506404	4506454	51	Cha633	+	yjhC	ythA	>	>	>										......((((((((((((((......))))))))).......)))))....	-15,7					"invades 2bp at 3' of yjhC gene; invades 7bp at 5' of ythA gene"											
+634		AACAACTGCCCCATGTAGATATGGGGCAGGATTTTATTGATTAGCG	4519285	4519330	46	Cha634	-	insB-7 	yjhU 	>	<	<	yes	Cha635								.....((((((((((....)))))))))).................	-17,8					overlaps with Cha635											
+635		AAATCCTGCCCCATATCTACATGGGGCAGTTGTTCATTCTTTTA	4519297	4519340	44	Cha635	+	insB-7 	yjhU	>	>	<	yes	Cha634								.....(((((((((......)))))))))...............	-16,6					"overlaps with Cha634; invades 3bp at 3' of yjhU gene"											
+636		GTTAAGGCGACTTTCCGTTTTATTGCGAGTCGCCTTTCCTGATTATAAA	4536084	4536132	49	Cha636	+	yjhR 	nanS	>	>	<									yes	(..(((((((((...(((......))))))))))))..)..........	-15,7					near REPt344 repeat region											
+637		TACTGGTCAATCAAACTGATATTTGGTTGACCAGTTTTCGTTTTTT	4554384	4554429	46	Cha637	+	uxuB 	uxuR 	>	>	>									yes	.((((((((((((((......))))))))))))))...........	-18,8					near REP346 repeat region											
+638		AGAAAGCGCAAGGAACGTTTACCCTTGCGCTTATTATAATAAGTC	4555348	4555392	45	Cha638	-	uxuR 	yjiC 	>	<	<	yes	Cha639								...((((((((((.........)))))))))).............	-16,2																
+639		AATAAGCGCAAGGGTAAACGTTCCTTGCGCTTTCTTAAATTAAGA	4555358	4555402	45	Cha639	+	uxuR 	yjiC 	>	>	<	yes	Cha638								...(((((((((((.......)))))))))))(((((...)))))	-17,6																
+640		GAGCCGCTCCCGATGTGGTGTCGGGAGCGGTATTTTCTATAAA	4576860	4576902	43	Cha640	+	yjiV 	mcrC 	>	>	<										..((((((((((((.....))))))))))))............	-24																
+641		TTATGCCCGATAACATTTTGCTTATCGGGCATTTTCATGGCGAT	4593312	4593355	44	Cha641	-	tsr	lgoT 	>	<	<										..(((((((((((........)))))))))))............	-16					"invades 1bp at 3' of tsr gene; contain REPt349 repeat region "											
+642		AAAGCCAGTCCAGCGGACTGGCTTTTGCGGTTTTAGC	4612318	4612354	37	Cha642	+	ytjA 	yjjU 	>	>	>										(((((((((((...)))))))))))............	-16,9																
+643		AAGCCGGAGCGGGAGACTGCTCCGGCTTTTTAGTATCTAT	4621634	4621673	40	Cha643	+	deoD 	yjjJ 	>	>	>										((((((((((((....))))))))))))............	-23,3																
+644		AAAAACGGCGCTTTTTAGCGCCGTTTTTATTTTTCAAC	4639532	4639569	38	Cha644	-	creD 	arcA 	>	<	<										((((((((((((....))))))))))))..........	-18,3																

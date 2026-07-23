@@ -1,0 +1,1554 @@
+>Nur1
+GCAAUGAUUCAUCCUGCGGGAUGAAUCAUGUCUUUUACUGAU
+...(((((((((((....)))))))))))............. (-16.70)
+>Nur10
+AAAAAGCCGGCCCGACGGCCGGCUUUUUUUUGAUAAUC
+((((((((((((....)))))))))))).......... (-19.90)
+>Nur100
+UAUUUGCCCGUCCGUCACUGGACGGGCUUUUUUUAUUCGCUA
+.....((((((((......))))))))............... (-17.60)
+>Nur101
+AAAAAUCCGCCCCGAAAGGCGGAUUUUUCAUUUUCACC
+(((((((((((......))))))))))).......... (-14.70)
+>Nur102
+AAAAAUCCGCCUUUCGGGGCGGAUUUUUUUUGCCUGAA
+((((((((((((....)))))))))))).......... (-15.80)
+>Nur103
+CGAAGCCCGAUAGACACUAUCGGGCUUCUCUUACGGCAU
+.((((((((((((...))))))))))))........... (-20.70)
+>Nur104
+AUUAAGCGCUCUGUAUGGUGCGGAGCGCUUAUUUAACUCUCCA
+..(((((((((((((...)))))))))))))............ (-19.40)
+>Nur105
+AAUAACCAUGAUCGAUCGAUAAAAAACUCCGAUCGAUCGUGGUUAUAUAUUACCCUA
+.(((((((((((((((((...........)))))))))))))))))........... (-25.70)
+>Nur106
+CGACGGACAAGUGGUUAACUUGUCCGUCUUUUUUUAUCCAU
+.(((((((((((.....)))))))))))............. (-19.40)
+>Nur107
+AAAAUGCCAGCCCGAUCGGCUGGCAUUUUUAUUUAACGC
+((((((((((((.....)))))))))))).......... (-18.50)
+>Nur108
+AAAAUGCCAGCCGAUCGGGCUGGCAUUUUGCCUCCUGGA
+((((((((((((.....)))))))))))).((....)). (-21.50)
+>Nur109
+ACAAACCGGGCCUUAGCGCCCGGUUUUUUUACGCCGGC
+..(((((((((......)))))))))............ (-15.50)
+>Nur11
+AAAAAGCGGCUUUACAGCCGCUUUUUUUAUGCAUGG
+(((((((((((....))))))))))).......... (-14.40)
+>Nur110
+AAAAGGUCGGUUUAACCGGCUUUUUUGCGUCCAUU
+(((((((((((...))))))))))).......... (-11.00)
+>Nur111
+AAAAAGGCGACUAUAAGUCGCCUUUAUUUUUGCGUCG
+..((((((((((...))))))))))............ (-14.30)
+>Nur112
+AGCAACAGUGCCGGGGUAACCCGGUGCUGUUGUCCGUUUUAGCA
+.((((((((((((((....))))))))))))))........... (-26.00)
+>Nur113
+UAAAAAGCGCCUUCGGGCGCUUUUUUUAUGCCAGUU
+.((((((((((....))))))))))........... (-14.50)
+>Nur114
+UAAACGGCUACCCAUGACGGUAGCCGUUUUGCUGUCUGGA
+.(((((((((((......)))))))))))........... (-17.70)
+>Nur115
+AAAAGGCUUCAUAUCAGUGGGGCCUUUUUAAUGACUUU
+((((((((((((....)))))))))))).......... (-13.60)
+>Nur116
+AAAAAGGCCCCACUGAUAUGAAGCCUUUUUUGUACGCUUU
+((((((((..((......))..)))))))).......... ( -7.70)
+>Nur117
+AAAAAAGCACCGUCCAGGGUGCUUUUUUCAUUUAUACG
+(((((((((((......))))))))))).......... (-14.20)
+>Nur118
+CUGGGGCGGCGAAAGCCGCCUUUUUCUUUAUCUG
+..((((((((....))))))))............ (-15.10)
+>Nur119
+AAAAAGCCUGCACAUUGCAGGCUUUUUCAUUCUGCUU
+((((((((((((...)))))))))))).......... (-15.80)
+>Nur12
+GACGGGCCCGGAUUUCCGGGCCCGAAUGGCGCUUCUUAUUUAUU
+..(((((((((....))))))))).................... (-21.70)
+>Nur120
+AAAAAGCCUGCAAUGUGCAGGCUUUUUUAUCGGUCAC
+((((((((((((...)))))))))))).......... (-15.80)
+>Nur121
+AAAAACAGGACUUCGGUCCUGUUUUUUUAUCUCUCU
+(((((((((((....))))))))))).......... (-13.80)
+>Nur122
+AAGGCCAGCUAUGCUGGCUUUUUUUUCGCCUGA
+(((((((((...)))))))))............ (-12.10)
+>Nur123
+ACAUGCCCGGUAAGCGUUAGCGCUGCCGGGCAUUUUUUUGCCGGA
+..((((((((((.(((....)))))))))))))............ (-22.10)
+>Nur124
+UCAGACAACCAGGGCUUUAUUUCCGGCGCUGGUUGUUUUAUAUUUCUCCA
+..((((((((((.(((........))).))))))))))............ (-19.20)
+>Nur125
+AACCGCUUCAGGUCGUGCGCCUGAGGCGGUUUUUUUAUUUUUG
+(((((((((((((.....)))))))))))))............ (-21.30)
+>Nur126
+CGAAACCUCCGCACUGCGGAGGUUUCUUUUUCUAAAG
+.(((((((((((...)))))))))))........... (-19.30)
+>Nur127
+AGAAACCUCCGCAGUGCGGAGGUUUCGCCUUUAUGGG
+.(((((((((((...))))))))))).((.....)). (-20.40)
+>Nur128
+AAAAAACCCCGCGUCGCGGGGUUUUUUGCUCUGGUCU
+((((((((((((...)))))))))))).......... (-17.20)
+>Nur129
+AAAAAACCCCGCGACGCGGGGUUUUUUAUCAGACGGA
+((((((((((((...)))))))))))).......... (-17.20)
+>Nur13
+CCAGCCGGGAGUAUCCCGGCUUUUUUAUUGCAGAA
+..((((((((...)))))))).............. (-14.40)
+>Nur130
+UUCCAGCCCUGCUUAUGCAGGGCUUUAUUUUUUGCUAC
+....((((((((....)))))))).............. (-16.30)
+>Nur131
+ACAAAGGGGUUGCCUUUCGGUAACCCCUUGUUUAAUCUGGCG
+...(((((((((((....)))))))))))............. (-19.20)
+>Nur132
+ACCCACGGGCUGACAUGAUGUCAGCCCGUUAUGCUUUUGGCGA
+....(((((((((((...)))))))))))...(((...))).. (-20.80)
+>Nur133
+CAUAUGCCCCCGCGCAGGCGGGGGCGUUUGUGUUAUACGU
+((.((((((((((....)))))))))).)).......... (-23.20)
+>Nur134
+CACCGCCGCCGGAUUUCCGGCGGUUUUUUUGUUUAUAA
+....((((((((....)))))))).............. (-16.60)
+>Nur135
+AUUAAGGCUCCGUCAAUGGAGCCUUUUUACUCGCGUCA
+...((((((((......))))))))............. (-13.60)
+>Nur136
+GGCAACGCGAUGUAAAUAUUCCCCCUCCUUUACUUACAUCGCGCUUUUUUUCAUGCCG
+((((.((((((((((.((............)).))))))))))..........)))). (-16.30)
+>Nur137
+AAAGAGCUCGUACAGAAGUACGGGCUUUUUGCUUAUAUAU
+(((((((((((((....))))))))))))).......... (-17.00)
+>Nur138
+AACAGCAUCCCGCCCUGACGGGCAGGGUGCUGUUUUUGCCUGGA
+((((((((((.((((....)))).)))))))))).......... (-23.90)
+>Nur139
+UCAAGCCCGUGCUUAGCGCGGGCUUGUUAUUAUAGGG
+.(((((((((((...)))))))))))........... (-20.10)
+>Nur14
+AAUAAUGACCGUGCAUCCACGGUCAUUGUUAGCUAUGAUG
+(((((((((((((....))))))))))))).......... (-17.30)
+>Nur140
+AAAACGCCCGGUUAAUGCCGGGCGUUUUGCUGUGGAGA
+((((((((((((....)))))))))))).......... (-21.00)
+>Nur141
+AUCAAGGCAGCGAAAGCUGCCUUUUUUAAUUCCGGA
+...((((((((....))))))))............. (-14.10)
+>Nur142
+ACGGAGGCGCGUGAAUCGGCGCCUUUUUUAUUUCCGUU
+((((((((((........))))).........))))). (-14.00)
+>Nur143
+AAACCGGCUGAAAGCGAUGCUAACAGCCGGUUUUUUACUACUGGC
+((((((((((..(((...)))..))))))))))............ (-18.20)
+>Nur144
+CAGCAGCGGUAAGUCAUUACCGCUGCUUUUUUUUGCCUUG
+.(((((((((((....)))))))))))............. (-18.90)
+>Nur145
+AGGCCUGACUCCGGAUAACGGACUCAGGCCUUUUUAUUGCCAC
+((((((((.((((.....)))).))))))))............ (-21.30)
+>Nur147
+ACAGAGCCGGUACGCGAUGUGUGCCGGCUUUUUUGUUUUGUGU
+..(((((((((((((...)))))))))))))............ (-20.70)
+>Nur148
+AUAAAGCCUCUCUUACGAGAGGCUUUAUUUAUUUGAUG
+((((((((((((....)))))))))))).......... (-17.40)
+>Nur149
+AUAAAGCCUCUCGUAAGAGAGGCUUUAUGCUGACAAAC
+((((((((((((....)))))))))))).......... (-18.90)
+>Nur15
+CGUAGGCCGGGUAAGGCGAAGCCGCCACCCGGCUUUUUUUUGGUUCAU
+...(((((((((..((((....)))))))))))))............. (-22.30)
+>Nur150
+AAGCCUCGUGUGGAUUCACCUGCGAGGCUUUUUUUAUUACAC
+((((((((((((....)))..)))))))))............ (-15.60)
+>Nur151
+AACCGUAAACCUUCACGAAAAGGCUUACGGUUUUUUUAUCUCUG
+((((((((.((((......)))).))))))))............ (-12.70)
+>Nur152
+AAAACGCCAGGUUUUUUCAAUCACCUUCGUCGCAAACUGGAAAACCUGGCGUCGUCAUCUAUUCUUAAA
+...((((((((((((((.....................))))))))))))))................. (-18.40)
+>Nur153
+CUGGACCGAAUACAGGAAUCGUAUUCGGUCUCUUUUUAUUUUU
+..(((((((((((.......)))))))))))............ (-15.80)
+>Nur155
+AUAAAUAUCCUCCGGCAUAGCCGGAGGAUAUUUAUUCAUAAAGAA
+((((((((((((((((...)))))))))))))))).......... (-24.50)
+>Nur156
+UAAUGCCCUCCAGUGAGAGGGCUUUUUUAUGGGUAA
+....((((((......)))))).............. (-11.30)
+>Nur157
+CAUGACCGCCAUUACGGCGGUUUUGUUAUUUAUGG
+((.(((((((.....))))))).)).......... (-12.80)
+>Nur158
+UUUAUGGCGACGCUUUUAACAAAACGUCGUCAUCUUUAUUUUAAUA
+...(((((((((.((((...)))))))))))))............. (-11.80)
+>Nur159
+AGCUCGCUGCGCCAGGGGAUAACCCUCCCCUGGCGCAGCCAGUUAUAUUUUAUU
+((((.((((((((((((((......)))))))))))))).)))).......... (-35.70)
+>Nur16
+GUAGGCCGGAUAAGGCGUUCACGCCAUUAUCCGGCUUUUUAAUGGGUGG
+..(((((((((((((((....)))).)))))))))))............ (-23.70)
+>Nur160
+AAACAGGCACAAAAAAUUGUGCCUGUUUUUUUUAACAA
+((((((((((((....)))))))))))).......... (-16.50)
+>Nur161
+AAAAAGCGCGUCAUUCGACGCGCUUUUCAUACUUGCCA
+.(((((((((((....)))))))))))........... (-17.10)
+>Nur162
+GAAAAGCGCGUCGAAUGACGCGCUUUUUUUACGCCUGA
+((((((((((((....)))))))))))).......... (-17.80)
+>Nur163
+AAAAAGCAGCUACAUUUUUCGUAGCUGCUUUUUUUUAACGUCA
+(((((((((((((.......))))))))))))).......... (-17.40)
+>Nur164
+AAAAAGCAGCUACGAAAAAUGUAGCUGCUUUUUUUAUAACAUC
+(((((((((((((.......))))))))))))).......... (-17.40)
+>Nur165
+AAAAAGCGGUGUCGAAAAUCGCUUUUCUUUUCUAUUA
+.(((((((((.......)))))))))........... ( -9.20)
+>Nur166
+UAAAGCCUCGCUAAAAGCGGGGCUUUUUAAUUCAAUA
+.(((((((((((...)))))))))))........... (-16.20)
+>Nur167
+ACUACCGGGGCCAAACGGCCCCGUUUUUUUAUUUCUCU
+.....(((((((....)))))))............... (-15.90)
+>Nur168
+CCCUUCGCCCAUCUGCUACGGAUGGGCGAAAUUUUUAUCUCUU
+...((((((((((((...))))))))))))............. (-19.90)
+>Nur169
+AGAGACGCCGGUUAAGCCGGCGUUUUUUUGGCGCGAA
+.(((((((((((...)))))))))))........... (-17.00)
+>Nur17
+GGUUAGGGGGCCUGUAUAUGGCCCCCUUUUUCACUUUUAUA
+....((((((((.......)))))))).............. (-18.10)
+>Nur172
+ACCAACCGCCUGAUGCACCGUCUGUGCCAGGCGGUUUUUUACAUCUUCU
+...(((((((((..((((.....)))))))))))))............. (-19.80)
+>Nur173
+ACACACGCUCCUUCGGGAGCGUUUUUUUUGCCCGAA
+....(((((((....))))))).............. (-12.20)
+>Nur174
+UAAAAUCCACGUCCCGGCGUGGAUUUUUUGUCUGUAUC
+.(((((((((((....)))))))))))........... (-13.30)
+>Nur175
+GUAAACCGGGGCCAGCGCCGUCUGACUCCGGUUAUUUUUAUCUUUA
+...((((((((.(((......))).))))))))............. (-15.00)
+>Nur176
+UAAAAUCCACGCAAUGGCGUGGAUUUUUCAUUUCAUAA
+.(((((((((((....)))))))))))........... (-15.40)
+>Nur177
+AAACCCGCUGCGGCGGGUUUUUUUGUCUGUAA
+((((((((....))))))))............ (-13.20)
+>Nur178
+AGGCCGGAUAAGAUACUAUCCGGCUUUUUUAUAUCAGG
+.(((((((((......)))))))))............. (-14.60)
+>Nur179
+CUAAACUCCGCUUCGGCGGAGUUUUUUUAUGGCUGU
+..(((((((((....)))))))))............ (-13.90)
+>Nur18
+GAGGAGCCGCCUGAGGGCGGCUUCUUUUUGCGCCUC
+(((((((((((....))))))))))).......... (-19.10)
+>Nur180
+CAGAAGCGCUGGUAAAUCCGGCGCUUUUUUUAUGCCUGG
+.(((((((((((.....)))))))))))........... (-16.90)
+>Nur181
+UAAAAUCCCGCCGCUGGCGGGAUUUUUUUUGCCUGAG
+.(((((((((((...)))))))))))........... (-16.50)
+>Nur182
+AAUAACGGCCUCAAUUGAGGCCGUUUUUUUGUUUUACC
+...(((((((((....)))))))))............. (-15.90)
+>Nur183
+AAAAACGGCCUCAAUUGAGGCCGUUAUUGUCAUGCUAAA
+...(((((((((....))))))))).............. (-16.40)
+>Nur184
+AGACAUGGGACAACUGCGGUUGUCCCAUGGUGUCUUUUUUCA
+...(((((((((((....)))))))))))............. (-20.50)
+>Nur185
+AAGGGCUGACAAUUCGUCAGCCCUUCUUUUAGGUGAG
+((((((((((.....))))))))))............ (-17.20)
+>Nur186
+UUUGACCCCGCCUGGCGGGGUCUUUUUUCGUCACA
+...((((((((...))))))))............. (-16.10)
+>Nur187
+GUUAAGCCGUCAGCAUAACGCUGGCGGCUUAAUGAGUGGCUGG
+((((((((((((((.....)))))))))))))).......... (-23.30)
+>Nur188
+CAAGCGGGCCGCGUAAGCGGCCCUUUUUUAUAUCCCCU
+.....(((((((....)))))))............... (-17.20)
+>Nur189
+AAACGCCACGGUUGUAAAUUACCGUGGCGUAAAAGUCAACUUUGUCUAUUUU
+..((((((((((........))))))))))...((.((....)).))..... (-19.60)
+>Nur19
+AAAGCGCCGCGCAGAAGACAUUAUCAGGUCUCCUGUGCGGCGUUUUGCUUUUUAUU
+((((((((((((((.((((........)))).)))))))))))))).......... (-29.50)
+>Nur190
+UAAUAGGGAGAACAGCCUGUGCAGACAGGCUGUUCUCCCUAUUUUUCCCUUCUC
+.(((((((((((((((((((....)))))))))))))))))))........... (-35.20)
+>Nur191
+CAACGGCCUUUGCUGAGAAGGCAAAGGCCGUUUCUUUUCUUCU
+.(((((((((((((.....)))))))))))))........... (-22.30)
+>Nur192
+AAGAAGGCCUCUAUCCGGAGGCCUUCUUUUUUUCUACU
+((((((((((((....)))))))))))).......... (-19.30)
+>Nur193
+AGAAGGCCUCCGGAUAGAGGCCUUCUUGUGACAAAA
+((((((((((......)))))))))).......... (-17.20)
+>Nur194
+ACGACGCCGGCUUAGAUUAGUCGGCUUUUUUUUGCCUGUA
+.....(((((((......)))))))............... (-12.10)
+>Nur195
+AAAAGCCCGAACAUCCGUUCGGGCUUGUCAAUUUAUAC
+..((((((((((....))))))))))............ (-17.40)
+>Nur196
+GAAAAGCGCCCGGCCGGGCGCUUUGUUCUUAAAAGA
+..(((((((((....)))))))))............ (-16.20)
+>Nur197
+AUCAAUAGCGGGGAUGCCCCGCUAUUGCCGGAUAUUUAUUCAAAUU
+..(((((((((((...)))))))))))..((((....))))..... (-18.40)
+>Nur198
+ACAAAGCCAGUCCUUUCAGGGCUGGCUUUUUCUCUUGAUGU
+..((((((((((((...))))))))))))............ (-18.40)
+>Nur199
+AACAAGGCGCUACCAGGAUAGCGCCUUGUUUAUCAGAUUG
+((((((((((((......)))))))))))).......... (-18.40)
+>Nur2
+CAAAGGGCAAUAUAUUAUUGCCCUUUUGUUUUUGCCC
+.(((((((((((...)))))))))))........... (-13.50)
+>Nur200
+AACAAGGCGCUAUCCUGGUAGCGCCUUGUUUUCAUCUGCU
+(((((((((((((....))))))))))))).......... (-19.70)
+>Nur201
+AAACACCAUUGCAUCUGCAAUGGUGUUUUUGUUUAUAGGA
+((((((((((((....))))))))))))............ (-16.70)
+>Nur202
+CAACCGGCCUUGAUGGCCGGUUUUUUACUGGCGCU
+.((((((((.....))))))))............. (-15.30)
+>Nur203
+GAAAAGAAAAACAAUGGGAUGGCUUAUCGUUUUUCUUCUAUUUAUAGUUU
+...(((((((((.(((((....))))).)))))))))............. (-10.60)
+>Nur204
+UUCUACCGCAUGGCAUAUCCGCCAUGCGGUGUUAUUUACCGACA
+...(((((((((((......)))))))))))............. (-20.70)
+>Nur205
+UUCAGGACGCUUCUGGCGUCCUUUUUUAUUGCCUA
+...((((((((...))))))))............. (-12.10)
+>Nur206
+ACGAUGCGGGCCAUAGGCUCGCAUUUUUUUAUUCUGA
+..((((((((((...))))))))))............ (-15.30)
+>Nur207
+UCAAGCCCGCCGUUUCGGCGGGCUUUUCUUUUUUUAU
+..((((((((((...))))))))))............ (-19.20)
+>Nur208
+CUCCAGGCGGUUUAAUCCGCCUGGUUUCAUUUUUAU
+..((((((((......))))))))............ (-16.80)
+>Nur209
+CAGGCCGCUAACUGUGCGUUAGCGGCUUUUUUUUGCUCGUC
+.(((((((((((.....)))))))))))............. (-17.50)
+>Nur21
+AUAAAUCCUGUCGGUGCUUUGCAUCGGCAGGAUUGUUACUAUGCUUA
+...((((((((((((((...))))))))))))))............. (-21.90)
+>Nur210
+AACAGGGAGUGAGAAAUCACUCCCUUAUUUUUGAUGUU
+...(((((((((....)))))))))............. (-15.60)
+>Nur211
+CGCCGGGCGCAGGUCACUGCGCCCGUUGUUUUACUG
+...(((((((((....)))))))))........... (-20.30)
+>Nur212
+GGAAAGCGACCUGUAAAGGUCGCUUUUUUACCGCCAUC
+.(((((((((((....)))))))))))........... (-17.10)
+>Nur213
+AAAAAGCGACCUUUACAGGUCGCUUUCCCCUUUCACAG
+..((((((((((....))))))))))............ (-14.40)
+>Nur214
+AAAAAAGCGCCCUUCCGGCGCUUUUUUUAUUUAAUCG
+(((((((((((.....))))))))))).......... (-14.10)
+>Nur215
+AAAAUGGCGCACAUCGUGCGCCAUUUUUUUUACCCAU
+((((((((((((...)))))))))))).......... (-16.90)
+>Nur216
+AAAAUGGCGCACGAUGUGCGCCAUUUUAUAUCGUGCG
+((((((((((((...)))))))))))).......... (-17.50)
+>Nur217
+AAAAUGGCGCACAUCGUGCGCCAUUUUUUUGUCCGUC
+((((((((((((...)))))))))))).......... (-16.90)
+>Nur218
+AAUUGCCGGAUGGCGACGUUAACGCCGCCAUCCGGUAUUACACUACUUCU
+...((((((((((((.((....)).))))))))))))............. (-24.90)
+>Nur219
+UAAAAAGGCCGCAUUGCGGCCUUUUUUCUUUCAAGUA
+.(((((((((((...)))))))))))........... (-16.10)
+>Nur22
+AAAGGCCUCGCACCCUGCGAGGCCUUUUAUUAGUGAGUG
+((((((((((((...))))))))))))............ (-20.00)
+>Nur220
+AAAAAGCCUCCUGAUGGAGGCUUUUUUUGUAUCUGA
+(((((((((((....))))))))))).......... (-16.30)
+>Nur221
+AAAAGAGGGAGCCUGGCUCCCUCUCUUUUAUUUACUG
+...(((((((((...)))))))))............. (-15.90)
+>Nur222
+UUAUACGGCGGCAAUGCCGCCGUUUUAUUUAGUUUUG
+....((((((((...)))))))).............. (-15.00)
+>Nur223
+UUGUACCGGGUUACGUUACGUAACCCGGUUAUUCCGUGGUGAC
+....((((((((((.....)))))))))).............. (-16.90)
+>Nur224
+AAAACGCCGGUACUGGAGACCGGCGUUUUUAGUGACAGA
+(((((((((((.......))))))))))).......... (-16.00)
+>Nur225
+AAAAACGCCGGUCUCCAGUACCGGCGUUUUGUUUUUUUCUU
+.(((((((((((.......)))))))))))........... (-16.50)
+>Nur226
+GAGUUUGCGGCGCAAGAAUGCGCCGCAUUUUUUGCCGUUUAU
+.....(((((((((....)))))))))............... (-17.50)
+>Nur227
+GGAAACCGGCCUGCGAGCCGGUUUUUUUGUGCCUGC
+.(((((((((......)))))))))........... (-13.50)
+>Nur228
+UAAGACCGCCGGUCUUGUCGACAGCACAAUCGUUGAGGUGGACAGGAUCGGCGGUUUUCUUUAUGACUG
+.((((((((((((((((((.((..(((....).))..)).))))))))))))))))))........... (-35.20)
+>Nur23
+AAAAGGCCUCGCAGGGUGCGAGGCCUUUACAUAUCUGCC
+.((((((((((((...))))))))))))........... (-20.90)
+>Nur230
+CAAAGCCUGCGUUAUGCAGGCUUUGUGCUAACUGA
+((((((((((.....)))))))))).......... (-16.70)
+>Nur231
+AUAAAUCCGCCCGUUCAUAUGUCGGGCGGAUUUUAAUAAACCUGG
+..(((((((((((.........)))))))))))............ (-18.60)
+>Nur232
+AUAAAGGCUACGACAGGUAGCCUUUAUUAUUCAAAAU
+(((((((((((.....))))))))))).......... (-14.90)
+>Nur233
+AGAAGCCGCAUCGCGCGUCGCCAGCGUGAUGCGGUUUUUGCGUAUUGAA
+((((((((((((((((.......)))))))))))))))).......... (-26.80)
+>Nur234
+GAACAGGGGAGGAGUAACCCCUCCCUUGUUUAUACCCUUCA
+((((((((((((.......)))))))))))).......... (-19.30)
+>Nur235
+AACAAGGGAGGGGUUACUCCUCCCCUGUUCGUUAAUAAU
+((((.((((((((...)))))))).)))).......... (-14.70)
+>Nur236
+UAAAAGCUCGCUAUGAAUAGCGGGCUUUUUUUCUGCCGUU
+.((((((((((((....))))))))))))........... (-15.50)
+>Nur237
+AGUAAGCCGGCGAUGCCGCCGGCUUUUUAUCCCAUUUU
+...(((((((((....)))))))))............. (-17.10)
+>Nur238
+GUUAAUGAAGGCCCGUUUAGACGGGCCUUCAUUGCCUGUAGCGAAA
+..((((((((((((((....))))))))))))))............ (-23.20)
+>Nur239
+UAAAACGGGGACUUAACGUCCCCGCUUUUAUUAUUAGUA
+((((((((((((.....))))))).)))))......... (-15.10)
+>Nur24
+AAAAGGCGCCGCUUCCCCCGGCGCCUUUUAAAUUGCUAU
+(((((((((((.......))))))))))).......... (-17.90)
+>Nur240
+AGAAAGCCUCGCGAUGCAUCGCGAGGCUUUUUUGUCGGUCAG
+.(((((((((((((....)))))))))))))........... (-21.70)
+>Nur241
+AAAAAGCCUCGCGAUGCAUCGCGAGGCUUUCUUUUUUUAUUG
+..((((((((((((....))))))))))))............ (-20.40)
+>Nur242
+AGUUAGCCCCUCAUUCGCUCAGGCUGAGGGGCUUUUUUUAUCCGAAG
+....(((((((((.((.....)).))))))))).............. (-18.20)
+>Nur243
+GAUAACCAGCCUUGCGGCUGGUUUUUUUAUGCUCAA
+...((((((((....))))))))............. (-13.10)
+>Nur244
+AAAAAGGCAGCCAUUCGGCUGCCUUUUUUAAUGGCGCU
+((((((((((((....)))))))))))).......... (-18.80)
+>Nur245
+AUAAAAAGGUCCGCUUGUCGGGCCUUUUUUAUCAGGCAUAU
+..(((((((((((.....)))))))))))............ (-13.50)
+>Nur246
+GAACAUCUCCAGGCGGUCGUUCGACCGCCUGAGUUUUAUAUUUUUGUC
+.........(((((((((....)))))))))................. (-18.60)
+>Nur247
+AAAAAGCCGACCUGGCGGUCGGCUUUGUAUCAGCAUUU
+..((((((((((....))))))))))............ (-17.30)
+>Nur248
+ACAAAGCCGACCGCCAGGUCGGCUUUUUUAUGCCCCUU
+..((((((((((....))))))))))............ (-17.70)
+>Nur249
+UCUGCCCGCGCCAUCCACCCCGGCGCGGGCAUUUUUUUAGU
+..((((((((((.........)))))))))).......... (-22.40)
+>Nur25
+AAAGGCGCCGGGGGAAGCGGCGCCUUUUGGCUUUUUCGU
+((((((((((.......))))))))))............ (-17.90)
+>Nur250
+GGAGGGCGCGCUCGCGCCCUUUUUUUUACG
+.((((((((....))))))))......... (-15.30)
+>Nur251
+AAAAAUACCGGCGUGAUGCCGGUAUUUUUAUAGUGAAAU
+((((((((((((.....)))))))))))).......... (-16.60)
+>Nur252
+AAAAAACAGGGCAUAAGCCCUGUUUUUUUUCGGGAGGA
+((((((((((((....)))))))))))).......... (-16.40)
+>Nur253
+AAAAAGCGUGGGGUUCUUCCCCACGCUUUGUCGUAUUCAUC
+..(((((((((((.....)))))))))))............ (-20.40)
+>Nur254
+ACAAAGCGUGGGGAAGAACCCCACGCUUUUUUAUUUUGUGA
+..(((((((((((.....)))))))))))............ (-19.40)
+>Nur255
+GGGAAGCAGACGUUCAGUGACGUCUGCUUUCUGCAUUUAUAU
+((((((((((((((....)))))))))))))).......... (-20.60)
+>Nur256
+AGUAACAGGGAGAGUAAAACCUCCCUGUAUUUUUUGAUUUAAUG
+....((((((((........))))))))................ (-14.00)
+>Nur257
+AGUAAGAUCAUUUCCCAAGGAAGUGAUCUUACUCUAUAUGAUU
+(((((((((((((((...))))))))))))))).......... (-19.40)
+>Nur258
+UAAAACCGUCAAUCUAAUUUGGCGGUUUUACUUUCGUUCG
+((((((((((((......)))))))))))).......... (-14.70)
+>Nur259
+AAACGUCUCCCAGCAAUGGGAGACUUUUGAUAUUGUCA
+....((((((((....)))))))).............. (-14.80)
+>Nur26
+GAGGCCAUGCUAUUGAUUAGCAUGGCCUUUUUCUUUUCCUG
+((((((((((((.....))))))))))))............ (-20.60)
+>Nur260
+UAAAACCGGAGGCAGUGCCUCCGGUUUUUUGUUUGUCAU
+.((((((((((((...))))))))))))........... (-19.70)
+>Nur261
+AAAAAACCGGAGGCACUGCCUCCGGUUUUACUAUUGCCGAU
+..((((((((((((...))))))))))))............ (-20.20)
+>Nur262
+ACUAACCGACGUUUUAAUACGCGUCGGUUAUUUUUUUGCUUC
+..((((((((((........))))))))))............ (-14.50)
+>Nur263
+AAAAAACCGGGCGUUGCCCGGUUUUUUAUGCUUAUUG
+((((((((((((...)))))))))))).......... (-17.20)
+>Nur264
+AAAAAACCGGGCAACGCCCGGUUUUUUAUGAGAAAUU
+((((((((((((...)))))))))))).......... (-15.80)
+>Nur265
+UAAGCCCGGUUUAAUACCGGGCUUUUUUUUAUCUCUA
+.(((((((((.....)))))))))............. (-16.10)
+>Nur267
+UUGGCCUGCGUAAUCUCCCUUACGCAGGCUUAUUUUUUGCGUAU
+..(((((((((((......))))))))))).............. (-18.10)
+>Nur268
+AUAUACGCACUCUUUCUAUAAAGAGUGCGUACCGCAUAAAUUUAAUUAUAAG
+...((((((((((((....))))))))))))..................... (-16.50)
+>Nur269
+CGCAGGCCCAUAUCAUUGAUAUCAAUGAUAUGGGCUUUUUUAUUUGUUGU
+...(((((((((((((((....)))))))))))))))............. (-22.90)
+>Nur27
+AACAGGCCAUGUUCCCACAGGAGCAUGGCUUUUUGUUUAUGCAG
+...((((((((((((....))))))))))))..(((....))). (-19.40)
+>Nur270
+AACAAGCCGGAGCAUGCUCCGGCUUUUUUAACCGCUUA
+...(((((((((....)))))))))............. (-15.50)
+>Nur271
+CUCAGGGCGCUGCUUCGGCAGCGUCUUUUCUUUAUGAAUU
+...((((((((((....))))))))))............. (-16.50)
+>Nur272
+AGAGAGGCGUUAUGAUAGCGCCUCUUUUUUUGCUGUG
+.(((((((((((...)))))))))))........... (-15.70)
+>Nur273
+UAACCCUCUCAUUCGAGAGGGUUUUUUGUUUUUUCU
+.(((((((((....)))))))))............. (-14.60)
+>Nur274
+AAAAAGGCAGAGCGCGCUCUGCCUUUUUUAUUGCCUGA
+((((((((((((....)))))))))))).......... (-16.20)
+>Nur275
+AAAAAGGCAGAGCGCGCUCUGCCUUUUUUAGCGUGUUU
+((((((((((((....)))))))))))).......... (-16.20)
+>Nur276
+AAAAAGCACUGCUUCGGCAGUGCUUUUGCUUAUUAUCC
+.(((((((((((....)))))))))))........... (-17.00)
+>Nur277
+AAAAAACCCCGCCGGGGCGGGGUUUUUCUUCAACUUCC
+.(((((((((((....)))))))))))........... (-17.10)
+>Nur278
+AAAAACCCCGCCCCGGCGGGGUUUUUUAUGCGUUUA
+(((((((((((....))))))))))).......... (-16.50)
+>Nur279
+AAAAGCCAGCCUGCCAGGGCUGGUUUUUUUAUAUAUCC
+((((((((((((....)))))))))))).......... (-17.00)
+>Nur28
+AUACAGCGCCUGCCAUGAUGACAGGCGCUUUUUACUAUAAAGU
+....((((((((.((...)).)))))))).............. (-14.60)
+>Nur280
+AAAGGGCCUGCGGGCCCUUUUUUCAUGCCUUA
+((((((((....))))))))............ (-14.00)
+>Nur281
+CGAGGGCCGGAUAUCCGGCCCUUUUUCUUUGCCGUU
+.(((((((((....)))))))))............. (-18.40)
+>Nur282
+AAAAAGAGCCGCUGGCGAUGAAAAAACGCUCAGUGGCUCUUUUUUUGUGCCCAU
+(((((((((((((((((.........))).)))))))))))))).......... (-24.60)
+>Nur283
+UAAAAGAAGGCAUACCAAUGCCUUCUUUUUUUCAUCGCCA
+.((((((((((((....))))))))))))........... (-15.00)
+>Nur284
+UCACACCGCCAGCCUCGCUGGCGGUGCUGUUUUGUAACC
+.((((((((((((...)))))))))).)).......... (-20.10)
+>Nur285
+UAUUGCCGGAUGGCGCUGAUGCUCAUCCGGCAUUUUGGAUUAAUG
+...((((((((((.((....))))))))))))............. (-20.10)
+>Nur286
+AUCACGGUGCAAAAUAGAUGUUUUGCACCUUUUUGGUGCAUAAG
+.....((((((((((....))))))))))............... (-13.30)
+>Nur287
+GAUGGCGUUGAAUAUUUUUUCAGCGCCAUUUUUAUUUACGCG
+((((((((((((......))))))))))))............ (-17.50)
+>Nur288
+AAAAGGGCAGGGCCGUAGGCUCUGCCCUUUUGCUUUUCACC
+((((((((((((((...)))))))))))))).......... (-24.10)
+>Nur289
+AAACAGGUCGCUAAUGCGACCUGUUUUUUCAUUCAGGG
+(((((((((((....)))))))))))............ (-18.00)
+>Nur29
+UACAGGGCCUAUUCUUAAUGGAUAAGCCCUUUUUAAUAAAAAG
+...(((((.(((((.....))))).)))))............. (-12.60)
+>Nur290
+ACGACGCCUCCGUCAUCAUCUGGCGGAGGCGUUUUCUUUUUUUGU
+..(((((((((((((.....)))))))))))))............ (-23.60)
+>Nur291
+AAAAAGGUGAGCGCAAUGCUCACCUUUUUGAUCCGUUUC
+((((((((((((.....)))))))))))).......... (-17.20)
+>Nur292
+AAAAAGGUGAGCAUUGCGCUCACCUUUUUAUUUACUGCC
+((((((((((((.....)))))))))))).......... (-17.20)
+>Nur293
+AAAAAGGCCGCAAGGCCUUUUAUUUUGGCAUU
+.((((((((....))))))))........... (-12.00)
+>Nur294
+CAAACAGGAGCCCCAUGGCUCCUGUUUUUCUUUGCAUU
+.(((((((((((....)))))))))))........... (-18.00)
+>Nur295
+UCAAACCGCGUGCCUCACGCGGUUUUUUUCAUUGCCU
+..((((((((((...))))))))))............ (-14.50)
+>Nur296
+AAAAACCGGGGAUAGCUCCCCGGUUUCUACAUUAAACG
+..((((((((((....))))))))))............ (-16.90)
+>Nur297
+AGAAACCGGGGAGCUAUCCCCGGUUUUUUUAUGCCACU
+.(((((((((((....)))))))))))........... (-19.10)
+>Nur298
+AAUAAACGGCAGGGCAGACGCCUGCCGUUUAUUCUUUGUUAGU
+(((((((((((((.......))))))))))))).......... (-19.70)
+>Nur299
+AAUAAACGGCAGGCGUCUGCCCUGCCGUUUAUUCUGUUUCAGC
+((((((((((((((....).))))))))))))).......... (-19.00)
+>Nur3
+GAAAGGGUUUCUGUAAAGAAACCUUUUUUUAUCUUGCG
+((((((((((((....)))))))))))).......... (-13.10)
+>Nur301
+GUAACCCCCGCCUGUCGGGGGUUUUUUAUCAUUGA
+..((((((((.....))))))))............ (-13.50)
+>Nur302
+AAAAAGCACCUUUUUGGGUGCUUUUUUGUGGCCUGC
+(((((((((((....))))))))))).......... (-13.70)
+>Nur303
+AAAAAUGGCGCCCAAAGGCGCCAUUCUUCACUGCGCCA
+...(((((((((....)))))))))............. (-15.50)
+>Nur304
+AGAAUGGCGCCUUUGGGCGCCAUUUUUUUUGCCUGU
+.((((((((((....))))))))))........... (-17.70)
+>Nur305
+AACAGGGCUGGAGUAAUCCGGCCCUUUUUUCUGAUAAG
+...(((((((((....)))))))))............. (-17.00)
+>Nur306
+AAUGCCGCACCGUGUUGCGGCAUUUUUAUUGUCGGA
+(((((((((......)))))))))............ (-13.10)
+>Nur307
+AAAAGCCGACUUUAAGAGUCGGCUUUUUUUUGAAUAA
+((((((((((((...)))))))))))).......... (-15.60)
+>Nur308
+UAACCCUCUGUUUUUGCAGAGGGUUUUUAUUUAUGUGC
+.((((((((((....))))))))))............. (-16.20)
+>Nur309
+CAAAACCGGGCGGGUGUUCCCUGCCCGGUUUUGAGGCGAAUGA
+((((((((((((((.....)))))))))))))).......... (-25.90)
+>Nur310
+CAAAACCGGGCAGGGAACACCCGCCCGGUUUUGUCUAACUUAC
+(((((((((((.(((....)))))))))))))).......... (-24.00)
+>Nur311
+AACAUACCACUCCCCGCGGGGAGUGGUAUUUUCCGCGCACUU
+...(((((((((((....)))))))))))............. (-19.80)
+>Nur312
+AAAAAACGGCUCCUGGUGUAGGGGCCGUUUUCCUGUUUUUAAC
+..(((((((((((((...)))))))))))))............ (-18.30)
+>Nur313
+AAAAAACCGCUCAAUUGAGCGGUUUUUUUGUGCUGGUC
+((((((((((((....)))))))))))).......... (-15.80)
+>Nur314
+AGAAAGCCGCCCAACAGGGCGGCCUCCUGGCUUACCUG
+.....(((((((....)))))))............... (-16.00)
+>Nur315
+UAACGGGCUGCCCUACGGCGGCCCGUUU
+.(((((((((((....))))))))))). (-21.20)
+>Nur316
+GUGACGCCGCCGGAAGUCAUUAUCCGGCGGCGUUGCCGUUUGAACUUCUC
+((((((((((((((........)))))))))))))).............. (-27.60)
+>Nur317
+UAAAAGCGAAAAGAUAUUAAAUUUUUCGCUUUUAUUUUGUGAAG
+(((((((((((((........))))))))))))).......... (-12.00)
+>Nur318
+AAAGGGAAGUGGCUUGCCACUUCCCUUUUUUCACGCAGCA
+((((((((((((....))))))))))))............ (-18.60)
+>Nur319
+AUUAAGCCCCUAUUCACGAGGGGCUUUUUUGUAGACGGC
+...((((((((.......))))))))............. (-12.90)
+>Nur32
+AAAAGCCGGAGGGGUUAUCUUUUUCCGGCUUUUUAUUAUCAAU
+((((((((((((((.....)))))))))))))).......... (-15.90)
+>Nur320
+UUGAUGGCUCUUCUGCAUGAGGCGGAAGAGCCAUUUUCAAACCAGUUUUUUUACCAG
+..((((((((((((((.....))))))))))))))...................... (-23.70)
+>Nur321
+UGAUCGUUCACGCUGCCGUCUUUUUAGCGGCAGCGUGAAUUAUUUCCUGGAUAAA
+.(((.(((((((((((((.((....))))))))))))))).)))........... (-25.60)
+>Nur322
+AUAAUGCCGGGUUCGUUAACCCGGCAUUUUUUUAUCUUCC
+..(((((((((((....)))))))))))............ (-17.30)
+>Nur323
+AACAAGCGGAAGAGGCCGGGCCUUUUCCGCUUUUGUUUUAUUUGG
+...(((((((((((((...)))))))))))))............. (-20.80)
+>Nur324
+UAAAACGGGCCCUGACGGGCUCGUUUUUGUUUAAAAAC
+.(((((((((((....)))))))))))........... (-16.70)
+>Nur325
+AAAACGGCAGCCUUCCGGCUGCCGUUUUUUUAUUCGAU
+((((((((((((....)))))))))))).......... (-20.30)
+>Nur327
+AAGAAGGCCUCCCCCACCGGGAGGCCUUUUUUAUUGAUAAC
+(((((((((((((.....))))))))))))).......... (-21.90)
+>Nur328
+CUAAAAGCCAGCUUUGCUGGCUUUUUUCGUUUAAGGA
+..((((((((((...))))))))))............ (-13.70)
+>Nur329
+AAGAAGGGGCUGGCAUUACGCUGGCCCCUUUUUUAUGGGGUUG
+((((((((((((((.....)))))))))))))).......... (-21.80)
+>Nur33
+AGAAACCCCAGUCACAUAGUUAUCUAUGUGACUGGGGUUUUCCUCCCUUACC
+.((((((((((((((((((....))))))))))))))))))........... (-31.10)
+>Nur330
+AAAAAGGGGCCAGCGUAAUGCCAGCCCCUUCUUUUCUACAAGC
+...(((((((..((.....))..)))))))............. (-14.60)
+>Nur331
+UGACGCCGGGCUCCGUUCCUCGAUGGGGCCCGGUUGUUUUAUUCACAC
+.((((((((((((((((....)))))))))))).)))).......... (-24.80)
+>Nur332
+ACAAUGGCGAACUCCGGUUCGCCUUUUUUAUCGCCGUC
+.....(((((((....)))))))............... (-13.10)
+>Nur333
+UCUGAUGGCCGAUGUAAAGUCGGCCAUUUUUUUAGCUUAAA
+...((((((((((.....))))))))))............. (-15.90)
+>Nur334
+GCGUCGCGACUGGCAUUGCCAGUCGCGCUUUUAGUCGGUUU
+..(.((((((((((...)))))))))))............. (-19.30)
+>Nur335
+AAAAAGGGAUCCGCAGAUCCCUUUUAUCAGAUAGUU
+.((((((((((....))))))))))........... (-13.20)
+>Nur336
+AUUAACCCCGGUUUAUGACCGGGGGUUUUUUAUUGCUUAA
+.....((((((((...))))))))................ (-14.80)
+>Nur337
+AAGGGCUGCAUUUAUGCGGCCCUUUUGGCAUUUCUC
+((((((((((....))))))))))............ (-16.10)
+>Nur338
+ACAUAGCUUACUUUUAGAACUAUCUGAAAGUAAGCUAUUUCUGUAUAAUU
+..((((((((((((((((....))))))))))))))))............ (-19.90)
+>Nur339
+AGAAAUAGCUUACUUUCAGAUAGUUCUAAAAGUAAGCUAUGUUUUUAUCAGCGU
+....((((((((((((.(((....))).)))))))))))).............. (-17.10)
+>Nur34
+AGAGCGCCCGGCAAUGCCGGGCGCUGUUUUAUUGGUUAC
+..((((((((((...)))))))))).............. (-22.30)
+>Nur340
+AUACAGCAGCACCUCGCUGCUGCUUUUUUUAUUUGUGA
+...(((((((.....)))))))................ (-12.10)
+>Nur341
+AAAAGGCCAGUCGACAGACUGGCCUUUUUUUUACCGUU
+((((((((((((....)))))))))))).......... (-19.90)
+>Nur342
+AAAAGGCCAGUCUGUCGACUGGCCUUUUUUUGACAAGG
+((((((((((((....)))))))))))).......... (-19.00)
+>Nur343
+AAAAAUCCGGCAGGCAGCCGGAUUUUAAAUUGGUUAU
+.((((((((((.....))))))))))........... (-14.90)
+>Nur344
+AAAAUCCGGCUGCCUGCCGGAUUUUUCAUAACAGC
+((((((((((.....)))))))))).......... (-14.60)
+>Nur345
+UAAAAACCCGCUUCGGCGGGUUUUUUUGUAUCUGUU
+.((((((((((....))))))))))........... (-14.50)
+>Nur346
+CAGAACCGGUUCCGUAAGGAACCGGUUCUUCUCUGGGUGU
+.((((((((((((....))))))))))))........... (-22.20)
+>Nur347
+AGGGGUGAGGAAUAACCUCACCUUUUUUUAUUCUGAG
+.(((((((((.....)))))))))............. (-13.60)
+>Nur348
+CAUAACCGACGUCAUUGCGCGUCGGUUUUUUUUACCCUUC
+...(((((((((......)))))))))............. (-13.00)
+>Nur349
+AUAAAGCCCUGUCCUCGUACAGGGUUUUUUUAUGAUCUCA
+..((((((((((......))))))))))............ (-12.50)
+>Nur35
+AAAUACCCGCCGGAAACCCAGGCGGGUAUUUUUAUGAUGCA
+(((((((((((((....)).))))))))))).......... (-19.50)
+>Nur350
+AAAUAGCCGGGAGUUAUAUCCCGGCUAUCUUUUACUUUAG
+..((((((((((......))))))))))............ (-18.60)
+>Nur351
+AGAUAGCCGGGAUAUAACUCCCGGCUAUUUUAUAUAAGAA
+.(((((((((((......)))))))))))........... (-19.00)
+>Nur352
+GAGAAGCCGUCCACGGAGGGGAUCGGACGGCUUUUAUAUCUGACUG
+.(((((((((((............)))))))))))........... (-17.30)
+>Nur353
+UUUACGAAGGGAGUACCGCUCCCUUCUUUUUUUGUUUCCUG
+.....(((((((((...)))))))))............... (-14.50)
+>Nur354
+AGAUGCCGGAUGGCGGCUAAUGCCCCAUCCGGCAAUUUACAUCUUAU
+...((((((((((.(((....)))))))))))))............. (-26.40)
+>Nur355
+GAAAUGGCUUCCCUUGGGAAGCCAUUUUUUUAUCGUUA
+((((((((((((....)))))))))))).......... (-16.70)
+>Nur356
+UAAAACGGGUCGCUUCGGCGACCCGUUUUUUAUUCUCCCU
+.((((((((((((....))))))))))))........... (-20.60)
+>Nur357
+AAAAACGGGUCGCCGAAGCGACCCGUUUUAUGCCGUAUUA
+.((((((((((((....))))))))))))........... (-20.20)
+>Nur358
+UCAAACCCUUCCUCGUCGGGCCUAACGACGCGGGAGGGUUUUUUUAUAUUGAC
+..((((((((((.(((((.......))))).))))))))))............ (-24.80)
+>Nur359
+CAGAGCCUUUUCGCGUUGAGGCUAAUCGCGGAAAGGCUUUUUACGUUCUGU
+.(((((((((((((((((....))).))))))))))))))........... (-20.90)
+>Nur36
+AAAUACCCGCCUGGGUUUCCGGCGGGUAUUUUUAUUCCUGG
+(((((((((((.((....))))))))))))).......... (-19.50)
+>Nur360
+UGUGGGUCGAUUUAAUUAUUUAAAUCGACCCUUUUAUAUUUUAU
+...((((((((((((....))))))))))))............. (-17.90)
+>Nur361
+AUCAAGGCCAGCGCCCUGCUGGCCUUUAUCAUUGCUGAU
+...(((((((((.....)))))))))............. (-16.50)
+>Nur362
+CACGCUUCCUCCUGCCACAGGAGGAAGCGUUUUUCUUGCAGUC
+.(((((((((((((...)))))))))))))............. (-23.40)
+>Nur363
+AUAAUGCCCCGGUCGGAAGGCCGGGGCUAUUUUUGGAAGACCU
+.....(((((((((....)))))))))................ (-20.90)
+>Nur364
+ACAAUGGCGCAGAUCGUAUCUGCGCCUUUUUAUUCUGUUUUU
+.....(((((((((...)))))))))................ (-15.50)
+>Nur365
+AAAUACGCGUUGGUUUUAUACCAGCGCGUUAUCAUUUAGUUUG
+....((((((((((.....)))))))))).............. (-16.30)
+>Nur366
+CACCCGAAUCACUUACCUUAGUAAGUGAUUCGGGAUUAAUCAGCGACAUCUUUGCUUUUUAU
+..((((((((((((((....))))))))))))))..(((..(((((.....)))))..))). (-26.60)
+>Nur367
+UGUAGGCCGGGUAAGGCGAAGUCGCCACCCGGCUUUUUUAUUGCCUAA
+...(((((((((..((((....)))))))))))))............. (-22.30)
+>Nur368
+AUGCCCGACGAUGUCGUCGGGCUUUUUUGCAUUCCG
+..((((((((....)))))))).............. (-16.50)
+>Nur369
+AAAAGCAGAGGCCUGAAUGCAGACCUCUGCUUUGGUUUAUCUAU
+.((((((((((.(((....))).))))))))))........... (-19.30)
+>Nur37
+AAAAUGCCCGUCAAGGACUUGACGGGCAUUAUUGCAAGGAAU
+..((((((((((((....))))))))))))............ (-19.50)
+>Nur370
+CAAAGCAGAGGUCUGCAUUCAGGCCUCUGCUUUUCUCACAAUAA
+.((((((((((((((....))))))))))))))........... (-22.50)
+>Nur371
+AAAAAGCCGAUGAGAUGUCAUCGGCUUUUUUGUAUUCCUU
+(((((((((((((....))))))))))))).......... (-17.90)
+>Nur372
+AAAAAGCCGAUGACAUCUCAUCGGCUUUUUUCAACCAUGA
+(((((((((((((....))))))))))))).......... (-17.00)
+>Nur373
+UCCUGUCCCUGGCCAUAAGGCCGGGGAUUUUUUUAUCUUUUU
+....((((((((((....)))))))))).............. (-19.80)
+>Nur374
+GUAAGGCCGUGCUUCCGAAAGGAAUGCGCGGCUUGUUUUCGUUUAUG
+...(((((((((((((....)))).)))))))))............. (-21.30)
+>Nur375
+AAAAACGCCGCCUUGCGGCGGCGUUUAUACGUGUGCGG
+..((((((((((....))))))))))............ (-18.50)
+>Nur376
+AUAAACGCCGCCGCAAGGCGGCGUUUUUUUAUCAGGCC
+..((((((((((....))))))))))............ (-18.90)
+>Nur377
+AAAAAGCCACUCUUUAGAGUGGCUUAAUUAUAUGAUUU
+...(((((((((....)))))))))............. (-14.40)
+>Nur378
+AAAACGCCCGGCAGCGCACACCUGCCGGGCGUUUUUGUUUAACAU
+((((((((((((((.(....))))))))))))))).......... (-25.20)
+>Nur379
+UAGCAUCGCGCCAUCAGGUUAUCACCCGAUUACACCUGGUGGCGCGAUACUUUUAUGCAUAU
+.((.(((((((((((((((.(((....)))...))))))))))))))).))........... (-29.70)
+>Nur38
+UUAAUGCCUUUUCCGCCAGUAGAACACAGGUUUCUGGCGGAGAAGGCUUUCCAUUCUUGAGGGAG
+.....((((((((((((((..((((....)))))))))))))))))).((((........)))). (-31.30)
+>Nur380
+GUAGACCGGGUAAGCGCCAGCGCUACCCGGUAUUUUUUCGCCCUU
+....((((((((.(((....))))))))))).............. (-18.20)
+>Nur381
+UAUAACGCCGAUUUUCAACGGUGAUGGUUGGCAAUCGGCGAUUUUUUUCGAAGUAA
+.....((((((((.(((((.......))))).))))))))................ (-18.20)
+>Nur382
+AUACAGCCCCGAUCGUCACAAUCGGGGCUUUUUUUAUUUCUUU
+....(((((((((.......))))))))).............. (-15.60)
+>Nur383
+AAGAGGGGGCCUUCAUGGCCCCUUUUUUCCAGCAGAU
+(((((((((((.....))))))))))).......... (-18.10)
+>Nur384
+UAAAAAGGGGCUUAUGGCCCCUUUUUUGUCUUUAUUC
+.(((((((((((...)))))))))))........... (-15.20)
+>Nur385
+CAACAGGCCGCGAAAGCGGCCUUUUUUAUUGCCAGC
+....(((((((....))))))).............. (-14.70)
+>Nur386
+AAAAAGACGCUGAAAAGCGUCUUUUUUUCGUCUGUU
+(((((((((((....))))))))))).......... (-13.70)
+>Nur387
+AAACCCUGGGGCUUGCCCCGGGGUUUUUCUUUUUUUAA
+(((((((((((....)))))))))))............ (-19.10)
+>Nur388
+AAAAAGGCCGCAUAGCGGCCUUUUAUCAACGGAGA
+.((((((((((...))))))))))........... (-15.70)
+>Nur389
+AUAAAAGGCCGCUAUGCGGCCUUUUUCCUUUCUUUAC
+..((((((((((...))))))))))............ (-15.20)
+>Nur39
+CAUAAGCCAGCGGAUGCUGGCUUAUUUUCUUUGCAG
+.((((((((((....))))))))))........... (-15.70)
+>Nur390
+AAAGCCCCGCACCUGUUGCGGGGCUUUUUACAUUCGAUG
+(((((((((((.....)))))))))))............ (-19.20)
+>Nur391
+AUCAACAGGCCCUGAAGGGCCUGUUUUGUUUGGCCUCC
+...(((((((((....)))))))))............. (-16.10)
+>Nur392
+AAAAAACCCGCUUCGGCGGGUUUUUUUAUGGCUAAA
+(((((((((((....))))))))))).......... (-15.00)
+>Nur393
+AACGACGCGGGCAAAAGCCGCGUCGUUUUAGUUCGACGC
+((((((((((.......))))))))))............ (-17.40)
+>Nur394
+CCGAUGCCGGGGCUUUUGCUCCGGCUUCUUUGACUGUAAA
+..((.((((((((....)))))))).))............ (-18.90)
+>Nur395
+AAGAACCGAUGCCAAAAGCGUCGGUUUUUUUAUGACUAU
+((((((((((((.....)))))))))))).......... (-15.10)
+>Nur396
+CAAAAGGCCGGUGAAUCCGGCCUUUUUUAUUUCUGGG
+.((((((((((.....))))))))))........... (-16.50)
+>Nur397
+AAAAGGCGCUACUCGGCAUGGGGAAGCGCCUUUUUUAUACGCAU
+((((((((((.(((......))).)))))))))).......... (-18.40)
+>Nur398
+AUACUGCCCGGCCGAGCAUCAGCGACGCCGGGCUUUUUUACGCAAAAA
+.....(((((((...((....))...)))))))............... (-18.60)
+>Nur399
+AAAAAAGCGCCGCAGGGCGCUUUUUUUGUUUUCUAG
+(((((((((((....))))))))))).......... (-15.50)
+>Nur4
+AACGACCAGCAAUAAGCGAUACUCAUCGCUUAUUGCUGGUAUCUAUCUUAUUUUAAU
+....((((((((((((((((....))))))))))))))))................. (-26.10)
+>Nur40
+ACACCACGGGGCUUAACGCCCCGUGGUUUUUUAUUGUGUUG
+..((((((((((.....)))))))))).............. (-21.30)
+>Nur400
+AAAAAAGCGCCCUGCGGCGCUUUUUUUUCUGGCGGU
+(((((((((((....))))))))))).......... (-14.20)
+>Nur401
+UUGAUGGGGCUGAAAAGCCCCAUUUUUAUUGGCGCU
+..(((((((((....)))))))))............ (-15.80)
+>Nur402
+AAAAAGGCGCCUUACGGCGCCUUUUUUGAUCACUCG
+(((((((((((....))))))))))).......... (-16.90)
+>Nur403
+AAAAAGGCGCCGUAAGGCGCCUUUUUUAUGCGUUGU
+(((((((((((....))))))))))).......... (-17.80)
+>Nur404
+CAAAAGAUAUAAAGGUAUACCUUUAUAUCUUUUGAUGGUUCGUU
+(((((((((((((((....))))))))))))))).......... (-17.90)
+>Nur405
+GUCUUCCCCCACAUGAUGUGGGGGUUUUUUUUAUCUCCA
+.....((((((((...))))))))............... (-14.40)
+>Nur406
+UAGAAGCGAGUCUGAUGACUCGCUUUUUUUGUAUCCGC
+.(((((((((((....)))))))))))........... (-16.30)
+>Nur407
+CUUUUCCGGCUACUUUAUAGGUAGCCGGUUUUUUUUACCUGGU
+.....((((((((((...))))))))))............... (-15.50)
+>Nur408
+GUAAGUCGUGUGCCCGGUGGCGCAAGCUUACCGGGCCUACGGUUUUAUUUUUUGUAG
+..((((((((.((((((((((....)).)))))))).))))))))............ (-23.40)
+>Nur409
+UAAAAAGCGCCGAUCAGGCGCUUUUUUCGUUCAUGUA
+.((((((((((.....))))))))))........... (-14.80)
+>Nur41
+AAAAGGCUCGCGAAUGCGAGCCUUUUUUAUGCGUGA
+(((((((((((....))))))))))).......... (-17.30)
+>Nur410
+AAAAAGCGCCCCUGGGGCGCUCUUUCGACAGUCGC
+....(((((((...))))))).............. (-12.70)
+>Nur411
+GUGAUGCAGGCGAUAUUGAACAUCGUCUGCGUUUCUAUUGUCUUU
+(.((((((((((((.......)))))))))))).).......... (-16.40)
+>Nur412
+AACCCUGCCGAAAUGAAAGCUCGGCGGGGUUUUUUUAUUCACG
+(((((((((((.........)))))))))))............ (-18.40)
+>Nur413
+AAAAACCCCGCCGAGCUUUCAUUUCGGCAGGGUUUUUAUCCGUAAGA
+((((((((.((((((.......)))))).)))))))).......... (-18.40)
+>Nur414
+CAGCCCAUCCCAGGAUGGGCUUUUUUCUCCACCA
+.((((((((....))))))))............. (-14.40)
+>Nur415
+AAAAAGGCGGCAGAUUACUCUGUCGCCUUUUUUCUUUGCUUG
+((((((((((((((....)))))))))))))).......... (-19.70)
+>Nur416
+AAAACGCCCCAGUCAUAAACUGACUGGGGCGGCUAAAAUAUUCAG
+....(((((((((((.....))))))))))).............. (-22.80)
+>Nur417
+AGAACGCCGGUCACUGACCGGCGUUUUUAUAAGAUGU
+.(((((((((((...)))))))))))........... (-18.60)
+>Nur418
+AAAAGCCCAUCCUGACGGAUGGGCUUCUUCACUAAAUU
+..((((((((((....))))))))))............ (-17.90)
+>Nur419
+AAAAACGGGAGGUCGAUAACAAUCUCCCGUUUUUCACAUUACGU
+(((((((((((((........))))))))))))).......... (-16.50)
+>Nur42
+AAAAAGGCUCGCAUUCGCGAGCCUUUUAUCAAUGCACU
+.(((((((((((....)))))))))))........... (-18.20)
+>Nur420
+AAAAACGGGAGAUUGUUAUCGACCUCCCGUUUUUUUAUUUUGUC
+(((((((((((.(((....))).))))))))))).......... (-16.40)
+>Nur421
+AUGGCUGGUGACUUUUUAGUCACCAGCCUUUUUGCGCUGUAA
+..(((((((((((....))))))))))).............. (-21.70)
+>Nur422
+GGGCGCGAAAUUGACAUACAAUUUCGCGCCUUUUGUUUUUAUG
+(((((((((((((.....)))))))))))))............ (-20.30)
+>Nur423
+UAAAAGGGCAUCAUUUGAUGCCCUUUUUGCACGCUUUC
+.(((((((((((....)))))))))))........... (-16.30)
+>Nur424
+AAAAAGGGGAGUCGGUGCUCCCCUUUUUUCUGUUAUUU
+((((((((((((....)))))))))))).......... (-16.60)
+>Nur425
+AAAAAGGGGAGCACCGACUCCCCUUUUUUACUAUUCGG
+(((((((((((......))))))))))).......... (-15.40)
+>Nur426
+CAAAGGCCGACGCGUUCGGCCUUUUCUUUUUGCGU
+.(((((((((.....)))))))))........... (-13.30)
+>Nur427
+GCAGGCGCUGAAAAUAGCGCCUGUUUUGAUUUAUGG
+((((((((((....))))))))))............ (-16.10)
+>Nur428
+AAAAUGGCAGCUAUUAUCUGGCUGCCAUUUUAUGUUAUUUC
+(((((((((((((.....))))))))))))).......... (-18.10)
+>Nur429
+AAAACGCCACGUUUUUACGUGGCGUUUUUGUUUUGCGA
+((((((((((((....)))))))))))).......... (-17.80)
+>Nur43
+AAUCCCGGUCAUACGAUCGGGAUUUUUUUUAUGUAC
+((((((((((....))))))))))............ (-14.20)
+>Nur430
+GUAGGCCGGGUAAGGCGUAGCCGCUACCCGGUUUUUUAUUUGCGAU
+..((((((((((.(((...)))..))))))))))............ (-18.80)
+>Nur431
+AAUUAGCGGCUCAUGCAGCCGCUUUUUUUGCGCGCAG
+....(((((((.....))))))).............. (-11.10)
+>Nur432
+AAAAAGGGCGUAAUGCCCUUUUUUUACGCCAGC
+(((((((((.....))))))))).......... (-11.10)
+>Nur433
+AAAAAAGGGCAUUACGCCCUUUUUAUUAAUCAUCA
+.(((((((((.....)))))))))........... (-12.00)
+>Nur434
+AAAAAUCCUUAGCAGAUGCUAAGGAUUAUUUCUGGCAGGG
+...((((((((((....))))))))))............. (-13.90)
+>Nur435
+UAAAACCAGUCUGAUUGCGGACUGGUUUUUUUUUAUCCUC
+.((((((((((((....))))))))))))........... (-16.20)
+>Nur436
+GAAAACCAGCGGCCUCUGUCGCUGGUUUUUGCUUUUCUGA
+(((((((((((((....))))))))))))).......... (-18.90)
+>Nur437
+AAAAAGGCCGUCUAUCGACGGCCUUCUGCCUGGUACUA
+...(((((((((....)))))))))............. (-16.00)
+>Nur438
+CAGAAGGCCGUCGAUAGACGGCCUUUUUUUGUGCGCCG
+.(((((((((((....)))))))))))........... (-18.70)
+>Nur439
+AGGCUGGUCUGGUGUCUCCCCGGGCCAGCUUUUUUAUUUCCAU
+.(((((((((((.......)))))))))))............. (-19.00)
+>Nur44
+GGAAUCCCGAUCGCAAGGUUGGGAUUUUUUUGUUUUUA
+.(((((((((((....)))))))))))........... (-14.80)
+>Nur440
+AAAAACCCUCACCCCGAUGGGGCGAGGGUUCAUUUCAUCAGUG
+...(((((((.((((...)))).)))))))............. (-19.30)
+>Nur441
+AUGAACCCUCGCCCCAUCGGGGUGAGGGUUUUUAACGAACUUA
+..(((((((((((((...)))))))))))))............ (-23.90)
+>Nur442
+CAAAAGGCGGUCAUAUGACCGCCUUUUUUUAUUGCAAC
+.(((((((((((....)))))))))))........... (-17.80)
+>Nur443
+AACGACCCGUACUUGCUGCGGGUUUUUUUAUGUCUUU
+...((((((((.....))))))))............. (-10.60)
+>Nur444
+UUGCCCCGCCAGAGAUGGCGGGGCUUUUUUGUGCCACG
+..(((((((((....))))))))).............. (-21.30)
+>Nur445
+AAAACCCCGCCGGCGCAAACCGGGCGGGGUUUUUUGUUUAAGA
+(((((((((((((......)).))))))))))).......... (-21.10)
+>Nur446
+AAAUAGCCCCAUUUAAUGGGGCUAUUUUACUUGCCAU
+((((((((((((...)))))))))))).......... (-16.50)
+>Nur447
+AAAUAGCCCCAUUAAAUGGGGCUAUUUAGCCGCUUCA
+((((((((((((...)))))))))))).......... (-17.10)
+>Nur448
+UAAAAGCCGCUGAAGAUCAGCGGCUCUGUUGUUACCUGA
+....(((((((((...))))))))).............. (-15.50)
+>Nur449
+AGAGCCGCUGAUCUUCAGCGGCUUUU
+.((((((((((...)))))))))).. (-16.80)
+>Nur45
+UCACAGGCCGGAAAGAUAGCGGGCGAUCGAUACCCGCCGUCUCCGGCCUUUUCUUUUUUUCUG
+....((((((((..(((.(((((.........))))).))))))))))).............. (-26.70)
+>Nur450
+UAAGGCGACUGAAAAGUCGCCUUUUUUUGUCCGUAA
+.(((((((((....)))))))))............. (-14.70)
+>Nur451
+AAAAACCUCGCUUCGGCGGGGUUUUUUGUUUUCUGG
+(((((((((((....))))))))))).......... (-14.40)
+>Nur452
+AAAAACGCGCUGAUACUUAUUACGGUAUCAGCGCGUUUUCCAUCGUCCGG
+.((((((((((((((((......))))))))))))))))........... (-24.70)
+>Nur453
+GAAAACGCGCUGAUACCGUAAUAAGUAUCAGCGCGUUUUUUUUAUCUAUU
+((((((((((((((((........)))))))))))))))).......... (-24.10)
+>Nur454
+UAAAAGGUUGGUGUCAUUCGCCAACCUUUUUUGUUAGGGAA
+.((((((((((((.....))))))))))))........... (-16.40)
+>Nur455
+AAAGGCAAUGGCAUAAUGCCAUUGCCUUUUCACUUCCCUUU
+(((((((((((((...)))))))))))))............ (-19.30)
+>Nur456
+AUGAAGCAAUACAAUUAUUGCGUUGCUUUUUAUUUUUCUGG
+..((((((((.(((...))).))))))))............ ( -8.00)
+>Nur457
+AGAAUGCCUUUCGGUUUUGGCCGAAAGGCAUUUCCCGUAAAUAU
+.((((((((((((((....))))))))))))))........... (-21.40)
+>Nur458
+AAAAACCUGCUCUCGGGCAGGUUUUUUUAUAACAUA
+(((((((((((....))))))))))).......... (-13.00)
+>Nur459
+AAAGAGUCCAUUUAAUACAUGGGCUCUUUUUUGUUUCUGGC
+(((((((((((.......)))))))))))............ (-12.60)
+>Nur46
+AAAAAACCGCCGUGUCACAAACGGCGGUUUUUUUAUCCAUUUC
+(((((((((((((.......))))))))))))).......... (-18.80)
+>Nur460
+AAUCCCUGCCUGAUGGCGGGGAUUUUUUUUAUUCCA
+((((((((((....))))))))))............ (-17.30)
+>Nur461
+AUAAUGGCAACGGAAAUCCCGUUGCCAUUUUUUCCAGCGGA
+..(((((((((((.....)))))))))))............ (-17.50)
+>Nur462
+AAAACCCUGCUCAUUGAGCAGGGUUUCUGAAUUUGGU
+.(((((((((((...)))))))))))........... (-17.50)
+>Nur463
+AGAAACCCUGCUCAAUGAGCAGGGUUUUUUUGUAUCUGA
+.((((((((((((...))))))))))))........... (-18.80)
+>Nur464
+AGACCGCCAGCCCGCGCUGGCGGUUAUUUUUUUGAUGU
+.((((((((((....))))))))))............. (-19.50)
+>Nur465
+AUAAAUGGCUGACUGAAUUUUCAGCCAUUUUUUAUUGUCUGC
+..((((((((((........))))))))))............ (-13.00)
+>Nur467
+AACAACGCCCGCUUCUGUGGGCGUUUUGUUUAUCCCCC
+...(((((((((....)))))))))............. (-16.00)
+>Nur468
+CACAAGCGGGUCAGGAAACUGGCCCGCUUUUUUCAUUCAGUG
+...(((((((((((....)))))))))))............. (-20.60)
+>Nur469
+AAAAAGCGGGCCAGUUUCCUGACCCGCUUGUGUUAGAUAAGC
+...(((((((.(((....))).)))))))............. (-15.10)
+>Nur47
+GAAAACGGCCUGCGGGCCGUUUUGUUUUGUCUGA
+.(((((((((....)))))))))........... (-15.20)
+>Nur470
+AUGCGGCCUCCGGCAGUGCAGACGGAGGCCGUUUUUUUAAGCGCCA
+..((((((((((..........)))))))))).............. (-21.10)
+>Nur471
+AUGAACCCUCGAAUGUGAAUUCGGGGGUUUUGUUUUUUGUAG
+..((((((((((((....))))))))))))............ (-17.30)
+>Nur472
+CAAAAGAGCCUGAUGGCUCUUUUUUUGUACGUGU
+.(((((((((....)))))))))........... (-12.60)
+>Nur473
+CCAGGCCCGGUGUCAGACACCGGGCUAUUUGCAGAUUAU
+...((((((((((...))))))))))............. (-18.90)
+>Nur474
+AAGCCGGGUAAGGCGUAAUCGCUACCCGGUUUUUUUAUUGAGGU
+(((((((((..((((....)))))))))))))............ (-18.20)
+>Nur475
+AUAAAGCCGGGGAAAUCCCCGGCUUUAUUACUUCUUCU
+((((((((((((....)))))))))))).......... (-20.80)
+>Nur476
+AUAAAGCCGGGGAUUUCCCCGGCUUUAUUAUGGUGAGA
+((((((((((((....)))))))))))).......... (-20.80)
+>Nur477
+AUACGCAGGCCGGGUUACUUCUUAUCCGGCCUGCGAUUUUGCAAUACG
+...((((((((((((........))))))))))))............. (-25.10)
+>Nur478
+AGAAAGGGAGGGUAAUACCUCCCUUUCUUAUGCCUCUU
+(((((((((((......))))))))))).......... (-19.50)
+>Nur479
+CAAAAAAGGCGCUCCGGCGCCUUUUUUAUUGUGUUUAG
+.(((((((((((....)))))))))))........... (-16.70)
+>Nur480
+AAAAAGGCGCCGGAGCGCCUUUUUUGAUCAGAAC
+((((((((((....)))))))))).......... (-13.20)
+>Nur483
+AUAACGCCCUGAAUAACAGGGCUUUAUUUUACAACUA
+((((.((((((.....)))))).)))).......... (-11.30)
+>Nur484
+UUUUGGGAGGCGCAACGCCUCCCCUUUUUUGUAUUUU
+....((((((((...)))))))).............. (-15.60)
+>Nur485
+AGAAUGGCGCGUUUUAUCAUGCGCCAUUUUUGUUUGCAUC
+.(((((((((((......)))))))))))........... (-15.60)
+>Nur486
+AAAAAAGCGGGGUUAACCCGCUUUUUUUGUGCCCGAU
+(((((((((((.....))))))))))).......... (-15.40)
+>Nur487
+AAAAAAAGCGGGUUAACCCCGCUUUUUUUUCGUCUCAAU
+((((((((((((.....)))))))))))).......... (-14.80)
+>Nur488
+GAGAGCCGCCGCUUGUAAUAGCGGCGGUUUUUUUAUUCAGGC
+(((((((((((((......))))))))))))).......... (-21.70)
+>Nur489
+AAGAGGGCGCUUCGGCGCCCUUUUUGUUGCCUGC
+((((((((((....)))))))))).......... (-16.60)
+>Nur49
+AAAAAGGGGGGAUUUUAUCUCCCCUUUCGUUUUUCCUGU
+..(((((((((((...)))))))))))............ (-15.20)
+>Nur490
+AUAAACGGCUCAGCGAUGGGCCGUUUAUUUUUUCUACC
+((((((((((((....)))))))))))).......... (-16.40)
+>Nur491
+GUUGAGCUGGCUAGAUUAGCCAGCCAAUCUUUUGUAUGUCUG
+((((.((((((((...)))))))))))).............. (-15.30)
+>Nur492
+AAAAAAACCCGCUUCGGCGGGUUUUUUUAUAUCCUCCU
+((((((((((((....)))))))))))).......... (-16.50)
+>Nur493
+UAAGGGGCGCUCAUUCAGCGCCCUUUUUAAUUCCCUU
+.((((((((((.....))))))))))........... (-15.90)
+>Nur494
+UAUAAGCCCGGUGUUACCGGGCAUUUUUAUUUUAUAC
+.....(((((((...)))))))............... (-13.50)
+>Nur496
+AAUCAGGCACCUUCGGGUGCCUUUUUUAUUUCCGAA
+....(((((((....))))))).............. (-12.80)
+>Nur497
+UACAAGGCACUCAUUGGGUGCCUUGUCUCUUUCUUAC
+.(((((((((((...)))))))))))........... (-16.50)
+>Nur498
+AACUGGUGCGUCUCCUGGCGCACCUUUUUUUAUCAUUU
+....((((((((....)))))))).............. (-15.10)
+>Nur499
+AAAUUGGGCUUCCACCCGGGAAGCCCUUUCUUUUUUUGUUC
+.....((((((((.....))))))))............... (-15.60)
+>Nur5
+CAAAACCCGCGCCGUUGCGCGGGUUUUUUUAUGCCUGA
+.(((((((((((....)))))))))))........... (-18.40)
+>Nur50
+AAACAGGGCUGGCAGGCUAUUUCGGACUUGCCAGCCUUUUUUUGUAUAGCUA
+....((((((((((((((.....)).)))))))))))).............. (-21.50)
+>Nur500
+AAUCAGGAGAGCGUCAGGCUCUCCUUUUUUGCAUGAUUU
+....((((((((.....)))))))).............. (-14.60)
+>Nur501
+GAAAUGCCUGGUGUAAACCAGGCAUUUUCUUACCUGGU
+((((((((((((....)))))))))))).......... (-18.20)
+>Nur502
+AAAAAGACCCGUUUGUGCAACGGGUCUUUUUUAUUAAGCAG
+(((((((((((((.....))))))))))))).......... (-16.40)
+>Nur503
+AAAAAGACCCGUUGCACAAACGGGUCUUUUUUGUCAUUUAA
+(((((((((((((.....))))))))))))).......... (-17.80)
+>Nur504
+AAAACUAAAGCGCCGCUAAGGGCGCUUUAGUUUGUUUCCGGUCU
+.(((((((((((((......)))))))))))))........... (-21.40)
+>Nur505
+AAAAACGGGCGGCGUUGGUCGCCCGUUUUCAUUUUCAGGA
+.((((((((((((....))))))))))))........... (-20.70)
+>Nur506
+UAUAACAGCCUCCGCCCGGAGGCUGUUUUUUUAUCCAUAC
+...((((((((((....))))))))))............. (-17.70)
+>Nur507
+UUACAGCGCUCUGCGCUGUUUUUAAUUUCAA
+..(((((((...)))))))............ (-10.20)
+>Nur508
+CAUGCGGCAGCGUAGUCUGCCGCUUUUUUUUAUAAAUU
+...(((((((......)))))))............... (-13.00)
+>Nur509
+GAAAACCCAGCCUAUGGCUGGGUUUUUGCUUUUCUGG
+((((((((((((...)))))))))))).......... (-18.50)
+>Nur51
+ACAAGGGCGCAUCAACUGAUGUGCCUUUUUUAUUGGCGAU
+..(((((((((((....)))))))))))............ (-15.80)
+>Nur510
+AAAGAGGCACGUCACGAUGACGUGCCUUUUUUCUUACAAGA
+((((((((((((((...)))))))))))))).......... (-19.60)
+>Nur511
+AGAAACCCCCGGGCAGAAAUGACCGGGGGUUUUUCUUUUAGUCA
+.(((((((((((.((....)).)))))))))))........... (-21.60)
+>Nur512
+AAAAAUGGUGCAGCGUAUGCUGCGCCAUCUUUUUUUCGCGCC
+....((((((((((....)))))))))).............. (-17.50)
+>Nur513
+ACGCCCUCUUAUCUACCCGAUAAGAGGGCGUUUUUUCUUUUCC
+(((((((((((((.....)))))))))))))............ (-22.20)
+>Nur514
+GAUAAAAUGGCGCAAUAAGCGCCAUUUUGUAGCAUAUUUUUUCAAUUA
+.((((((((((((.....)))))))))))).................. (-17.20)
+>Nur515
+AAAACCACCGCAUCCAAAGGAUGCCGGUGGUUUUCUUUUAUAAG
+(((((((((((((((...))))).)))))))))).......... (-20.90)
+>Nur516
+AAAUAACCAUCCAUAAUCGGAUGGUUUUUUUUAUCUUUGG
+....((((((((......)))))))).............. (-11.40)
+>Nur517
+UAUCAUGCCGGGAUUACCCGGCAUUUUUUCCAUUUACU
+....((((((((....)))))))).............. (-14.50)
+>Nur518
+AUUUGCCCCCUGAACAGGGGGCUUUUUUUCGCGGAA
+....(((((((....))))))).............. (-14.60)
+>Nur519
+AACGAAACGUCGGCCCAGCGCCGACGUUUUGCUUUUUUAACCC
+..((((((((((((.....))))))))))))............ (-19.30)
+>Nur52
+ACAAAGGCCGCUUUCGCGGCCUUUUCCAUUUCUGAG
+..(((((((((....)))))))))............ (-15.60)
+>Nur520
+AUAAACGAUCCUGAACGUAUAGACAGGAUCGUUUAUUCUGAAUAGA
+(((((((((((((..........))))))))))))).......... (-16.40)
+>Nur521
+AAUAAACGAUCCUGUCUAUACGUUCAGGAUCGUUUAUUGGCGGUGGAU
+((((((((((((((..........)))))))))))))).......... (-18.40)
+>Nur523
+AAACGGCUCCUGAAUCAGGAGCCGUUGAUGUUUCUGG
+.(((((((((((...)))))))))))........... (-19.40)
+>Nur524
+AACACGCCACCCUCGGGUGGCGUUGUUUUUUACAUU
+(((((((((((....))))))).))))......... (-17.40)
+>Nur525
+UAAAGGCUCUCAUAGUAAUGAGGGCCUUUUUAUUGGCUAA
+.((((((((((((....))))))))))))........... (-16.80)
+>Nur526
+GAAGCCGCCAUUGGGCAAUAACAUGUCCGAUGGCGGCUUU
+(((((((((((((((((......))))))))))))))))) (-29.80)
+>Nur527
+UAUGGGCCGACGUAAACGUCGGCCUUUUUACAUCAGAU
+...(((((((((....)))))))))............. (-17.00)
+>Nur528
+AUAAAUGCCCUCAAUAUGAGGGCAUUUGGAUAAUUUUAUUAUUUU
+.((((((((((((...))))))))))))................. (-16.80)
+>Nur529
+UUAUAGGUGCGCCAAUUUGCGCACCCUUUAUUAUAAUUCA
+.....(((((((......)))))))............... (-13.20)
+>Nur53
+AGCAAGCCAGACAUUCAGUCUGGCUUUUUUUUGGUUUCU
+...(((((((((.....)))))))))............. (-14.40)
+>Nur530
+AACAAAUCUGUCAUAGAGACAGAUUUGUUUAAUUUAUAA
+((((((((((((.....)))))))))))).......... (-14.70)
+>Nur531
+AAACAGCCGGUAAGUUAUUCUUACUGGCUGUUUCUUAUGCUCC
+((((((((((((((.....)))))))))))))).......... (-20.40)
+>Nur532
+CAGCCCGGGUGUAUAUCCGGGCUUUUUUCUGCCUGU
+.(((((((((....)))))))))............. (-15.50)
+>Nur533
+CAAGCCCCGGUUUACCGGGGCUUUUCUCCACCAGGG
+.(((((((((....)))))))))....((....)). (-18.30)
+>Nur534
+GCCCACCUGAUCCGGUCACUCUGUGCCGGAUCAGGUUCUUUUAUUUCAGG
+....(((((((((((.(((...)))))))))))))).............. (-23.20)
+>Nur535
+GAAAAACCCGCGUAAAGCGGGUUUUUUAUGCCUGCUA
+(((((((((((.....))))))))))).......... (-16.30)
+>Nur536
+AAAAACCAGCACAAUCGUUGCUGGUUUUUUGGUUGUAAU
+((((((((((((....).))))))))))).......... (-12.70)
+>Nur54
+GAUAAGGCCGCGCAAGCGGCCUUUUUUACGCAAAAA
+...((((((((....))))))))............. (-15.50)
+>Nur55
+GACAACCUCGCUGUAUCGGCGAGGUUGUGUUAGCAUUAC
+.((((((((((((...))))))))))))........... (-19.80)
+>Nur56
+CUAUAUCAGGCAGCAUCAGCUGCCUGAUAUAUUAUUAAGCCA
+.(((((((((((((....)))))))))))))........... (-21.90)
+>Nur57
+AAUUUCGCGCCGGUUUUUAAAACGGCGCGUACUUUUUUAGUCGC
+.....(((((((..........)))))))............... (-14.00)
+>Nur58
+CAUGUGCCGCGAAAAACGAUAUUCGCGGCUUUUUUCUCCAGUUG
+.....((((((((........))))))))............... (-14.20)
+>Nur59
+UUAAUGCCCGUCGUCACGACGGGCAUUCUCUAUUUUAAG
+..(((((((((((...)))))))))))............ (-18.10)
+>Nur6
+CCGGGCAGAAUAAAUCAGAAACAAAUUCUGGUUUAUUCUGCUUUUUAGCGUAUAU
+..((((((((((((((((((.....))))))))))))))))))............ (-22.80)
+>Nur60
+AUUUUGCCACGGUGAGAACCGUGGCUUUUUUUAUGCUUAA
+.....((((((((....))))))))............... (-16.00)
+>Nur61
+AAACAGGCCGUUCUAUGCAAAUAGAGCGGCCUGUAAAAG
+..((((((((((((((....))))))))))))))..... (-25.20)
+>Nur62
+CAGGCCGCUCUAUUUGCAUAGAACGGCCUGUUUUUUAUUUUU
+(((((((.(((((....))))).)))))))............ (-17.40)
+>Nur63
+AUAAUGUAGCCCUGUUAAUCAGGGCUUUUUUUUGCCUGU
+.......(((((((.....)))))))............. (-12.20)
+>Nur64
+UAAGCCGGACGCCCGUCCGGCUUUUUUCACCUUUCU
+.(((((((((....)))))))))............. (-15.90)
+>Nur65
+AACCCAUAAUAAUUACUAAUUAUUAUGGGUUUUUUAUUGCAAC
+((((((((((((((...))))))))))))))............ (-14.10)
+>Nur66
+CAAAGCCGGAUAUCGCUAUCCGGCUUUUCGGGUAAAUC
+.(((((((((((....)))))))))))........... (-15.90)
+>Nur67
+AAAAGCCGGAUAGCGAUAUCCGGCUUUGUCAUCUGUGU
+.(((((((((((....)))))))))))........... (-17.30)
+>Nur68
+AAUAGCCCUCUCCAGAAUAAGGAGAGGGCAUUUGAAUGACAGG
+....(((((((((.......))))))))).............. (-19.30)
+>Nur69
+AAACCGUCUGUUAAUAACAGACGGUUUUUUAUUUCAACG
+((((((((((((...))))))))))))............ (-15.30)
+>Nur7
+UUAUCGCCCAACCCAAUAUCACCGGUUGGGCUUUUUUUUGCGAAAU
+.....((((((((..........))))))))............... (-14.50)
+>Nur70
+ACACGCCCUGCCAGGUCACGCCUGGCAGGGCUUUUUACUGCAUCA
+....((((((((((((...)))))))))))).............. (-26.40)
+>Nur71
+AAAAGCCCUGCCAGGCGUGACCUGGCAGGGCGUGUCAGUUUUUAG
+....(((((((((((.....))))))))))).............. (-25.20)
+>Nur72
+UAAACCCUCGCCGCCAGACGGUGAGGGUUUUCUUUUGGGAC
+.((((((((((((.....))))))))))))........... (-20.10)
+>Nur73
+AUGAUGCCGUUCAGGUUCACCUGAGCGGCAUUUUUUAUGAUUAA
+..(((((((((((((....)))))))))))))............ (-22.10)
+>Nur74
+AAAAACCCGCCGAAAGGGCGGGUUUUGAAAUCUUGCU
+.((((((((((.....))))))))))........... (-17.90)
+>Nur75
+CAAAACCCGCCCUUUCGGCGGGUUUUUUUUGCGCUUA
+.((((((((((.....))))))))))........... (-16.10)
+>Nur77
+AAAAAACCGGCGAGUUGCCGGUUUUUUUUGCCUGAAA
+(((((((((((.....))))))))))).......... (-14.50)
+>Nur78
+AAAACUCCCGCCCUGUGGCGGGAGUUGUUAUUUUUUUA
+..((((((((((....))))))))))............ (-19.10)
+>Nur79
+AUAAAGAUCACCACGCCAGAGGGUGGUGUUCUUUAUUCUAUAAACU
+(((((((.((((((.(....).)))))).))))))).......... (-17.00)
+>Nur8
+AAUUCGACUGGUUAACCUGGCACUCUCUCCGGCCAGGCGAGCCAGUCGUUUUUUUUACUAUC
+....(((((((((..((((((..........))))))..))))))))).............. (-26.50)
+>Nur80
+UUCGAGGGUAGCGCUGCUACCCUUUUUUUUCGGAGUA
+...(((((((((...)))))))))............. (-13.70)
+>Nur81
+CGAAAGAGCCCUUAGGGGCUCUUUUUUUAUAGCAAA
+.((((((((((....))))))))))........... (-16.30)
+>Nur82
+CAUAAGCGGCAGAGGGGAACCUUCGCCGCUUUUUUUUACCGCAA
+...(((((((.((((....)))).)))))))............. (-17.80)
+>Nur83
+AACGCCGCGUUUUGCGGCGUUUUUUCUCUGCAU
+((((((((.....))))))))............ (-13.40)
+>Nur84
+AAAACCACGGGCGGAAAACAUUCGCCCGUGGGUGGCAAGGCAGGUUUUUAUUGCAC
+....(((((((((((.....)))))))))))........((((.......)))).. (-23.90)
+>Nur85
+GCCACCCACGGGCGAAUGUUUUCCGCCCGUGGUUUUUUCAGGCUUUA
+(((..(((((((((.........)))))))))........))).... (-19.90)
+>Nur86
+GAAGAGCCAACCGCCCGGUUGGCUUUUUUAUAUCCUCC
+((((((((((((....)))))))))))).......... (-16.90)
+>Nur87
+AAAAAGGAGCCGUAAGGCUCCUUUUUCUUCCAUAUC
+(((((((((((....))))))))))).......... (-16.50)
+>Nur88
+AAAAAGGAGCCUUACGGCUCCUUUUUUGUAUUAACG
+(((((((((((....))))))))))).......... (-15.60)
+>Nur89
+AAAAACCGUCAGCCGCCACGCUGGCGGUUUUUUUAUGCGCCA
+(((((((((((((......))))))))))))).......... (-18.40)
+>Nur9
+AAAAAGGCGCAGGCGACUGCGCCUUUUUUAUGGAUGCA
+((((((((((((....)))))))))))).......... (-18.90)
+>Nur90
+CAACCGGAUGGCGACGCAACCCUCGCCAUCCGGUACAUUUUCCCUUUUU
+..((((((((((((........))))))))))))............... (-23.50)
+>Nur91
+AACGGGAGAGCUUUCGCUCUCCUUUUUAUUUUGUCA
+...((((((((....))))))))............. (-13.70)
+>Nur92
+AAUAUCGGUCCGGUAGGCUGUUACCGGACCGAUAUGUUUUCUAUCC
+.(((((((((((((((....)))))))))))))))........... (-25.40)
+>Nur93
+AUAUCGGUCCGGUAACAGCCUACCGGACCGAUAUUGCCAAUAUU
+((((((((((((((......)))))))))))))).......... (-23.40)
+>Nur94
+CAAGCGUGGAUGGCUCCACGCUUUUUUUGUCUAUGG
+.(((((((((....)))))))))............. (-13.60)
+>Nur95
+UCCCAGGCGCGUAACGCGCCUUUUUUUCGGAUAAA
+....(((((((...))))))).............. (-11.70)
+>Nur96
+CAAACGCCCGCUCAGUCGGGCGUUUUUGUUACUCAA
+.(((((((((......)))))))))........... (-14.00)
+>Nur97
+AUAAACGGGCCGCCGCAGCAGAUGUGGCGGCCCGUGGUUUUACUGCAAG
+....(((((((((((((.....))))))))))))).............. (-29.10)
+>Nur98
+CACGGGCCGCCACAUCUGCUGCGGCGGCCCGUUUAUAAGCCUG
+.((((((((((.((.....)).))))))))))........... (-24.20)
+>Nur99
+UAAAAUCCUGGCCUUGCGCCAGGAUUUUUUUAGGACUAU
+.(((((((((((.....)))))))))))........... (-15.80)

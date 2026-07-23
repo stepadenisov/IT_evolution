@@ -1,0 +1,25 @@
+name: IT_evol
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - bio
+  - blast
+  - clang
+  - fasta
+  - ipykernel
+  - jupyterlab
+  - levenshtein
+  - make
+  - matplotlib
+  - numpy
+  - openpyxl
+  - pandas
+  - pathlib
+  - pip
+  - pybedtools
+  - python=3.12
+  - scikit-learn
+  - scipy
+  - seaborn
+  - viennarna
